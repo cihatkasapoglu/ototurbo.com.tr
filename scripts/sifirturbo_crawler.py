@@ -146,8 +146,8 @@ def parse_product(url):
         engine = ""
     engine_source = " ".join([title, vehicle])
     engine_patterns = [
-        r"\b\d{1,2}(?:[.,]\d{1,2})?\s*(?:L|LD|T|TB|TBI|TDCI|TDI|DCI|CRDI|CDI|D-4D|D4D|JTD|JTDM|MJET|MULTIJET|HDI|BLUEHDI|TSI|TFSI|TCE|TD|D|ECOBOOST)(?:\s*[-/]?\s*\d{2,3}\s*(?:HP|PS|BG))?\b",
-        r"\b\d{1,2}(?:[.,]\d{1,2})?\s+\d{2,3}\s*(?:HP|PS|BG)\b"
+        r"\b\d{1,2}(?:[.,]\d{1,2})?\s*(?:L|LD|T|TB|TBI|TDCI|TDI|DCI|CRDI|CDI|D-4D|D4D|JTD|JTDM|MJET|MULTIJET|HDI|BLUEHDI|TSI|TFSI|TCE|TD|D|ECOBOOST)(?:\s*[-/]?\s*\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG))?\b",
+        r"\b\d{1,2}(?:[.,]\d{1,2})?\s+\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG)\b"
     ]
     engine_match = None
     for pattern in engine_patterns:
