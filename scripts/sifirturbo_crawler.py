@@ -142,7 +142,7 @@ def after_heading(lines, start_patterns, stop_patterns):
 
 def value_after(lines, pattern):
     for i, line in enumerate(lines):
-        m = re.search(pattern + r"\s*[:：]\s*(.*)", line, re.I)
+        m = re.search(r"(?:" + pattern + r")\s*[:：]\s*(.*)", line, re.I)
         if m and m.group(1).strip(): return m.group(1).strip()
         if re.search(pattern + r"\s*$", line, re.I) and i + 1 < len(lines): return lines[i+1].strip()
     return ""
