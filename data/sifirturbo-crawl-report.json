@@ -1,0 +1,411 @@
+{
+  "target": "https://www.sifirturbo.com/sifir-turbo",
+  "listingPagesScanned": 1,
+  "sitemapProductUrls": 2983,
+  "listingProductUrls": 28,
+  "uniqueProductUrls": 2983,
+  "detailPagesSucceeded": 2983,
+  "detailPagesFailed": 0,
+  "deduplicatedProducts": 1660,
+  "duplicateRecordsSkipped": 1323,
+  "missingOEMCount": 79,
+  "errors": [],
+  "missingOEM": [
+    {
+      "title": "ALFA ROMEO 1.4TB 170HP SALYANGOZU",
+      "turboCode": "",
+      "vehicle": "1.4TB 170HP SALYANGOZU"
+    },
+    {
+      "title": "AUDI A5/A6/A7/S5/Q5 PORSCHE MACAN 2.0L 225/252HP (RHF5)",
+      "turboCode": "RHF5",
+      "vehicle": "AUDI A5/A6/A7/S5/Q5 PORSCHE MACAN 2.0L 225/252HP (RHF5)"
+    },
+    {
+      "title": "BMW 1.16i(F20)/3.20i/5.20i 136/170HP EGSOZ SALYANGOZU (GT15)",
+      "turboCode": "GT15",
+      "vehicle": "1.16i(F20)/3.20i/5.20i 136/170HP EGSOZ SALYANGOZU (GT15)"
+    },
+    {
+      "title": "BMW 1.16i(F20)/3.20i/5.20i 136/170HP KOMPLE TURBO (GT15)",
+      "turboCode": "GT15",
+      "vehicle": "1.16i(F20)/3.20i/5.20i 136/170HP KOMPLE TURBO (GT15)"
+    },
+    {
+      "title": "BMW 3 SEDAN 2.9 150 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 3 SEDAN"
+    },
+    {
+      "title": "BMW 3 TOURING 2.9 150 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 3 TOURING"
+    },
+    {
+      "title": "BMW 3.20D (E46) / X3 (E83) 2.0L 150HP KOMPLE TURBO (GT17)",
+      "turboCode": "GT17",
+      "vehicle": "3.20D (E46) / X3 (E83) 2.0L 150HP KOMPLE TURBO (GT17)"
+    },
+    {
+      "title": "BMW 320D X3 XDRIVE F25 EURO 3 2011-2016",
+      "turboCode": "2016",
+      "vehicle": "320D X3 XDRIVE F25 EURO 3 2011-2016"
+    },
+    {
+      "title": "BMW 5 SEDAN 2.9 193 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 5 SEDAN"
+    },
+    {
+      "title": "BMW 5 TOURING 2.9 193 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 5 TOURING"
+    },
+    {
+      "title": "BMW 520d (E60/E61)/X3 2.0 D 163HP KOMPLE TURBO(GT17)",
+      "turboCode": "GT17",
+      "vehicle": "520d (E60/E61)/X3 2.0 D 163HP KOMPLE TURBO(GT17)"
+    },
+    {
+      "title": "BMW F10 / F30 KISA HAVA VAKUM TÜPÜ ()",
+      "turboCode": "",
+      "vehicle": "F10 / F30 KISA HAVA VAKUM TÜPÜ ()"
+    },
+    {
+      "title": "BMW X3 2.0 ORJİNAL ALTKASA",
+      "turboCode": "",
+      "vehicle": "X3 2.0 ORJİNAL ALTKASA"
+    },
+    {
+      "title": "BMW X5 2.9 218 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW X5"
+    },
+    {
+      "title": "CITROEN JUMPER 1 OTOBÜS 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "CITROEN JUMPER 1 OTOBÜS"
+    },
+    {
+      "title": "CITROEN JUMPER 1 VAN 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "CITROEN JUMPER 1 VAN"
+    },
+    {
+      "title": "CITROEN JUMPER 1I PLATFORM 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "CITROEN JUMPER 1I PLATFORM"
+    },
+    {
+      "title": "CITROEN JUMPER III 2.2 HDI CHRA (GT17)",
+      "turboCode": "GT17",
+      "vehicle": "JUMPER III 2.2 HDI CHRA (GT17)"
+    },
+    {
+      "title": "CITROEN NEMO / PEUGEOT BIPPER 1.4T 70HP KOMPLE TURBO (KP35)",
+      "turboCode": "KP35",
+      "vehicle": "NEMO / PEUGEOT BIPPER 1.4T 70HP KOMPLE TURBO (KP35)"
+    },
+    {
+      "title": "CITROEN ŞASİ 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "CITROEN ŞASİ"
+    },
+    {
+      "title": "DACIA DUSTER 2 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER 2"
+    },
+    {
+      "title": "DACIA DUSTER PANELVAN 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER PANELVAN"
+    },
+    {
+      "title": "DACIA DUSTER SUV 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER SUV"
+    },
+    {
+      "title": "DACIA LODGY 1.5 dCi 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA LODGY"
+    },
+    {
+      "title": "DEUTZ/VOLVO 1.5L 300HP EURO5 KOMPLE TURBO (B2G)",
+      "turboCode": "B2G",
+      "vehicle": "DEUTZ/VOLVO 1.5L 300HP EURO5 KOMPLE TURBO (B2G)"
+    },
+    {
+      "title": "ELEKTRONİK ACTUATOR DISLISI (5T)",
+      "turboCode": "",
+      "vehicle": "ELEKTRONİK ACTUATOR DISLISI (5T)"
+    },
+    {
+      "title": "ELEKTRONİK ACTUATOR DISLISI (7T)",
+      "turboCode": "",
+      "vehicle": "ELEKTRONİK ACTUATOR DISLISI (7T)"
+    },
+    {
+      "title": "ELEKTRONİK ACTUATOR DISLISI BMW",
+      "turboCode": "",
+      "vehicle": "ELEKTRONİK ACTUATOR DISLISI BMW"
+    },
+    {
+      "title": "FIAT DUCATO 2 PLATFORM 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "FIAT DUCATO 2 PLATFORM"
+    },
+    {
+      "title": "FIAT ŞASİ 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "FIAT ŞASİ"
+    },
+    {
+      "title": "FORD 2.0 ECOBOOST 240 HP EGZOZ SALYANGOZU (K03)",
+      "turboCode": "K03",
+      "vehicle": "2.0 ECOBOOST 240 HP EGZOZ SALYANGOZU (K03)"
+    },
+    {
+      "title": "INFINITI Q30 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "IVECO DAILY 3 BOX BODY 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO DAILY 3 BOX BODY"
+    },
+    {
+      "title": "IVECO DAILY 3 OTOBÜS 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO DAILY 3 OTOBÜS"
+    },
+    {
+      "title": "IVECO DAILY 3 PLATFORM 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO DAILY 3 PLATFORM"
+    },
+    {
+      "title": "IVECO DAILY 4 BOX GOVDE 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO DAILY 4 BOX GOVDE"
+    },
+    {
+      "title": "IVECO DAILY 4 PLATFORM 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO DAILY 4 PLATFORM"
+    },
+    {
+      "title": "IVECO STATION WAGON 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO STATION WAGON"
+    },
+    {
+      "title": "IVECO ŞASİ 3.0 146 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "IVECO ŞASİ"
+    },
+    {
+      "title": "LAND ROVER VOGUE L405 3.0 TDI ORJİNAL ALTKASA",
+      "turboCode": "",
+      "vehicle": "VOGUE L405 3.0 TDI ORJİNAL ALTKASA"
+    },
+    {
+      "title": "MERCEDES A/B/C/E/CLA 2.0 190/224 HP ORJINAL KOMPLE TURBO (RHF4)",
+      "turboCode": "RHF4",
+      "vehicle": "A/B/C/E/CLA 2.0 190/224 HP ORJINAL KOMPLE TURBO (RHF4)"
+    },
+    {
+      "title": "MERCEDES ACTROS/ANTOS KAMYON MP4 14.8L KOMPLE TURBO (S410)",
+      "turboCode": "S410",
+      "vehicle": "ACTROS/ANTOS KAMYON MP4 14.8L KOMPLE TURBO (S410)"
+    },
+    {
+      "title": "MERCEDES AXOR 12.8L 510HP ORJINAL CHRA (B3G)",
+      "turboCode": "B3G",
+      "vehicle": "AXOR 12.8L 510HP ORJINAL CHRA (B3G)"
+    },
+    {
+      "title": "MERCEDES AXOR 12.8L 510HP ORJINAL KOMPLE TURBO (B3G)",
+      "turboCode": "B3G",
+      "vehicle": "AXOR 12.8L 510HP ORJINAL KOMPLE TURBO (B3G)"
+    },
+    {
+      "title": "MERCEDES E300 2.0T ORJINAL KOMPLE TURBO (TD04)",
+      "turboCode": "TD04",
+      "vehicle": "E300 2.0T ORJINAL KOMPLE TURBO (TD04)"
+    },
+    {
+      "title": "MERCEDES-BENZ A-SERISI 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ A-SERISI"
+    },
+    {
+      "title": "MERCEDES-BENZ B-SERISI 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ B-SERISI"
+    },
+    {
+      "title": "MERCEDES-BENZ CITAN PANEL VAN 1.5 CDI 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ CITAN PANEL VAN"
+    },
+    {
+      "title": "MERCEDES-BENZ CLA COUPE 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ CLA COUPE"
+    },
+    {
+      "title": "MERCEDES-BENZ CLA ESTATE 1.5 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ CLA ESTATE"
+    },
+    {
+      "title": "MERCEDES-BENZ GLA 1.5 CDI KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ GLA"
+    },
+    {
+      "title": "MERCEDES-BENZ STATION WAGON 1.5 CDI 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ STATION WAGON"
+    },
+    {
+      "title": "MITSUBISHI L200 2.5 TD 133HP KOMPLE TURBO (RHF4)",
+      "turboCode": "RHF4",
+      "vehicle": "L200 2.5 TD 133HP KOMPLE TURBO (RHF4)"
+    },
+    {
+      "title": "NISSAN EVALIA OTOBÜS 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "NISSAN EVALIA OTOBÜS"
+    },
+    {
+      "title": "NISSAN PULSAR HATCHBACK 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "NISSAN PULSAR HATCHBACK"
+    },
+    {
+      "title": "OPEL INSIGNIA 1.6 170HP EGSOZ SALYANGOZ (GT15)",
+      "turboCode": "GT15",
+      "vehicle": "INSIGNIA 1.6 170HP EGSOZ SALYANGOZ (GT15)"
+    },
+    {
+      "title": "PERKINS 4.4L 100HP KOMPLE TURBO (GT22)",
+      "turboCode": "GT22",
+      "vehicle": "4.4L 100HP KOMPLE TURBO (GT22)"
+    },
+    {
+      "title": "PERKINS/CATERPILLAR 7.0L 255HP KOMPLE TURBO (GTC35)",
+      "turboCode": "GTC35",
+      "vehicle": "/CATERPILLAR 7.0L 255HP KOMPLE TURBO (GTC35)"
+    },
+    {
+      "title": "PEUGEOT 208 1.6 HDi 75HP CHRA (TD02)",
+      "turboCode": "TD02",
+      "vehicle": "208 1.6 HDi 75HP CHRA (TD02)"
+    },
+    {
+      "title": "PEUGEOT BERLINGO / 308 / 3008 / COMBO E 1.5 HDi TURBO",
+      "turboCode": "Şasi / turbo etiketiyle doğrulayın",
+      "vehicle": "BERLINGO / 308 / 3008 / COMBO E 1.5 HDi TURBO"
+    },
+    {
+      "title": "PEUGEOT BOXER OTOBÜS 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "PEUGEOT BOXER OTOBÜS"
+    },
+    {
+      "title": "PEUGEOT BOXER PLATFORM 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "PEUGEOT BOXER PLATFORM"
+    },
+    {
+      "title": "PEUGEOT ŞASİ 1.9 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "PEUGEOT ŞASİ"
+    },
+    {
+      "title": "RENAULT CLIO 4 HATCHBACK 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT CLIO 4 HATCHBACK"
+    },
+    {
+      "title": "RENAULT FLUENCE 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT FLUENCE"
+    },
+    {
+      "title": "RENAULT GRAND KANGOO 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT GRAND KANGOO"
+    },
+    {
+      "title": "RENAULT KANGOO 2 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT KANGOO 2"
+    },
+    {
+      "title": "RENAULT KANGOO 2 EXPRESS 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT KANGOO 2 EXPRESS"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 HATCHBACK 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4 HATCHBACK"
+    },
+    {
+      "title": "RENAULT TALISMAN SEDAN 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT TALISMAN SEDAN"
+    },
+    {
+      "title": "SUZUKI GRAND VITARA 1.9D 125/130HP KOMPLE TURBO (GT17)",
+      "turboCode": "GT17",
+      "vehicle": "GRAND VITARA 1.9D 125/130HP KOMPLE TURBO (GT17)"
+    },
+    {
+      "title": "TÜMOSAN 3 SİLİNDİR TRAKTÖR KOMPLE TURBO (C12)",
+      "turboCode": "C12",
+      "vehicle": "TÜMOSAN 3 SİLİNDİR TRAKTÖR KOMPLE TURBO (C12)"
+    },
+    {
+      "title": "TÜMOSAN 3 SİLİNDİR TRAKTÖR KOMPLE TURBO (C12) CZ TİPİ",
+      "turboCode": "",
+      "vehicle": "TÜMOSAN 3 SİLİNDİR TRAKTÖR KOMPLE TURBO (C12) CZ TİPİ"
+    },
+    {
+      "title": "TÜMOSAN TRAKTÖR REKOR YAĞ GİRİŞLİ KOMPLE TURBO (C12) CZ TİPİ",
+      "turboCode": "",
+      "vehicle": "TÜMOSAN TRAKTÖR REKOR YAĞ GİRİŞLİ KOMPLE TURBO (C12) CZ TİPİ"
+    },
+    {
+      "title": "TÜMOSAN TRAKTÖR YENİ MODEL KOMPLE TURBO (C13) CZ TİPİ",
+      "turboCode": "",
+      "vehicle": "TÜMOSAN TRAKTÖR YENİ MODEL KOMPLE TURBO (C13) CZ TİPİ"
+    },
+    {
+      "title": "VW / SKODA / SEAT / AUDI ORJINAL KOMPLE TURBO (TD04)",
+      "turboCode": "TD04",
+      "vehicle": "VW / SKODA / SEAT / AUDI ORJINAL KOMPLE TURBO (TD04)"
+    },
+    {
+      "title": "VW GOLF/SEAT LEON 1.4TSI 122HP EGZOZ MANIFOLDU",
+      "turboCode": "",
+      "vehicle": "VW GOLF/SEAT LEON 1.4TSI 122HP EGZOZ MANIFOLDU"
+    },
+    {
+      "title": "VW/AUDI 2.0 TSi/TFSi 200HP EGZOZ MANIFOLDU",
+      "turboCode": "",
+      "vehicle": "VW/AUDI 2.0 TSi/TFSi 200HP EGZOZ MANIFOLDU"
+    }
+  ],
+  "note": "Source photos, image URLs, prices, stock levels and sales text were not imported. Descriptions are generated from technical facts."
+}
