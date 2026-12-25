@@ -6,9 +6,9 @@
   "uniqueProductUrls": 2983,
   "detailPagesSucceeded": 2983,
   "detailPagesFailed": 0,
-  "deduplicatedProducts": 1660,
-  "duplicateRecordsSkipped": 1323,
-  "missingOEMCount": 79,
+  "deduplicatedProducts": 2982,
+  "duplicateRecordsSkipped": 1,
+  "missingOEMCount": 113,
   "errors": [],
   "missingOEM": [
     {
@@ -37,7 +37,17 @@
       "vehicle": "BMW 3 SEDAN"
     },
     {
+      "title": "BMW 3 SEDAN 3.0 150 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 3 SEDAN"
+    },
+    {
       "title": "BMW 3 TOURING 2.9 150 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 3 TOURING"
+    },
+    {
+      "title": "BMW 3 TOURING 3.0 150 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "BMW 3 TOURING"
     },
@@ -48,7 +58,7 @@
     },
     {
       "title": "BMW 320D X3 XDRIVE F25 EURO 3 2011-2016",
-      "turboCode": "2016",
+      "turboCode": "",
       "vehicle": "320D X3 XDRIVE F25 EURO 3 2011-2016"
     },
     {
@@ -57,7 +67,17 @@
       "vehicle": "BMW 5 SEDAN"
     },
     {
+      "title": "BMW 5 SEDAN 3.0 193 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 5 SEDAN"
+    },
+    {
       "title": "BMW 5 TOURING 2.9 193 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW 5 TOURING"
+    },
+    {
+      "title": "BMW 5 TOURING 3.0 193 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "BMW 5 TOURING"
     },
@@ -78,6 +98,11 @@
     },
     {
       "title": "BMW X5 2.9 218 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "BMW X5"
+    },
+    {
+      "title": "BMW X5 3.0 218 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "BMW X5"
     },
@@ -117,7 +142,22 @@
       "vehicle": "DACIA DUSTER 2"
     },
     {
+      "title": "DACIA DUSTER 2 1.5 dCi 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER 2"
+    },
+    {
+      "title": "DACIA DUSTER 2 1.5 dCi 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER 2"
+    },
+    {
       "title": "DACIA DUSTER PANELVAN 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA DUSTER PANELVAN"
+    },
+    {
+      "title": "DACIA DUSTER PANELVAN 1.5 dCi 109 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "DACIA DUSTER PANELVAN"
     },
@@ -128,6 +168,11 @@
     },
     {
       "title": "DACIA LODGY 1.5 dCi 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "DACIA LODGY"
+    },
+    {
+      "title": "DACIA LODGY 1.5 dCi 110 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "DACIA LODGY"
     },
@@ -168,6 +213,51 @@
     },
     {
       "title": "INFINITI Q30 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 CDI 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 CDI 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 90 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 91 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "INFINITI Q30"
+    },
+    {
+      "title": "INFINITI Q30 1.5 dCi 95 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "INFINITI Q30"
     },
@@ -242,7 +332,17 @@
       "vehicle": "MERCEDES-BENZ A-SERISI"
     },
     {
+      "title": "MERCEDES-BENZ A-SERISI 1.5 CDI 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ A-SERISI"
+    },
+    {
       "title": "MERCEDES-BENZ B-SERISI 1.5 CDI 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "MERCEDES-BENZ B-SERISI"
+    },
+    {
+      "title": "MERCEDES-BENZ B-SERISI 1.5 CDI 90 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "MERCEDES-BENZ B-SERISI"
     },
@@ -337,7 +437,17 @@
       "vehicle": "RENAULT FLUENCE"
     },
     {
+      "title": "RENAULT FLUENCE 1.5 dCi 95 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT FLUENCE"
+    },
+    {
       "title": "RENAULT GRAND KANGOO 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT GRAND KANGOO"
+    },
+    {
+      "title": "RENAULT GRAND KANGOO 1.5 dCi 91 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "RENAULT GRAND KANGOO"
     },
@@ -347,7 +457,17 @@
       "vehicle": "RENAULT KANGOO 2"
     },
     {
+      "title": "RENAULT KANGOO 2 1.5 dCi 91 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT KANGOO 2"
+    },
+    {
       "title": "RENAULT KANGOO 2 EXPRESS 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT KANGOO 2 EXPRESS"
+    },
+    {
+      "title": "RENAULT KANGOO 2 EXPRESS 1.5 dCi 91 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "RENAULT KANGOO 2 EXPRESS"
     },
@@ -357,7 +477,57 @@
       "vehicle": "RENAULT MEGANE 4"
     },
     {
+      "title": "RENAULT MEGANE 4 1.5 CDI 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 CDI 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 109 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 109 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 90 HP 4X4 KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 90 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 91 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
+      "title": "RENAULT MEGANE 4 1.5 dCi 95 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4"
+    },
+    {
       "title": "RENAULT MEGANE 4 HATCHBACK 1.5 dCi 110 HP KOMPLE TURBO",
+      "turboCode": "",
+      "vehicle": "RENAULT MEGANE 4 HATCHBACK"
+    },
+    {
+      "title": "RENAULT MEGANE 4 HATCHBACK 1.5 dCi 90 HP KOMPLE TURBO",
       "turboCode": "",
       "vehicle": "RENAULT MEGANE 4 HATCHBACK"
     },
