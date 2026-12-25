@@ -140,22 +140,28 @@ def parse_product(url):
     product_type = value_after(lines, r"Ürün tipi|Ürün Türü") or ""
     product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok\s*/\s*Kaynak Kodu|Stok kodu|Kaynak Ürün Kodu|Ürün kodu")
     vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
-    engine = value_after(lines, r"Motor bilgisi|Motor kodu|Motor")
-    if not engine and vehicle:
-        engine_match = re.search(r"\b\d+(?:[.,]\d+)?\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\s+\d+\s*(?:HP|PS|BG))?\b", vehicle, re.I)
-        if not engine_match:
-            engine_match = re.search(r"\b[A-Z0-9]{3,}-[A-Z0-9]{2,}\b", vehicle, re.I)
-        if engine_match: engine = engine_match.group(0).strip()
+    # Motor field must contain technical engine data, never contact or sales text.
+    engine = value_after(lines, r"Motor / Güç Bilgisi|Motor bilgisi|Motor kodu|Motor")
+    if re.search(r"(?i)ara|telefon|\\+?90|0\\d{3}\\s*\\d{3}", engine or "") or len(engine or "") > 70:
+        engine = ""
+    engine_source = " ".join([title, vehicle])
+    engine_match = re.search(r"\\b\\d+(?:[.,]\\d+)?\\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\\s*[-/]?\\s*\\d{2,3}\\s*(?:HP|PS|BG))?\\b", engine_source, re.I)
+    if engine_match:
+        engine = engine_match.group(0).strip()
     refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
     refs = []
     for token in re.findall(r"[A-Z0-9][A-Z0-9./_-]{2,}", refs_text.upper()):
         if re.search(r"\d", token) and token not in refs: refs.append(token)
     # Primary reference can be explicitly listed, or included at the end of the product title.
     main_ref = value_after(lines, r"Ana Referans|Turbo Numarası|Turbo Referansı")
-    code_match = re.search(r"(?:–|-)\s*([A-Z0-9][A-Z0-9./_-]{2,})\s*$", title.upper())
+    code_match = re.search(r"(?:–|-)\\s*([A-Z0-9][A-Z0-9./_-]{2,})\\s*$", title.upper())
     if not code_match:
-        code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
-    turbo_code = (code_match.group(1) if code_match else (main_ref or (refs[0] if refs else "")))
+        code_match = re.search(r"\\(([A-Z0-9][A-Z0-9./_-]{2,})\\)\\s*$", title.upper())
+    candidate_code = code_match.group(1) if code_match else ""
+    # A bare year/horsepower value is not a turbo reference code.
+    if candidate_code and (candidate_code.isdigit() or re.fullmatch(r"(?:19|20)\\d{2}(?:[-/]\\d{2,4})?", candidate_code)):
+        candidate_code = ""
+    turbo_code = candidate_code or main_ref or (refs[0] if refs else "")
     reference_codes = list(refs)
     if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
     features = after_heading(lines, [r"Ürün Açıklaması", r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
@@ -255,7 +261,8 @@ def main():
     dedup, seen = [], set()
     duplicates = []
     for p in sorted(products, key=lambda x:(x["title"], x["slug"])):
-        key = "|".join([p.get("turboCode","").upper(), p.get("vehicleBrand","").upper(), p.get("vehicleModel","").upper(), p.get("engine","").upper(), p.get("category","").upper()])
+        # Preserve distinct titles and applications; only collapse the same catalog item.
+        key = "|".join([p.get("title","").upper(), p.get("vehicleBrand","").upper(), p.get("vehicleModel","").upper(), p.get("engine","").upper(), p.get("turboCode","").upper(), p.get("productCode","").upper(), p.get("subCategory","").upper()])
         if key in seen:
             duplicates.append(p["title"])
             continue
