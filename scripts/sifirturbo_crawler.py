@@ -179,7 +179,8 @@ def parse_product(url):
     if not code_match:
         code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
     turbo_code = code_match.group(1) if code_match else (refs[0] if refs else "")
-    if turbo_code and turbo_code not in refs: refs.insert(0, turbo_code)
+    reference_codes = list(refs)
+    if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
     features = after_heading(lines, [r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
     # Category/type is derived from explicit product type first, then page taxonomy/title.
     low = (product_type + " " + title).lower()
@@ -209,14 +210,15 @@ def parse_product(url):
     if not technical:
         technical = "Ürün tipi: " + (product_type or subcategory)
         if engine: technical += ". Motor: " + engine
-        if refs: technical += ". Referans numaraları: " + ", ".join(refs)
+        if reference_codes: technical += ". Referans numaraları: " + ", ".join(reference_codes)
     description_parts = []
     description_parts.append(title)
     if product_type: description_parts.append("Ürün tipi: " + product_type)
     if vehicle: description_parts.append("Uyumlu araç: " + vehicle)
     if engine: description_parts.append("Motor: " + engine)
     if product_code: description_parts.append("Ürün kodu: " + product_code)
-    if refs: description_parts.append("Referans / OEM numaraları: " + ", ".join(refs))
+    if reference_codes: description_parts.append("Turbo / üretici referansları: " + ", ".join(reference_codes))
+    if refs: description_parts.append("OEM numaraları: " + ", ".join(refs))
     if technical: description_parts.append("Teknik bilgiler: " + technical)
     description = ". ".join(x.rstrip(". ") for x in description_parts if x)
     slug_base = re.sub(r"[^a-z0-9]+", "-", title.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")).strip("-")
@@ -234,7 +236,7 @@ def parse_product(url):
         "seoContent": description + "\n\nBu sayfadaki ürün görseli temsilidir. Sipariş öncesinde araç motor kodu ve mevcut turbo üzerindeki referans numarası karşılaştırılmalıdır.",
         "compatibility": [vehicle + (" — " + engine if engine else "")] if vehicle else [],
         "visible": True, "category": category, "subCategory": subcategory,
-        "productCode": product_code, "referenceCodes": refs, "oemNumbers": refs,
+        "productCode": product_code, "referenceCodes": reference_codes, "oemNumbers": refs,
         "technicalFeatures": technical
     }, {"url": url, "title": title, "productCode": product_code, "oemCount": len(refs), "category": category, "subCategory": subcategory}
 
