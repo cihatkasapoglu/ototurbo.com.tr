@@ -22,3 +22,6 @@
 
 /* Respect the HTML hidden flag even when global img styles are applied. */
 img[hidden]{display:none!important}
+
+/* Shared illustrative product image notice */
+.representative-note{display:block;padding:6px 10px;font-size:12px;font-weight:700;letter-spacing:.02em;color:#4b5563;text-align:center;background:#eef1f4;border-radius:0 0 8px 8px}
