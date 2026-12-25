@@ -1,4 +1,5 @@
 name: SifirTurbo catalog crawler
+# Trigger refreshed staging extraction after parser quality improvements.
 # Refresh staging crawl after parser and slug QA fixes
 on:
   push:
