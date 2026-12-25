@@ -142,7 +142,7 @@ def parse_product(url):
     vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
     # Motor field must contain technical engine data, never contact or sales text.
     engine = value_after(lines, r"Motor / Güç Bilgisi|Motor bilgisi|Motor kodu|Motor")
-    if re.search(r"(?i)ara|telefon|\\+?90|0\\d{3}\\s*\\d{3}", engine or "") or len(engine or "") > 70:
+    if re.search(r"(?i)\\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\\b|(?:\\+?90|0)\\s*\\d{3}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2}", engine or "") or len(engine or "") > 70:
         engine = ""
     engine_source = " ".join([title, vehicle])
     engine_match = re.search(r"\\b\\d+(?:[.,]\\d+)?\\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\\s*[-/]?\\s*\\d{2,3}\\s*(?:HP|PS|BG))?\\b", engine_source, re.I)
