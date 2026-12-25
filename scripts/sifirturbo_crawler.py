@@ -139,9 +139,9 @@ def parse_product(url):
     full = "\n".join(lines)
     product_type = value_after(lines, r"Ürün tipi|Ürün Türü") or ""
     product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok\s*/\s*Kaynak Kodu|Stok kodu|Kaynak Ürün Kodu|Ürün kodu")
-    vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
+    vehicle = value_after(lines, r"Araç\s*/\s*Uygulama|Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
     # Motor field must contain technical engine data, never contact or sales text.
-    engine = value_after(lines, r"Motor / Güç Bilgisi|Motor bilgisi|Motor kodu|Motor")
+    engine = value_after(lines, r"Motor\s*/\s*Güç\s*Bilgisi|Motor bilgisi|Motor kodu|Motor")
     if re.search(r"(?i)\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\b|(?:\+?90|0)\s*\d{3}\s*\d{3}\s*\d{2}\s*\d{2}", engine or "") or len(engine or "") > 70:
         engine = ""
     engine_source = " ".join([title, vehicle])
