@@ -73,12 +73,16 @@ def listing_product_urls(html):
 
 def discover_urls():
     urls = set()
+    sitemap_products = set()
     sitemap_seen = set()
-    sitemap_roots = [BASE + "/sitemap.xml"]
-    for sm in sitemap_roots:
-        urls |= parse_xml_urls(sm, sitemap_seen)
-    sitemap_products = {u for u in urls if is_product_url(u)}
-    print("Sitemap product candidates:", len(sitemap_products))
+    try:
+        index = BeautifulSoup(get(BASE + "/sitemap.xml"), "xml")
+        product_maps = [loc.get_text(strip=True) for loc in index.find_all("loc") if "urunler" in urlparse(loc.get_text(strip=True)).path.lower()]
+        for sm in product_maps:
+            sitemap_products |= {u for u in parse_xml_urls(sm, sitemap_seen) if is_product_url(u)}
+    except Exception as e:
+        print("Sitemap index error:", str(e)[:180])
+    print("Product sitemap candidates:", len(sitemap_products))
 
     listing_pages = {ROOT}
     # Main zero-turbo listing has 97 pages. Category routes are also discovered from its navigation.
