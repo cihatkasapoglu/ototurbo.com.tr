@@ -184,7 +184,7 @@ def parse_product(url):
     code_match = re.search(r"(?:–|-)\s*([A-Z0-9][A-Z0-9./_-]{2,})\s*$", title.upper())
     if not code_match:
         code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
-    turbo_code = main_ref or (code_match.group(1) if code_match else (refs[0] if refs else ""))
+    turbo_code = (code_match.group(1) if code_match else (main_ref or (refs[0] if refs else "")))
     reference_codes = list(refs)
     if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
     features = after_heading(lines, [r"Ürün Açıklaması", r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
@@ -232,6 +232,7 @@ def parse_product(url):
     if vehicle: description_parts.append("Uyumlu araç: " + vehicle)
     if engine: description_parts.append("Motor: " + engine)
     if product_code: description_parts.append("Ürün kodu: " + product_code)
+    if main_ref: description_parts.append("Ana referans: " + main_ref)
     if reference_codes: description_parts.append("Turbo / üretici referansları: " + ", ".join(reference_codes))
     if refs: description_parts.append("OEM / üretici referansları (kaynakta ayrımı belirtilmemiş): " + ", ".join(refs))
     if technical: description_parts.append("Teknik bilgiler: " + technical)
@@ -251,7 +252,7 @@ def parse_product(url):
         "seoContent": description + "\n\nBu sayfadaki ürün görseli temsilidir. Sipariş öncesinde araç motor kodu ve mevcut turbo üzerindeki referans numarası karşılaştırılmalıdır.",
         "compatibility": [vehicle + (" — " + engine if engine else "")] if vehicle else [],
         "visible": True, "category": category, "subCategory": subcategory,
-        "productCode": product_code, "referenceCodes": reference_codes, "oemNumbers": refs,
+        "productCode": product_code, "mainReference": main_ref, "referenceCodes": reference_codes, "oemNumbers": refs,
         "referenceClassification": "Kaynakta OEM ve turbo üreticisi referansları ayrı sınıflandırılmamış" if refs else "",
         "technicalFeatures": technical
     }, {"url": url, "title": title, "productCode": product_code, "oemCount": len(refs), "category": category, "subCategory": subcategory}
