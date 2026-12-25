@@ -1,0 +1,279 @@
+#!/usr/bin/env python3
+import json, re, time, hashlib, argparse, concurrent.futures, threading
+from pathlib import Path
+from urllib.parse import urljoin, urlparse, unquote
+import requests
+from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+BASE = "https://www.sifirturbo.com"
+ROOT = BASE + "/sifir-turbo"
+HEADERS = {"User-Agent": "OtoTurboCatalogResearch/1.0 (+https://ototurbo.com.tr; technical catalog indexing)", "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.7"}
+THREAD = threading.local()
+LOCK = threading.Lock()
+
+def session():
+    if not hasattr(THREAD, "session"):
+        s = requests.Session()
+        s.headers.update(HEADERS)
+        retry = Retry(total=4, backoff_factor=1.0, status_forcelist=[429,500,502,503,504], allowed_methods=["GET"])
+        s.mount("https://", HTTPAdapter(max_retries=retry, pool_connections=8, pool_maxsize=8))
+        THREAD.session = s
+    return THREAD.session
+
+def get(url):
+    r = session().get(url, timeout=30)
+    r.raise_for_status()
+    return r.text
+
+def norm_url(href):
+    if not href: return ""
+    u = urljoin(BASE, href.strip())
+    p = urlparse(u)
+    if p.netloc.lower() not in ("www.sifirturbo.com", "sifirturbo.com"): return ""
+    if p.scheme != "https": u = u.replace("http://", "https://", 1)
+    return u.split("#")[0]
+
+def parse_xml_urls(xml_url, seen=None):
+    seen = seen or set()
+    found = set()
+    try:
+        soup = BeautifulSoup(get(xml_url), "xml")
+        for loc in soup.find_all("loc"):
+            u = loc.get_text(strip=True)
+            if not u: continue
+            if u.lower().endswith(".xml") and u not in seen:
+                seen.add(u)
+                found |= parse_xml_urls(u, seen)
+            else:
+                found.add(u)
+    except Exception as e:
+        print("Sitemap error", xml_url, str(e)[:180])
+    return found
+
+def is_product_url(url):
+    p = urlparse(url)
+    path = unquote(p.path).strip("/")
+    if not path or "/" in path: return False
+    low = path.lower()
+    excluded = ["sifir-turbo", "yenilenmis-turbo", "wastegate", "egzoz-salyangozu", "iletisim", "hakkimizda", "gizlilik", "uyelik", "sepet", "hesabim", "blog", "yardim"]
+    if any(x in low for x in excluded): return False
+    return len(path) >= 24 and "-" in path
+
+def listing_product_urls(html):
+    soup = BeautifulSoup(html, "html.parser")
+    out = set()
+    for a in soup.select("a[href]"):
+        href = norm_url(a.get("href"))
+        txt = a.get_text(" ", strip=True)
+        if href and is_product_url(href) and (len(txt) >= 12 or len(urlparse(href).path) >= 35):
+            out.add(href)
+    return out
+
+def discover_urls():
+    urls = set()
+    sitemap_seen = set()
+    sitemap_roots = [BASE + "/sitemap.xml"]
+    for sm in sitemap_roots:
+        urls |= parse_xml_urls(sm, sitemap_seen)
+    sitemap_products = {u for u in urls if is_product_url(u)}
+    print("Sitemap product candidates:", len(sitemap_products))
+
+    listing_pages = {ROOT}
+    # Main zero-turbo listing has 97 pages. Category routes are also discovered from its navigation.
+    for n in range(2, 98):
+        listing_pages.add(ROOT + "&pages=" + str(n))
+    try:
+        first = get(ROOT)
+        soup = BeautifulSoup(first, "html.parser")
+        for a in soup.select("a[href]"):
+            href = norm_url(a.get("href"))
+            if not href: continue
+            path = urlparse(href).path.lower()
+            if any(k in path for k in ["sifir-turbo", "yenilenmis-turbo", "wastegate", "egzoz-salyangozu", "manifold"]):
+                if "pages=" not in href and href != ROOT and not is_product_url(href):
+                    listing_pages.add(href)
+                if "pages=" in href and not is_product_url(href):
+                    listing_pages.add(href)
+    except Exception as e:
+        print("Main listing error:", str(e)[:180])
+
+    page_urls = set()
+    # Crawl listing pages; add pagination links encountered on each page, bounded to 300 pages.
+    queue = list(listing_pages)
+    visited = set()
+    while queue and len(visited) < 300:
+        page = queue.pop(0)
+        if page in visited: continue
+        visited.add(page)
+        try:
+            html = get(page)
+            page_urls |= listing_product_urls(html)
+            soup = BeautifulSoup(html, "html.parser")
+            for a in soup.select("a[href]"):
+                href = norm_url(a.get("href"))
+                if href and not is_product_url(href) and "pages=" in href and href not in visited and href not in queue:
+                    if any(k in urlparse(href).path.lower() for k in ["turbo", "salyangoz", "manifold"]):
+                        queue.append(href)
+        except Exception as e:
+            print("Listing page failed:", page, str(e)[:140])
+        time.sleep(0.15)
+    all_products = sitemap_products | page_urls
+    print("Listing pages visited:", len(visited), "listing product candidates:", len(page_urls), "combined:", len(all_products))
+    return sorted(all_products), len(visited), len(sitemap_products), len(page_urls)
+
+def clean_lines(soup):
+    return [re.sub(r"\s+", " ", x).strip() for x in soup.get_text("\n", strip=True).splitlines() if x.strip()]
+
+def after_heading(lines, start_patterns, stop_patterns):
+    start = None
+    for i, line in enumerate(lines):
+        if any(re.search(p, line, re.I) for p in start_patterns):
+            start = i + 1
+            break
+    if start is None: return ""
+    end = len(lines)
+    for i in range(start, len(lines)):
+        if any(re.search(p, lines[i], re.I) for p in stop_patterns):
+            end = i
+            break
+    return " ".join(lines[start:end]).strip()
+
+def value_after(lines, pattern):
+    for i, line in enumerate(lines):
+        m = re.search(pattern + r"\s*[:：]\s*(.*)", line, re.I)
+        if m and m.group(1).strip(): return m.group(1).strip()
+        if re.search(pattern + r"\s*$", line, re.I) and i + 1 < len(lines): return lines[i+1].strip()
+    return ""
+
+def parse_product(url):
+    html = get(url)
+    soup = BeautifulSoup(html, "html.parser")
+    lines = clean_lines(soup)
+    h1 = soup.find("h1")
+    title = re.sub(r"\s+", " ", h1.get_text(" ", strip=True) if h1 else (soup.title.get_text(" ", strip=True) if soup.title else "")).strip()
+    if not title or len(title) < 8:
+        raise ValueError("Ürün başlığı bulunamadı")
+    full = "\n".join(lines)
+    product_type = value_after(lines, r"Ürün tipi") or ""
+    product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok kodu|Ürün kodu")
+    vehicle = value_after(lines, r"Uyumlu araç|Araç uygulaması|Araç")
+    engine = value_after(lines, r"Motor")
+    refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Montaj Öncesi Kontrol", r"Teknik Özellik", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri"])
+    refs = []
+    for token in re.findall(r"[A-Z0-9][A-Z0-9./_-]{3,}", refs_text.upper()):
+        if token not in refs: refs.append(token)
+    # The product's own turbo reference is usually at the end of the H1 or in parentheses.
+    code_match = re.search(r"(?:–|-)\s*([A-Z0-9][A-Z0-9./_-]{2,})\s*$", title.upper())
+    if not code_match:
+        code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
+    turbo_code = code_match.group(1) if code_match else (refs[0] if refs else "")
+    if turbo_code and turbo_code not in refs: refs.insert(0, turbo_code)
+    features = after_heading(lines, [r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
+    # Category/type is derived from explicit product type first, then page taxonomy/title.
+    low = (product_type + " " + title).lower()
+    if "wastegate" in low or "aktüatör" in low or "actuator" in low:
+        category, subcategory = "Turbo Parçaları", "Wastegate ve Aktüatör"
+    elif "salyangoz" in low or "manifold" in low:
+        category, subcategory = "Turbo Parçaları", "Egzoz Salyangozu ve Manifold"
+    elif "chra" in low or "kartuş" in low or "kartus" in low:
+        category, subcategory = "Turbo Parçaları", "CHRA / Kartuş"
+    elif "yenilenmiş" in low or "revizyon" in low:
+        category, subcategory = "Yenilenmiş Turbo", "Komple Turbo"
+    else:
+        category, subcategory = "Sıfır Turbo", (product_type.title() if product_type else "Komple Turbo")
+    # Vehicle brand/model: use explicit fitment when available; do not infer an OEM manufacturer as car brand.
+    brand = ""
+    brand_names = ["MERCEDES-BENZ","MERCEDES","VOLKSWAGEN","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","CİTROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS"]
+    probe = (vehicle + " " + title).upper()
+    for b in sorted(brand_names, key=len, reverse=True):
+        if b in probe:
+            brand = b.title().replace("Mercedes-Benz","Mercedes-Benz").replace("Vw","VW")
+            break
+    if not vehicle:
+        vehicle = title
+        if brand and vehicle.upper().startswith(brand.upper()): vehicle = vehicle[len(brand):].strip(" -–")
+    # Technical details are factual; generic sales boilerplate and all pricing/stock availability are excluded.
+    technical = features
+    if not technical:
+        technical = "Ürün tipi: " + (product_type or subcategory)
+        if engine: technical += ". Motor: " + engine
+        if refs: technical += ". Referans numaraları: " + ", ".join(refs)
+    description_parts = []
+    description_parts.append(title)
+    if product_type: description_parts.append("Ürün tipi: " + product_type)
+    if vehicle: description_parts.append("Uyumlu araç: " + vehicle)
+    if engine: description_parts.append("Motor: " + engine)
+    if product_code: description_parts.append("Ürün kodu: " + product_code)
+    if refs: description_parts.append("Referans / OEM numaraları: " + ", ".join(refs))
+    if technical: description_parts.append("Teknik bilgiler: " + technical)
+    description = ". ".join(x.rstrip(". ") for x in description_parts if x)
+    slug_base = re.sub(r"[^a-z0-9]+", "-", title.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")).strip("-")
+    slug = slug_base[:110].strip("-")
+    if not slug: slug = hashlib.sha1(url.encode()).hexdigest()[:16]
+    return {
+        "slug": slug, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
+        "engine": engine, "turboBrand": "", "turboCode": turbo_code,
+        "image": "assets/temsiliturbo.svg", "imageAlt": "Temsili turboşarj görseli",
+        "shortDescription": (vehicle + " " + (engine + " " if engine else "") + "uygulaması için " + (product_type.lower() if product_type else subcategory.lower()) + ". Temsili görseldir.")[:220],
+        "description": description + " Görsel temsilidir; gerçek ürün görseli değildir.",
+        "seoTitle": (title + " | OtoTurbo.com.tr")[:65],
+        "metaDescription": (title + " için turbo kodu, OEM referansları ve araç/motor uyumluluk bilgileri. Görsel temsilidir.")[:155],
+        "keywords": list(dict.fromkeys([x for x in [title.lower(), (brand + " turbo").strip().lower(), turbo_code.lower() if turbo_code else ""] if x])),
+        "seoContent": description + "\n\nBu sayfadaki ürün görseli temsilidir. Sipariş öncesinde araç motor kodu ve mevcut turbo üzerindeki referans numarası karşılaştırılmalıdır.",
+        "compatibility": [vehicle + (" — " + engine if engine else "")] if vehicle else [],
+        "visible": True, "category": category, "subCategory": subcategory,
+        "productCode": product_code, "referenceCodes": refs, "oemNumbers": refs,
+        "technicalFeatures": technical
+    }, {"url": url, "title": title, "productCode": product_code, "oemCount": len(refs), "category": category, "subCategory": subcategory}
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--workers", type=int, default=4)
+    args = ap.parse_args()
+    urls, listing_count, sitemap_count, listing_count_products = discover_urls()
+    products, errors = [], []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,args.workers)) as ex:
+        futures = {ex.submit(parse_product,u):u for u in urls}
+        done = 0
+        for fut in concurrent.futures.as_completed(futures):
+            url = futures[fut]
+            done += 1
+            try:
+                p, log = fut.result()
+                products.append(p)
+                log["status"] = "ok"
+            except Exception as e:
+                log = {"url":url, "status":"error", "error":str(e)[:350]}
+                errors.append(log)
+            if done % 100 == 0:
+                print("Detail pages:", done, "/", len(urls))
+            with LOCK:
+                pass
+    # Deduplicate exact vehicle+part identity, preserving different vehicle applications.
+    dedup, seen = [], set()
+    duplicates = []
+    for p in sorted(products, key=lambda x:(x["title"], x["slug"])):
+        key = "|".join([p.get("turboCode","").upper(), p.get("vehicleBrand","").upper(), p.get("vehicleModel","").upper(), p.get("engine","").upper(), p.get("category","").upper()])
+        if key in seen:
+            duplicates.append(p["title"])
+            continue
+        seen.add(key)
+        dedup.append(p)
+    missing_oem = [{"title":p["title"],"turboCode":p["turboCode"],"vehicle":p["vehicleModel"]} for p in dedup if not p.get("oemNumbers")]
+    report = {
+        "target": ROOT, "listingPagesScanned": listing_count, "sitemapProductUrls": sitemap_count,
+        "listingProductUrls": listing_count_products, "uniqueProductUrls": len(urls),
+        "detailPagesSucceeded": len(products), "detailPagesFailed": len(errors),
+        "deduplicatedProducts": len(dedup), "duplicateRecordsSkipped": len(duplicates),
+        "missingOEMCount": len(missing_oem), "errors": errors, "missingOEM": missing_oem,
+        "note": "Source photos, image URLs, prices, stock levels and sales text were not imported. Descriptions are generated from technical facts."
+    }
+    Path("data").mkdir(exist_ok=True)
+    Path("data/sifirturbo-import.json").write_text(json.dumps(dedup,ensure_ascii=False,indent=2),encoding="utf-8")
+    Path("data/sifirturbo-crawl-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    print(json.dumps({k:v for k,v in report.items() if k not in ("errors","missingOEM")},ensure_ascii=False,indent=2))
+
+if __name__ == "__main__":
+    main()
