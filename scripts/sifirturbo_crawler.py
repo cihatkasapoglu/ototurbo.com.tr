@@ -145,7 +145,7 @@ def parse_product(url):
     if re.search(r"(?i)\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\b|(?:\+?90|0)\s*\d{3}\s*\d{3}\s*\d{2}\s*\d{2}", engine or "") or len(engine or "") > 70:
         engine = ""
     engine_source = " ".join([title, vehicle])
-    engine_match = re.search(r"\b\d+(?:[.,]\d+)?\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\s*[-/]?\s*\d{2,3}\s*(?:HP|PS|BG))?\b", engine_source, re.I)
+    engine_match = re.search(r"\b\d+(?:[.,]\d+)?\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D|TB|T-B|BLUEHDI|E-HDI|ECOTEC)(?:\s*[-/]?\s*\d{2,3}\s*(?:HP|PS|BG))?\b", engine_source, re.I)
     if engine_match:
         engine = engine_match.group(0).strip()
     refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
@@ -188,7 +188,7 @@ def parse_product(url):
                 break
     # Vehicle brand/model: use explicit fitment when available; do not infer an OEM manufacturer as car brand.
     brand = ""
-    brand_names = ["MERCEDES-BENZ","MERCEDES","VOLKSWAGEN","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","CİTROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS"]
+    brand_names = ["MERCEDES-BENZ","MERCEDES","DODGE","VOLKSWAGEN","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","CİTROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS"]
     probe = (vehicle + " " + title).upper()
     for b in sorted(brand_names, key=len, reverse=True):
         if b in probe:
@@ -218,7 +218,7 @@ def parse_product(url):
     slug = slug_base[:110].strip("-")
     if not slug: slug = hashlib.sha1(url.encode()).hexdigest()[:16]
     return {
-        "slug": slug, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
+        "slug": slug, "sourceUrl": url, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
         "engine": engine, "turboBrand": turbo_maker, "turboCode": turbo_code,
         "image": "assets/temsiliturbo.svg", "imageAlt": "Temsili turboşarj görseli",
         "shortDescription": (vehicle + " " + (engine + " " if engine else "") + "uygulaması için " + (product_type.lower() if product_type else subcategory.lower()) + ". Temsili görseldir.")[:220],
@@ -260,13 +260,18 @@ def main():
     # Deduplicate exact vehicle+part identity, preserving different vehicle applications.
     dedup, seen = [], set()
     duplicates = []
-    for p in sorted(products, key=lambda x:(x["title"], x["slug"])):
+    used_slugs = set()
+    for p in sorted(products, key=lambda x:(x["title"], x["slug"], x.get("sourceUrl",""))):
         # Preserve distinct titles and applications; only collapse the same catalog item.
         key = "|".join([p.get("title","").upper(), p.get("vehicleBrand","").upper(), p.get("vehicleModel","").upper(), p.get("engine","").upper(), p.get("turboCode","").upper(), p.get("productCode","").upper(), p.get("subCategory","").upper()])
         if key in seen:
             duplicates.append(p["title"])
             continue
         seen.add(key)
+        if p["slug"] in used_slugs:
+            suffix = hashlib.sha1(p.get("sourceUrl", p["title"]).encode("utf-8")).hexdigest()[:8]
+            p["slug"] = p["slug"][:100].rstrip("-") + "-" + suffix
+        used_slugs.add(p["slug"])
         dedup.append(p)
     missing_oem = [{"title":p["title"],"turboCode":p["turboCode"],"vehicle":p["vehicleModel"]} for p in dedup if not p.get("oemNumbers")]
     report = {
