@@ -4,12 +4,53 @@
   "sitemapProductUrls": 2983,
   "listingProductUrls": 28,
   "uniqueProductUrls": 2983,
-  "detailPagesSucceeded": 2983,
-  "detailPagesFailed": 0,
-  "deduplicatedProducts": 2982,
+  "detailPagesSucceeded": 2975,
+  "detailPagesFailed": 8,
+  "deduplicatedProducts": 2974,
   "duplicateRecordsSkipped": 1,
   "missingOEMCount": 113,
-  "errors": [],
+  "errors": [
+    {
+      "sourcePageId": "3b605f1abaa6",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-s-max-mk1-2-0-tdci-136-hp-komple-turbo-1483819"
+    },
+    {
+      "sourcePageId": "816eab04daef",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-s-max-mk1-2-0-tdci-115-hp-komple-turbo-1483819"
+    },
+    {
+      "sourcePageId": "7f751a2f53cd",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-s-max-mk2-2-0-komple-turbo-9-807-873-180"
+    },
+    {
+      "sourcePageId": "b502a5de7c83",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-transit-custom-v362-otobus-2-0-komple-turbo-gk2q6k682bb"
+    },
+    {
+      "sourcePageId": "f2c640f0fc49",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-transit-custom-v362-otobus-2-2-tdci-125-hp-komple-turbo-787556-5001k"
+    },
+    {
+      "sourcePageId": "4eef792c9337",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-transit-custom-2-0-tdci-ecoblue-170-hp-turbo-gt14-t-gt14-002-mfs"
+    },
+    {
+      "sourcePageId": "9419857e52ff",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-transit-custom-2-0-tdci-ecoblue-170-hp-turbo-gt14-t-gt14-012-mfs"
+    },
+    {
+      "sourcePageId": "34778c03e803",
+      "status": "error",
+      "error": "520 Server Error: <none> for url: https://www.sifirturbo.com/ford-transit-custom-v362-panel-van-2-2-tdci-125-hp-komple-turbo-787556-5001k"
+    }
+  ],
   "missingOEM": [
     {
       "title": "ALFA ROMEO 1.4TB 170HP SALYANGOZU",
