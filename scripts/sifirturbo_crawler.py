@@ -170,6 +170,11 @@ def parse_product(url):
     product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok\s*/\s*Kaynak Kodu|Stok kodu|Kaynak Ürün Kodu|Ürün kodu")
     vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
     engine = value_after(lines, r"Motor bilgisi|Motor kodu|Motor")
+    if not engine and vehicle:
+        engine_match = re.search(r"\b\d+(?:[.,]\d+)?\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\s+\d+\s*(?:HP|PS|BG))?\b", vehicle, re.I)
+        if not engine_match:
+            engine_match = re.search(r"\b[A-Z0-9]{3,}-[A-Z0-9]{2,}\b", vehicle, re.I)
+        if engine_match: engine = engine_match.group(0).strip()
     refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
     refs = []
     for token in re.findall(r"[A-Z0-9][A-Z0-9./_-]{2,}", refs_text.upper()):
@@ -228,7 +233,7 @@ def parse_product(url):
     if engine: description_parts.append("Motor: " + engine)
     if product_code: description_parts.append("Ürün kodu: " + product_code)
     if reference_codes: description_parts.append("Turbo / üretici referansları: " + ", ".join(reference_codes))
-    if refs: description_parts.append("OEM numaraları: " + ", ".join(refs))
+    if refs: description_parts.append("OEM / üretici referansları (kaynakta ayrımı belirtilmemiş): " + ", ".join(refs))
     if technical: description_parts.append("Teknik bilgiler: " + technical)
     description = ". ".join(x.rstrip(". ") for x in description_parts if x)
     slug_base = re.sub(r"[^a-z0-9]+", "-", title.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")).strip("-")
