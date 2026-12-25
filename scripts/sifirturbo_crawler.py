@@ -257,7 +257,7 @@ def main():
                 products.append(p)
                 log["status"] = "ok"
             except Exception as e:
-                log = {"url":url, "status":"error", "error":str(e)[:350]}
+                log = {"sourcePageId":hashlib.sha1(url.encode()).hexdigest()[:12], "status":"error", "error":str(e)[:350]}
                 errors.append(log)
             if done % 100 == 0:
                 print("Detail pages:", done, "/", len(urls))
