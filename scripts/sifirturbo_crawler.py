@@ -152,7 +152,13 @@ def parse_product(url):
     soup = BeautifulSoup(html, "html.parser")
     lines = clean_lines(soup)
     h1 = soup.find("h1")
-    title = re.sub(r"\s+", " ", h1.get_text(" ", strip=True) if h1 else (soup.title.get_text(" ", strip=True) if soup.title else "")).strip()
+    if h1:
+        h1copy = BeautifulSoup(str(h1), "html.parser").find("h1")
+        for link in h1copy.find_all("a"): link.decompose()
+        title_raw = h1copy.get_text(" ", strip=True)
+    else:
+        title_raw = soup.title.get_text(" ", strip=True) if soup.title else ""
+    title = re.sub(r"\s+", " ", title_raw).strip()
     if not title or len(title) < 8:
         raise ValueError("Ürün başlığı bulunamadı")
     full = "\n".join(lines)
