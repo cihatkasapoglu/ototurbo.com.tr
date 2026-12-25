@@ -154,7 +154,7 @@ def parse_product(url):
         if re.search(r"\d", token) and token not in refs: refs.append(token)
     # Primary reference can be explicitly listed, or included at the end of the product title.
     main_ref = value_after(lines, r"Ana Referans|Turbo Numarası|Turbo Referansı")
-    code_match = re.search(r"(?:–|-)\\s*([A-Z0-9][A-Z0-9./_-]{2,})\\s*$", title.upper())
+    code_match = re.search(r"(?:–|-)\s*([A-Z0-9][A-Z0-9./_-]{2,})\s*$", title.upper())
     if not code_match:
         code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
     candidate_code = code_match.group(1) if code_match else ""
