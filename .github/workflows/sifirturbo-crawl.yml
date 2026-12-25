@@ -1,4 +1,5 @@
 name: SifirTurbo catalog crawler
+# Refresh staging crawl after parser and slug QA fixes
 on:
   push:
     branches: ["main"]
