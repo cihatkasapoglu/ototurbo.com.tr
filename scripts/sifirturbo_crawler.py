@@ -146,7 +146,7 @@ def after_heading(lines, start_patterns, stop_patterns):
 
 def value_after(lines, pattern):
     for i, line in enumerate(lines):
-        m = re.search(r"(?:" + pattern + r")\s*[:：]\s*(.*)", line, re.I)
+        m = re.search(r"(?:" + pattern + r")\s*[:：|]\s*(.*)", line, re.I)
         if m and m.group(1).strip(): return m.group(1).strip()
         if re.search(pattern + r"\s*$", line, re.I) and i + 1 < len(lines): return lines[i+1].strip()
     return ""
@@ -166,22 +166,23 @@ def parse_product(url):
     if not title or len(title) < 8:
         raise ValueError("Ürün başlığı bulunamadı")
     full = "\n".join(lines)
-    product_type = value_after(lines, r"Ürün tipi") or ""
-    product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok kodu|Ürün kodu")
-    vehicle = value_after(lines, r"Uyumlu araç|Araç uygulaması|Araç")
-    engine = value_after(lines, r"Motor")
-    refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Montaj Öncesi Kontrol", r"Teknik Özellik", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri"])
+    product_type = value_after(lines, r"Ürün tipi|Ürün Türü") or ""
+    product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok\s*/\s*Kaynak Kodu|Stok kodu|Kaynak Ürün Kodu|Ürün kodu")
+    vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
+    engine = value_after(lines, r"Motor bilgisi|Motor kodu|Motor")
+    refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
     refs = []
-    for token in re.findall(r"[A-Z0-9][A-Z0-9./_-]{3,}", refs_text.upper()):
-        if token not in refs: refs.append(token)
-    # The product's own turbo reference is usually at the end of the H1 or in parentheses.
+    for token in re.findall(r"[A-Z0-9][A-Z0-9./_-]{2,}", refs_text.upper()):
+        if re.search(r"\d", token) and token not in refs: refs.append(token)
+    # Primary reference can be explicitly listed, or included at the end of the product title.
+    main_ref = value_after(lines, r"Ana Referans|Turbo Numarası|Turbo Referansı")
     code_match = re.search(r"(?:–|-)\s*([A-Z0-9][A-Z0-9./_-]{2,})\s*$", title.upper())
     if not code_match:
         code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
-    turbo_code = code_match.group(1) if code_match else (refs[0] if refs else "")
+    turbo_code = main_ref or (code_match.group(1) if code_match else (refs[0] if refs else ""))
     reference_codes = list(refs)
     if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
-    features = after_heading(lines, [r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
+    features = after_heading(lines, [r"Ürün Açıklaması", r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
     # Category/type is derived from explicit product type first, then page taxonomy/title.
     low = (product_type + " " + title).lower()
     if "wastegate" in low or "aktüatör" in low or "actuator" in low:
@@ -194,6 +195,15 @@ def parse_product(url):
         category, subcategory = "Yenilenmiş Turbo", "Komple Turbo"
     else:
         category, subcategory = "Sıfır Turbo", (product_type.title() if product_type else "Komple Turbo")
+    # Extract a manufacturer only when a recognized turbo maker is explicitly present in the reference section.
+    turbo_maker = ""
+    maker_names = ["GARRETT","BORGWARNER","IHI","MHI","MITSUBISHI","HOLSET","KKK","SCHWITZER","HITACHI","TOYOTA","HONEYWELL"]
+    for line in lines:
+        if "|" in line:
+            left = line.split("|",1)[0].strip().upper()
+            if left in maker_names:
+                turbo_maker = left.title()
+                break
     # Vehicle brand/model: use explicit fitment when available; do not infer an OEM manufacturer as car brand.
     brand = ""
     brand_names = ["MERCEDES-BENZ","MERCEDES","VOLKSWAGEN","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","CİTROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS"]
@@ -226,7 +236,7 @@ def parse_product(url):
     if not slug: slug = hashlib.sha1(url.encode()).hexdigest()[:16]
     return {
         "slug": slug, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
-        "engine": engine, "turboBrand": "", "turboCode": turbo_code,
+        "engine": engine, "turboBrand": turbo_maker, "turboCode": turbo_code,
         "image": "assets/temsiliturbo.svg", "imageAlt": "Temsili turboşarj görseli",
         "shortDescription": (vehicle + " " + (engine + " " if engine else "") + "uygulaması için " + (product_type.lower() if product_type else subcategory.lower()) + ". Temsili görseldir.")[:220],
         "description": description + " Görsel temsilidir; gerçek ürün görseli değildir.",
@@ -237,6 +247,7 @@ def parse_product(url):
         "compatibility": [vehicle + (" — " + engine if engine else "")] if vehicle else [],
         "visible": True, "category": category, "subCategory": subcategory,
         "productCode": product_code, "referenceCodes": reference_codes, "oemNumbers": refs,
+        "referenceClassification": "Kaynakta OEM ve turbo üreticisi referansları ayrı sınıflandırılmamış" if refs else "",
         "technicalFeatures": technical
     }, {"url": url, "title": title, "productCode": product_code, "oemCount": len(refs), "category": category, "subCategory": subcategory}
 
