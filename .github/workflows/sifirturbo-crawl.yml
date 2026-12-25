@@ -30,6 +30,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin catalog/sifirturbo-import
+          git reset --mixed origin/catalog/sifirturbo-import
           git add data/sifirturbo-import.json data/sifirturbo-crawl-report.json
           git diff --cached --quiet || git commit -m "Add SifirTurbo crawl staging data"
           git push origin HEAD:catalog/sifirturbo-import
