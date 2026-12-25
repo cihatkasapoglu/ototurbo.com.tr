@@ -23,7 +23,7 @@ def session():
     return THREAD.session
 
 def get(url):
-    r = session().get(url, timeout=30)
+    r = session().get(url, timeout=18)
     r.raise_for_status()
     return r.text
 
@@ -85,44 +85,15 @@ def discover_urls():
     print("Product sitemap candidates:", len(sitemap_products))
 
     listing_pages = {ROOT}
-    # Main zero-turbo listing has 97 pages. Category routes are also discovered from its navigation.
-    for n in range(2, 98):
-        listing_pages.add(ROOT + "&pages=" + str(n))
+    page_urls = set()
+    visited = set()
     try:
-        first = get(ROOT)
-        soup = BeautifulSoup(first, "html.parser")
-        for a in soup.select("a[href]"):
-            href = norm_url(a.get("href"))
-            if not href: continue
-            path = urlparse(href).path.lower()
-            if any(k in path for k in ["sifir-turbo", "yenilenmis-turbo", "wastegate", "egzoz-salyangozu", "manifold"]):
-                if "pages=" not in href and href != ROOT and not is_product_url(href):
-                    listing_pages.add(href)
-                if "pages=" in href and not is_product_url(href):
-                    listing_pages.add(href)
+        html = get(ROOT)
+        visited.add(ROOT)
+        page_urls |= listing_product_urls(html)
     except Exception as e:
         print("Main listing error:", str(e)[:180])
-
-    page_urls = set()
-    # Crawl listing pages; add pagination links encountered on each page, bounded to 300 pages.
-    queue = list(listing_pages)
-    visited = set()
-    while queue and len(visited) < 300:
-        page = queue.pop(0)
-        if page in visited: continue
-        visited.add(page)
-        try:
-            html = get(page)
-            page_urls |= listing_product_urls(html)
-            soup = BeautifulSoup(html, "html.parser")
-            for a in soup.select("a[href]"):
-                href = norm_url(a.get("href"))
-                if href and not is_product_url(href) and "pages=" in href and href not in visited and href not in queue:
-                    if any(k in urlparse(href).path.lower() for k in ["turbo", "salyangoz", "manifold"]):
-                        queue.append(href)
-        except Exception as e:
-            print("Listing page failed:", page, str(e)[:140])
-        time.sleep(0.15)
+    time.sleep(0.15)
     all_products = sitemap_products | page_urls
     print("Listing pages visited:", len(visited), "listing product candidates:", len(page_urls), "combined:", len(all_products))
     return sorted(all_products), len(visited), len(sitemap_products), len(page_urls)
@@ -259,7 +230,7 @@ def parse_product(url):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--workers", type=int, default=12)
     args = ap.parse_args()
     urls, listing_count, sitemap_count, listing_count_products = discover_urls()
     products, errors = [], []
