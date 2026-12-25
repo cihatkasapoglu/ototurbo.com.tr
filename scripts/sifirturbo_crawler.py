@@ -142,10 +142,10 @@ def parse_product(url):
     vehicle = value_after(lines, r"Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
     # Motor field must contain technical engine data, never contact or sales text.
     engine = value_after(lines, r"Motor / Güç Bilgisi|Motor bilgisi|Motor kodu|Motor")
-    if re.search(r"(?i)\\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\\b|(?:\\+?90|0)\\s*\\d{3}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2}", engine or "") or len(engine or "") > 70:
+    if re.search(r"(?i)\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\b|(?:\+?90|0)\s*\d{3}\s*\d{3}\s*\d{2}\s*\d{2}", engine or "") or len(engine or "") > 70:
         engine = ""
     engine_source = " ".join([title, vehicle])
-    engine_match = re.search(r"\\b\\d+(?:[.,]\\d+)?\\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\\s*[-/]?\\s*\\d{2,3}\\s*(?:HP|PS|BG))?\\b", engine_source, re.I)
+    engine_match = re.search(r"\b\d+(?:[.,]\d+)?\s*(?:L|LD|TDCI|TDI|CRDI|CDI|D-4D|JTD|JTDM|MJET|MULTIJET|HDI|TSI|TFSI|TCE|TD|D)(?:\s*[-/]?\s*\d{2,3}\s*(?:HP|PS|BG))?\b", engine_source, re.I)
     if engine_match:
         engine = engine_match.group(0).strip()
     refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
@@ -156,10 +156,10 @@ def parse_product(url):
     main_ref = value_after(lines, r"Ana Referans|Turbo Numarası|Turbo Referansı")
     code_match = re.search(r"(?:–|-)\\s*([A-Z0-9][A-Z0-9./_-]{2,})\\s*$", title.upper())
     if not code_match:
-        code_match = re.search(r"\\(([A-Z0-9][A-Z0-9./_-]{2,})\\)\\s*$", title.upper())
+        code_match = re.search(r"\(([A-Z0-9][A-Z0-9./_-]{2,})\)\s*$", title.upper())
     candidate_code = code_match.group(1) if code_match else ""
     # A bare year/horsepower value is not a turbo reference code.
-    if candidate_code and (candidate_code.isdigit() or re.fullmatch(r"(?:19|20)\\d{2}(?:[-/]\\d{2,4})?", candidate_code)):
+    if candidate_code and (candidate_code.isdigit() or re.fullmatch(r"(?:19|20)\d{2}(?:[-/]\d{2,4})?", candidate_code)):
         candidate_code = ""
     turbo_code = candidate_code or main_ref or (refs[0] if refs else "")
     reference_codes = list(refs)
