@@ -1,0 +1,35 @@
+name: SifirTurbo catalog crawler
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/sifirturbo-crawl.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sifirturbo-crawl
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: catalog/sifirturbo-import
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install crawler dependencies
+        run: pip install requests beautifulsoup4 lxml
+      - name: Crawl sitemap, categories, pagination and product pages
+        run: python scripts/sifirturbo_crawler.py --workers 4
+      - name: Save internal staging data and crawl report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sifirturbo-import.json data/sifirturbo-crawl-report.json
+          git diff --cached --quiet || git commit -m "Add SifirTurbo crawl staging data"
+          git push origin HEAD:catalog/sifirturbo-import
