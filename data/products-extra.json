@@ -3009,5 +3009,228 @@
       "Komatsu PC300 — S6D95L / SA6D108"
     ],
     "visible": true
+  },
+  {
+    "slug": "jrone-8g15-200-055-renault-volvo",
+    "title": "Renault Volvo JRONE 8G15-200-055 sıfır turboşarj",
+    "vehicleBrand": "Renault / Volvo",
+    "vehicleModel": "Kangoo, Megane, Laguna, Clio, Scenic, Espace, S40, V40",
+    "engine": "1.9 dTi / dCi F9Q — tedarikçi açıklamasına göre teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G15-200-055",
+    "shortDescription": "JRONE 8G15-200-055 turboşarj. Renault ve Volvo dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Kangoo, Megane, Laguna, Clio, Scenic ve Espace; Volvo S40 ve V40 uyumlulukları listelenir. OEM referansları 7701473551, 7700107795, 7701472228, 77014-72228, 7700108030 ve 7700108948'dir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "8G15-200-055",
+      "7701473551",
+      "7700107795",
+      "7701472228",
+      "77014-72228",
+      "7700108030",
+      "7700108948"
+    ],
+    "compatibility": [
+      "Renault Kangoo / Megane / Laguna / Clio / Scenic / Espace",
+      "Volvo S40 / V40"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g17-300-301-renault-nissan-volvo",
+    "title": "Renault Nissan Mitsubishi Volvo JRONE 8G17-300-301 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Mitsubishi / Volvo",
+    "vehicleModel": "Megane, Laguna, Primera, Espace, Scenic, Carisma, S40, V40, Space Star, Trafic II, Master II",
+    "engine": "1.9 dCi F9Q — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8G17-300-301",
+    "shortDescription": "JRONE 8G17-300-301 turboşarj. Renault/Nissan 1.9 dCi ve ilişkili uygulamalar için.",
+    "description": "Kaynak ürün kaydında Renault Megane, Laguna, Espace, Scenic; Nissan Primera; Mitsubishi Carisma ve Space Star; Volvo S40 ve V40 uyumlulukları listelenir. Tedarikçi açıklamasında Laguna II, Megane I, Trafic II ve Master II 1.9 dCi F9Q uygulaması belirtilir. OEM referansları 7701478024, 8200110519, MW30620722, MW30623801, MW30638763 ve MW30662350'dir.",
+    "keywords": [
+      "8G17-300-301",
+      "7701478024",
+      "8200110519",
+      "MW30620722",
+      "MW30623801",
+      "MW30638763",
+      "MW30662350",
+      "F9Q"
+    ],
+    "compatibility": [
+      "Renault Megane / Laguna / Espace / Scenic / Trafic II / Master II — 1.9 dCi",
+      "Nissan Primera",
+      "Mitsubishi Carisma / Space Star",
+      "Volvo S40 / V40"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g14-300-845-fiat-jeep-alfa",
+    "title": "Jeep Fiat Alfa Romeo Lancia JRONE 8G14-300-845 sıfır turboşarj",
+    "vehicleBrand": "Jeep / Fiat / Alfa Romeo / Lancia",
+    "vehicleModel": "Renegade, 500L, Mito, Delta III, Musa, Bravo II, Idea",
+    "engine": "1.6 JTD / MultiJet — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G14-300-845",
+    "shortDescription": "JRONE 8G14-300-845 turboşarj. Jeep, Fiat, Alfa Romeo ve Lancia uygulamaları için.",
+    "description": "Kaynak ürün kaydında Jeep Renegade, Fiat 500L/Bravo II/Idea, Alfa Romeo Mito ve Lancia Delta III/Musa uyumlulukları listelenir. OEM referansları 8039560003, 803956-0003, 55239695, 55246405, 55209153, 55220701'dir. Motor ve turbo numarası ile teyit edilmelidir.",
+    "keywords": [
+      "8G14-300-845",
+      "8039560003",
+      "803956-0003",
+      "55239695",
+      "55246405",
+      "55209153",
+      "55220701"
+    ],
+    "compatibility": [
+      "Jeep Renegade",
+      "Fiat 500L / Bravo II / Idea",
+      "Alfa Romeo Mito",
+      "Lancia Delta III / Musa"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g20-300-h13-ford-ranger",
+    "title": "Ford Ranger JRONE 8G20-300-H13 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Ranger",
+    "engine": "3.2L Duratorq TDCi Euro 6 — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8G20-300-H13",
+    "shortDescription": "JRONE 8G20-300-H13 turboşarj. Ford Ranger 3.2 Duratorq TDCi uygulaması için.",
+    "description": "Kaynak ürün kaydında Ford Ranger için 3.2L Duratorq TDCi Euro 6 uygulaması belirtilir. OEM referansları FB3Q6K682DB, FB3Q-6K682-DB, 1886559, 2002583, FB3Q6K682DD ve FB3Q-6K682-DD'dir. Araç yılı, motor ve turbo numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "8G20-300-H13",
+      "FB3Q6K682DB",
+      "FB3Q-6K682-DB",
+      "1886559",
+      "2002583",
+      "FB3Q6K682DD",
+      "FB3Q-6K682-DD"
+    ],
+    "compatibility": [
+      "Ford Ranger — 3.2L Duratorq TDCi Euro 6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b35-300-651-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo Chevrolet Lancia JRONE 8B35-300-651 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Lancia / Alfa Romeo / Chevrolet",
+    "vehicleModel": "Doblo, Egea, Fiorino, Astra, Punto, Linea, Musa, Strada, Corsa, Mito, Combo, Aveo, Meriva",
+    "engine": "1.3 MultiJet / CDTI — motor kodu ile teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8B35-300-651",
+    "shortDescription": "JRONE 8B35-300-651 turboşarj. Fiat/Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Doblo, Egea, Fiorino, Punto, Linea ve Strada; Opel Astra, Corsa, Combo ve Meriva; Lancia Musa; Alfa Romeo Mito; Chevrolet Aveo uyumlulukları listelenir. OEM referansları 55225439, 55216672, 71794959, 71724439, 55212341 ve 55221160'tır. Motor ve turbo numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "8B35-300-651",
+      "55225439",
+      "55216672",
+      "71794959",
+      "71724439",
+      "55212341",
+      "55221160"
+    ],
+    "compatibility": [
+      "Fiat Doblo / Egea / Fiorino / Punto / Linea / Strada",
+      "Opel Astra / Corsa / Combo / Meriva",
+      "Lancia Musa",
+      "Alfa Romeo Mito",
+      "Chevrolet Aveo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8i03-400-b19-fiat-alfa-lancia",
+    "title": "Fiat Alfa Romeo Lancia JRONE 8I03-400-B19 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo / Lancia",
+    "vehicleModel": "Bravo, Delta, 500L, Linea, Punto, Egea, Mito, Giulietta",
+    "engine": "1.6 JTD / MultiJet — motor koduyla teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8I03-400-B19",
+    "shortDescription": "JRONE 8I03-400-B19 turboşarj. Fiat, Alfa Romeo ve Lancia dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Bravo, 500L, Linea, Punto ve Egea; Lancia Delta; Alfa Romeo Mito ve Giulietta uyumlulukları listelenir. OEM referansları 55212917, 55220646, 55220546, 55222015, 55248310, 55248312, 55254739, 71724559, 71793892, 71793894, 71795030, 71795635, 71796220, 861095, 861087, 860336, 860503, 95519827 ve 95521006'dır.",
+    "keywords": [
+      "8I03-400-B19",
+      "55212917",
+      "55220646",
+      "55220546",
+      "55222015",
+      "55248310",
+      "55248312",
+      "55254739",
+      "71724559",
+      "71793892",
+      "71793894",
+      "71795030",
+      "71795635",
+      "71796220",
+      "861095",
+      "861087",
+      "860336",
+      "860503",
+      "95519827",
+      "95521006"
+    ],
+    "compatibility": [
+      "Fiat Bravo / 500L / Linea / Punto / Egea",
+      "Lancia Delta",
+      "Alfa Romeo Mito / Giulietta"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b39-30m-323-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda JRONE 8B39-30M-323 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Octavia, Touran, Altea, Caddy, Golf, A3, Superb, Passat",
+    "engine": "1.9 TDI BLS — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8B39-30M-323",
+    "shortDescription": "JRONE 8B39-30M-323 turboşarj. Volkswagen grubu 1.9 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Octavia ve Superb; Volkswagen Touran, Caddy, Golf ve Passat; Seat Altea; Audi A3 uyumlulukları listelenir. Tedarikçi açıklamasında 1.9 TDI BLS motor uygulaması belirtilir. OEM referansları 03G253014M, 03G253014MU ve 03G253014MV'dir.",
+    "keywords": [
+      "8B39-30M-323",
+      "3G253014M",
+      "03G253014M",
+      "3G253014MU",
+      "03G253014MU",
+      "3G253014MV",
+      "03G253014MV",
+      "BLS"
+    ],
+    "compatibility": [
+      "Skoda Octavia / Superb",
+      "Volkswagen Touran / Caddy / Golf / Passat",
+      "Seat Altea",
+      "Audi A3 — 1.9 TDI BLS"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8m35-300-455-bmw",
+    "title": "BMW 1 3 5 Serisi X1 X3 JRONE 8M35-300-455 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "1 Serisi, 3 Serisi, 5 Serisi, X1, X3",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8M35-300-455",
+    "shortDescription": "JRONE 8M35-300-455 turboşarj. BMW 1/3/5 Serisi ve X1/X3 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 3 Serisi, 5 Serisi, X3 Serisi, 1 Serisi ve X1 Serisi uyumlulukları listelenir. OEM referansları 7797781, 11658506892, 456100, 11654727470 ve 11657797781'dir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "8M35-300-455",
+      "7797781",
+      "11658506892",
+      "456100",
+      "11654727470",
+      "11657797781"
+    ],
+    "compatibility": [
+      "BMW 1 / 3 / 5 Serisi",
+      "BMW X1 / X3"
+    ],
+    "visible": true
   }
 ]
