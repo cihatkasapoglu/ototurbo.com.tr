@@ -144,16 +144,19 @@ def parse_product(url):
     engine = value_after(lines, r"Motor\s*/\s*Güç\s*Bilgisi|Motor bilgisi|Motor kodu|Motor")
     if re.search(r"(?i)\b(?:ara|telefon|iletişim|hemen ara|teknik bilgiler|motor bilgisi)\b|(?:\+?90|0)\s*\d{3}\s*\d{3}\s*\d{2}\s*\d{2}", engine or "") or len(engine or "") > 70:
         engine = ""
-    engine_source = " ".join([title, vehicle])
+    engine_source = " ".join([title, vehicle, engine])
     engine_patterns = [
         r"\b\d{1,2}(?:[.,]\d{1,2})?\s*(?:L|LD|T|TB|TBI|TDCI|TDI|DCI|CRDI|CDI|D-4D|D4D|JTD|JTDM|MJET|MULTIJET|HDI|BLUEHDI|TSI|TFSI|TCE|TD|D|ECOBOOST)(?:\s*[-/]?\s*\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG))?\b",
-        r"\b\d{1,2}(?:[.,]\d{1,2})?\s+\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG)\b"
+        r"\b\d{1,2}(?:[.,]\d{1,2})?\s+\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG)\b",
+        r"\b\d{2,3}(?:\s*[-/]\s*\d{2,3})?\s*(?:HP|PS|BG)\b",
+        r"\b\d{1,2}[.,]\d{1,2}\s*(?:DİZEL|DIZEL|DIESEL)\b",
+        r"\b\d{1,2}[.,]\d{1,2}\b(?=\s*(?:KOMPLE|ORJ|ORİJ|TURBO|CHRA|EGZOZ|SALYANGOZ|$))"
     ]
     engine_match = None
     for pattern in engine_patterns:
         engine_match = re.search(pattern, engine_source, re.I)
         if engine_match: break
-    if engine_match:
+    if engine_match and (not engine or len(engine) > 70):
         engine = re.sub(r"\s+", " ", engine_match.group(0)).strip()
     refs_text = after_heading(lines, [r"OEM ve Üretici Referans Numaraları", r"Kaynak Kayıttaki Referans Numaraları", r"Uyumlu Referans Numaraları", r"OEM Referans Numaraları", r"Referans Numaraları"], [r"Ürün Açıklaması", r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Ürün Etiketleri", r"Ürünün Tüm Özellikleri", r"Benzer Ürünler"])
     refs = []
@@ -199,12 +202,28 @@ def parse_product(url):
         value = unicodedata.normalize("NFKD", value or "")
         value = "".join(ch for ch in value if not unicodedata.combining(ch))
         return value.upper().replace("İ", "I").replace("ı", "I")
-    brand_names = ["MERCEDES-BENZ","MERCEDES","VOLKSWAGEN","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS","CATERPILLAR","CAT","CUMMINS","DODGE","CNH","DEUTZ","CASE IH","JOHN DEERE","NEW HOLLAND","TUMOSAN","FATIH","FORD OTOSAN","KOMATSU","MACK","FREIGHTLINER","HITACHI"]
-    probe = fold_text(vehicle + " " + title)
+    brand_field = value_after(lines, r"Marka|Araç Markası")
+    brand_names = ["MERCEDES-BENZ","MERCEDES","VOLKSWAGEN","VW","LAND ROVER","ALFA ROMEO","SSANGYONG","RENAULT TRUCKS","RENAULT","CITROEN","PEUGEOT","CHEVROLET","CHRYSLER","MITSUBISHI","MASERATI","PORSCHE","VOLVO","TOYOTA","HYUNDAI","HONDA","NISSAN","SKODA","SEAT","AUDI","BMW","FIAT","FORD","OPEL","IVECO","ISUZU","MAN","SCANIA","DAF","KIA","JEEP","SUZUKI","MAZDA","SUBARU","TATA","BMC","TEMSA","OTOKAR","CHERY","CUPRA","MG","DS","SMART","MINI","SAAB","ROVER","PROTON","INFINITI","GMC","HUMMER","YANMAR","PERKINS","CATERPILLAR","CAT","CUMMINS","DODGE","DACIA","CNH","DEUTZ","CASE IH","JOHN DEERE","NEW HOLLAND","TUMOSAN","FATIH","FORD OTOSAN","KOMATSU","MACK","FREIGHTLINER","HITACHI","LANCIA","VAUXHALL","JAGUAR","MASSEY FERGUSON","MASSEY"]
+    brand_aliases = {"VW": "Volkswagen", "MASSEY": "Massey Ferguson"}
+    brand_fold = fold_text(brand_field)
     for b in sorted(brand_names, key=len, reverse=True):
-        if fold_text(b) in probe:
-            brand = b.title()
+        if brand_fold and brand_fold == fold_text(b):
+            brand = brand_aliases.get(b, b.title())
             break
+    probe = fold_text(brand_field + " " + vehicle + " " + title)
+    if not brand:
+        for b in sorted(brand_names, key=len, reverse=True):
+            if fold_text(b) in probe:
+                brand = brand_aliases.get(b, b.title())
+                break
+    if brand and vehicle:
+        prefixes = [brand]
+        if brand == "Volkswagen": prefixes.append("VW")
+        if brand == "Massey Ferguson": prefixes.append("Massey")
+        for prefix in prefixes:
+            if fold_text(vehicle).startswith(fold_text(prefix)):
+                vehicle = vehicle[len(prefix):].strip(" -–/,")
+                break
     if not vehicle:
         vehicle = title
         if brand:
