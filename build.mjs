@@ -15,11 +15,11 @@ fs.rmSync(OUT,{recursive:true,force:true});
 fs.mkdirSync(OUT,{recursive:true});
 for(const f of ["index.html","styles.css","app.js"])fs.copyFileSync(path.join(ROOT,f),path.join(OUT,f));
 fs.mkdirSync(path.join(OUT,"data"),{recursive:true});
-for(const f of ["products.json","vehicle-brands.json","blog.json"])fs.copyFileSync(path.join(ROOT,"data",f),path.join(OUT,"data",f));
+for(const f of ["products.json","vehicle-brands.json","blog.json","sifirturbo-import-01.json","sifirturbo-import-02.json","sifirturbo-import-03.json","sifirturbo-import-04.json","sifirturbo-import-05.json","sifirturbo-import-06.json","sifirturbo-import-07.json","sifirturbo-import-08.json"])fs.copyFileSync(path.join(ROOT,"data",f),path.join(OUT,"data",f));
 fs.mkdirSync(path.join(OUT,"assets"),{recursive:true});
 for(const f of ASSETS){const src=path.join(ROOT,f);if(fs.existsSync(src))fs.copyFileSync(src,path.join(OUT,"assets",f));}
 if(fs.existsSync(path.join(ROOT,"CNAME")))fs.copyFileSync(path.join(ROOT,"CNAME"),path.join(OUT,"CNAME"));else put(path.join(OUT,"CNAME"),"ototurbo.com.tr\n");
-const products=read("data/products.json").filter(p=>p&&p.slug&&p.title&&p.visible!==false);
+const products=[...read("data/products.json"),...["sifirturbo-import-01.json","sifirturbo-import-02.json","sifirturbo-import-03.json","sifirturbo-import-04.json","sifirturbo-import-05.json","sifirturbo-import-06.json","sifirturbo-import-07.json","sifirturbo-import-08.json"].flatMap(f=>read("data/"+f))].filter(p=>p&&p.slug&&p.title&&p.visible!==false);
 const brands=read("data/vehicle-brands.json");
 const blog=read("data/blog.json");
 const seen=new Set();
