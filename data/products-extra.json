@@ -2561,5 +2561,216 @@
       "Honda Accord"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-30-100-012-ford-transit",
+    "title": "Ford Transit Transit Custom BSG 30-100-012 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Transit, Transit Custom",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-012",
+    "shortDescription": "BSG 30-100-012 turboşarj. Ford Transit ve Transit Custom uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Transit ve Transit Custom uyumlulukları listelenir. OEM referansları BK2Q6K682GB, 1741779, 1863277, 1914068, 1946738 ve 2180759'dur. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "30-100-012",
+      "BK2Q6K682GB",
+      "1741779",
+      "1863277",
+      "1914068",
+      "1946738",
+      "2180759",
+      "BK2Q6K682GA"
+    ],
+    "compatibility": [
+      "Ford Transit",
+      "Ford Transit Custom"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-030-ford-transit",
+    "title": "Ford Transit BSG 30-100-030 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Transit",
+    "engine": "85/115 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-030",
+    "shortDescription": "BSG 30-100-030 turboşarj. Ford Transit 85/115 PS uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Transit uyumluluğu belirtilir. Tedarikçi açıklamasında 85/115 PS uygulaması yer alır. OEM referansları 6C1Q6K682CE, 1372393, 1449556, 1567327, 2004528 ve 6C1Q6K682CC'dir.",
+    "keywords": [
+      "30-100-030",
+      "6C1Q6K682CE",
+      "1372393",
+      "1449556",
+      "1567327",
+      "2004528",
+      "6C1Q6K682CC"
+    ],
+    "compatibility": [
+      "Ford Transit — 85/115 PS"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-15-100-002-bmw-x3",
+    "title": "BMW X3 BSG 15-100-002 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "X3",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "15-100-002",
+    "shortDescription": "BSG 15-100-002 turboşarj. BMW X3 uygulaması için.",
+    "description": "Kaynak ürün kaydında BMW X3 uyumluluğu belirtilir. OEM referansları 11658519477, 11657808758, 11658506721, 11658512464, 11658512465 ve 11658513298'dir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "15-100-002",
+      "11658519477",
+      "11657808758",
+      "11658506721",
+      "11658512464",
+      "11658512465",
+      "11658513298",
+      "8519477"
+    ],
+    "compatibility": [
+      "BMW X3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-015-vw-seat-skoda",
+    "title": "Volkswagen Seat Skoda Audi BSG 90-100-015 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Skoda / Audi",
+    "vehicleModel": "Fabia, A1, Ibiza, Roomster, Polo, Rapid, Toledo",
+    "engine": "1.6 TDI 75/90/105 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-015",
+    "shortDescription": "BSG 90-100-015 turboşarj. Volkswagen grubu 1.6 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Fabia ve Roomster; Audi A1; Seat Ibiza ve Toledo; Volkswagen Polo ve Skoda Rapid uyumlulukları listelenir. Tedarikçi açıklamasında 75/90/105 PS uygulamaları belirtilir. OEM referansları 03L253056R, 03L253016H, 03L253016HX ve 03L253056D'dir.",
+    "keywords": [
+      "90-100-015",
+      "3L253056R",
+      "03L253056R",
+      "3L253016H",
+      "03L253016H",
+      "3L253016HX",
+      "03L253016HX",
+      "03L253056D"
+    ],
+    "compatibility": [
+      "Skoda Fabia / Roomster / Rapid",
+      "Audi A1",
+      "Seat Ibiza / Toledo",
+      "Volkswagen Polo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-70-100-005-stellantis",
+    "title": "Peugeot Citroen Opel Fiat BSG 70-100-005 sıfır turboşarj",
+    "vehicleBrand": "Citroen / Opel / DS / Peugeot / Fiat",
+    "vehicleModel": "Berlingo, Vivaro, Combo, Partner, Zafira, Astra, 508, Jumpy, Scudo, 2008, Grandland X, C5 Aircross, 3008, C3, Doblo, C4, 5008, 308, Rifter, 208, Mokka, Traveller",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "70-100-005",
+    "shortDescription": "BSG 70-100-005 turboşarj. Peugeot, Citroen, Opel, DS ve Fiat çoklu model uygulamaları için.",
+    "description": "Kaynak ürün kaydında Citroen Berlingo, Jumpy, C5 Aircross, C3 ve C4; Opel Vivaro, Combo, Zafira, Astra, Grandland X, Crossland X ve Mokka; DS 7, DS 3 ve DS 4; Peugeot Partner, Expert, 508, 2008, 3008, 5008, 308, Rifter, 208 ve Traveller; Fiat Scudo ve Doblo uyumlulukları listelenir. OEM referansları 9835855380, 1631887180, 9820728080, 3553757, 03553757 ve 95527174'tür.",
+    "keywords": [
+      "70-100-005",
+      "9835855380",
+      "1631887180",
+      "9820728080",
+      "3553757",
+      "03553757",
+      "95527174"
+    ],
+    "compatibility": [
+      "Citroen Berlingo / Jumpy / C5 Aircross / C3 / C4",
+      "Opel Vivaro / Combo / Zafira / Astra / Grandland X / Crossland X / Mokka",
+      "DS 7 / DS 3 / DS 4",
+      "Peugeot Partner / Expert / 508 / 2008 / 3008 / 5008 / 308 / Rifter / 208 / Traveller",
+      "Fiat Scudo / Doblo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-031-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda BSG 90-100-031 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Superb, Yeti, A3, CC, Altea, TT, Octavia, Jetta, Passat, Tiguan",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-031",
+    "shortDescription": "BSG 90-100-031 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Superb, Yeti ve Octavia; Audi A3 ve TT; Volkswagen CC, Jetta, Passat ve Tiguan; Seat Altea uyumlulukları listelenir. OEM referansları 03L253056C, 03L253010D, 03L253010DV ve 03L253010DX'tir.",
+    "keywords": [
+      "90-100-031",
+      "3L253056C",
+      "03L253056C",
+      "3L253010D",
+      "03L253010D",
+      "3L253010DV",
+      "03L253010DV",
+      "3L253010DX",
+      "03L253010DX"
+    ],
+    "compatibility": [
+      "Skoda Superb / Yeti / Octavia",
+      "Audi A3 / TT",
+      "Volkswagen CC / Jetta / Passat / Tiguan",
+      "Seat Altea"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-004-vw-seat-skoda-audi",
+    "title": "Volkswagen Audi Seat Skoda BSG 90-100-004 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Golf, A3, Octavia, Leon, Touran, Ibiza, Scala, Arona, Karoq, T-Cross, Q2, Tiguan, Ateca, T-Roc, Polo, Kamiq",
+    "engine": "105/110 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-004",
+    "shortDescription": "BSG 90-100-004 turboşarj. Volkswagen grubu 105/110 PS uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Golf, Touran, T-Cross, Tiguan, T-Roc ve Polo; Audi A3 ve Q2; Skoda Octavia, Scala, Karoq ve Kamiq; Seat Leon, Ibiza, Arona ve Ateca uyumlulukları listelenir. Tedarikçi açıklamasında 105/110 PS uygulaması belirtilir. OEM referansları 04L253016H, 04L253016HV ve 04L253016HX'tir.",
+    "keywords": [
+      "90-100-004",
+      "4L253016H",
+      "04L253016H",
+      "4L253016HV",
+      "04L253016HV",
+      "4L253016HX",
+      "04L253016HX"
+    ],
+    "compatibility": [
+      "Volkswagen Golf / Touran / T-Cross / Tiguan / T-Roc / Polo",
+      "Audi A3 / Q2",
+      "Skoda Octavia / Scala / Karoq / Kamiq",
+      "Seat Leon / Ibiza / Arona / Ateca"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u502-mercedes-axor",
+    "title": "Mercedes-Benz Axor SUPSAN U502 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Axor 457, 2635, 2636, 2640, 2643, 3236, 3240, 3243, 3335, 3340, 4135, 4140, 4143, 1840, 1835",
+    "engine": "Ağır vasıta dizel — turbo ve motor numarası şasi ile teyit edilmeli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U502",
+    "shortDescription": "SUPSAN U502 turboşarj. Mercedes-Benz Axor ağır vasıta uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz Axor 457, 2635, 2636, 2640, 2643, 3236, 3240, 3243, 3335, 3340, 4135, 4140, 4143, 1840 ve 1835 uygulamaları belirtilir. OEM referansları A0080965099, 90966599, 80965099, 8096509980, 9096659980 ve A008096509980'dır. Araç şasi ve turbo numarası ile teyit edilmelidir.",
+    "keywords": [
+      "U502",
+      "A0080965099",
+      "90966599",
+      "80965099",
+      "8096509980",
+      "9096659980",
+      "A008096509980"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Axor 457 / 2635 / 2636 / 2640 / 2643 / 3236 / 3240 / 3243 / 3335 / 3340 / 4135 / 4140 / 4143 / 1840 / 1835"
+    ],
+    "visible": true
   }
 ]
