@@ -4,12 +4,12 @@ const live = JSON.parse(fs.readFileSync("data/products.json", "utf8"));
 const source = JSON.parse(fs.readFileSync("data/sifirturbo-import.json", "utf8"));
 
 const slugify = value => String(value || "").toLocaleLowerCase("tr-TR")
-  .normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
+  .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .replace(/ı/g, "i").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const stripPartLabels = value => String(value || "")
-  .replace(/\\b(?:EGZOZ|SALYANGOZ(?:U)?|MAN[Iİ]FOLDU?|CHRA|KARTU[SŞ]|WASTEGATE|ACTUATOR|AKTÜATÖR|KOMPLE\\s+TURBO|TURBO[SŞ]ARJ|TURBO|ORJ[Iİ]NAL|YEN[Iİ]LENM[Iİ]Ş|REV[Iİ]ZYONLU|ALT\\s*KASA|ALTKASA|ÇİFT)\\b/gi, " ")
-  .replace(/\\s+/g, " ").trim().replace(/^[\\s\\-–/]+|[\\s\\-–/]+$/g, "");
+  .replace(/\b(?:EGZOZ|SALYANGOZ(?:U)?|MAN[Iİ]FOLDU?|CHRA|KARTU[SŞ]|WASTEGATE|ACTUATOR|AKTÜATÖR|KOMPLE\s+TURBO|TURBO[SŞ]ARJ|TURBO|ORJ[Iİ]NAL|YEN[Iİ]LENM[Iİ]Ş|REV[Iİ]ZYONLU|ALT\s*KASA|ALTKASA|ÇİFT)\b/gi, " ")
+  .replace(/\s+/g, " ").trim().replace(/^[\s\-–/]+|[\s\-–/]+$/g, "");
 
 const genericModel = /^(?:EGZOZ|EGZOZ SALYANGOZU|SALYANGOZ(?:U)?|MAN[Iİ]FOLDU?|CHRA|KARTU[SŞ]|WASTEGATE|ACTUATOR|AKTÜATÖR|KOMPLE TURBO|TURBO|ELEKTRON[Iİ]K ACTUATOR D[Iİ]ŞL[Iİ]S[Iİ]|ŞAS[Iİ])$/i;
 const usedSlugs = new Set(live.map(p => slugify(p.slug)));
@@ -32,12 +32,12 @@ for (const row of source) {
   p.vehicleModel = genericModel.test(cleanedModel) ? "" : cleanedModel;
   if (!p.vehicleModel) stats.blankVehicleModels++;
 
-  if (/^Şasi\\s*\\/\\s*turbo etiketiyle doğrulayın$/i.test(p.turboCode || "")) {
+  if (/^Şasi\s*\/\s*turbo etiketiyle doğrulayın$/i.test(p.turboCode || "")) {
     p.turboCode = ""; stats.clearedUnverifiedTurboCodes++;
   }
 
   p.category = p.category || "Sıfır Turbo";
-  p.subCategory = String(p.subCategory || "Komple Turbo").normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "");
+  p.subCategory = String(p.subCategory || "Komple Turbo").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
   p.image = "assets/temsiliturbo.svg";
   p.imageAlt = "Temsili turboşarj görseli";
 
