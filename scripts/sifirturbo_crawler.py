@@ -228,10 +228,16 @@ def parse_product(url):
             if fold_text(vehicle).startswith(fold_text(prefix)):
                 vehicle = vehicle[len(prefix):].strip(" -–/,")
                 break
+    # Strip product-condition and part names from vehicle fitment labels.
+    vehicle = re.sub(r"\\b(?:EGZOZ|SALYANGOZ(?:U)?|MAN[Iİ]FOLDU?|CHRA|KARTU[SŞ]|WASTEGATE|AKTUATOR|ACTUATOR|KOMPLE\\s+TURBO|TURBO[SŞ]ARJ|TURBO|ORJ[Iİ]NAL|YEN[Iİ]LENM[Iİ]Ş|REV[Iİ]ZYONLU|ALT\\s*KASA|ALTKASA|ÇİFT)\\b", " ", vehicle, flags=re.I)
+    vehicle = re.sub(r"\\s+", " ", vehicle).strip(" -–/,")
     # Reject generic product-part labels accidentally parsed as vehicle applications.
-    generic_vehicle = {"EGZOZ", "EGZOZ SALYANGOZ", "SALYANGOZ", "MANIFOLD", "MANİFOLD", "TURBO", "KOMPLE TURBO", "CHRA", "KARTUS", "KARTUŞ", "WASTEGATE", "AKTUATOR", "ACTUATOR"}
+    generic_vehicle = {"EGZOZ", "EGZOZ SALYANGOZ", "SALYANGOZ", "MANIFOLD", "MANİFOLD", "TURBO", "KOMPLE TURBO", "CHRA", "KARTUS", "KARTUŞ", "WASTEGATE", "AKTUATOR", "ACTUATOR", "ELEKTRONIK DISLISI", "ELEKTRONIK ACTUATOR DISLISI"}
     if fold_text(vehicle).strip(" -–/,") in {fold_text(x) for x in generic_vehicle}:
         vehicle = ""
+    if fold_text(title).startswith("VW / SKODA / SEAT / AUDI"):
+        vehicle = ""
+        brand = "Volkswagen / Skoda / Seat / Audi"
     if not vehicle:
         vehicle = title
         if brand:
