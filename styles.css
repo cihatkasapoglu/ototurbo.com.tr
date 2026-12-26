@@ -28,3 +28,23 @@ img[hidden]{display:none!important}
 .load-more-products{display:block;margin:28px auto 0;padding:13px 24px;border:1px solid #d91f2b;border-radius:8px;background:#fff;color:#d91f2b;font:inherit;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
 .load-more-products:hover{background:#d91f2b;color:#fff}
 .load-more-products[hidden]{display:none!important}
+
+
+/* Vehicle navigation sidebar and model drill-down */
+.catalog-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:30px;align-items:start}
+.vehicle-sidebar{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;border:1px solid #e5e9ef;border-radius:14px;background:#fff;padding:18px}
+.sidebar-heading{padding:2px 2px 14px;border-bottom:1px solid #edf0f4;margin-bottom:10px}
+.sidebar-heading h2{font-size:20px;margin:4px 0 6px;color:#192235}
+.sidebar-heading p:last-child{font-size:12px;color:#778193;margin:0;line-height:1.5}
+.vehicle-brand-group+.vehicle-brand-group{border-top:1px solid #f0f2f5}
+.vehicle-brand-button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto 20px;gap:8px;align-items:center;padding:11px 5px;border:0;background:transparent;text-align:left;cursor:pointer;color:#202b3d;font:inherit}
+.vehicle-brand-button>span{font-size:13px;font-weight:750}
+.vehicle-brand-button small{font-size:10px;color:#8791a0}
+.vehicle-brand-button>b{font-size:19px;font-weight:500;color:#d91f2b;text-align:center}
+.vehicle-brand-button:hover,.vehicle-brand-button.active{color:#d91f2b}
+.vehicle-model-list{display:grid;gap:3px;padding:2px 0 10px 10px}
+.vehicle-model-button{border:0;border-left:2px solid #e8ebf0;background:#f8f9fb;color:#505c6d;text-align:left;padding:8px 10px;font:inherit;font-size:11px;cursor:pointer;border-radius:0 6px 6px 0}
+.vehicle-model-button:hover,.vehicle-model-button.active{border-left-color:#d91f2b;background:#fff1f2;color:#b91c27;font-weight:750}
+.catalog-main{min-width:0}
+@media(max-width:900px){.catalog-layout{grid-template-columns:220px minmax(0,1fr);gap:18px}.vehicle-sidebar{padding:13px}}
+@media(max-width:680px){.catalog-layout{grid-template-columns:1fr}.vehicle-sidebar{position:static;max-height:none;padding:14px}.vehicle-brand-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}.vehicle-brand-group+.vehicle-brand-group{border-top:0}.vehicle-brand-button{border-bottom:1px solid #f0f2f5}.vehicle-model-list{grid-column:1/-1}.catalog-main .section-head{margin-top:6px}}
