@@ -3704,5 +3704,110 @@
       "Kia Ceed / ProCeed / Rio"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93348-fiat-jeep-alfa",
+    "title": "Fiat Jeep Alfa Romeo Nissens 93348 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Jeep / Alfa Romeo / Opel",
+    "vehicleModel": "Egea, 500X, Renegade, Doblo, Combo, Compass, Giulietta",
+    "engine": "1.6 JTD / MultiJet 120 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93348",
+    "shortDescription": "NISSENS 93348 turboşarj. Fiat/Jeep/Alfa Romeo 1.6 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Egea ve 500X; Jeep Renegade; Alfa Romeo Giulietta uyumlulukları listelenir. Tedarikçi açıklamasında Opel Combo D, Fiat Doblo/Egea/500L 1.6 JTD ve Jeep Compass/Renegade 1.6 CRD uygulamaları belirtilir. OEM referansları 55266228, 46339846, 55263023, 71796386, 71796389 ve 71796858'dir.",
+    "keywords": [
+      "93348",
+      "55266228",
+      "46339846",
+      "55263023",
+      "71796386",
+      "71796389",
+      "71796858"
+    ],
+    "compatibility": [
+      "Fiat Egea / 500X / Doblo / 500L — 1.6 JTD",
+      "Jeep Renegade / Compass — 1.6 CRD",
+      "Alfa Romeo Giulietta — 1.6 JTDm",
+      "Opel Combo D"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93587-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda Nissens 93587 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Yeti, A3, A1, Golf, Beetle, Sharan, Alhambra, Octavia, Leon, Tiguan, Ibiza, Q3, Jetta, Polo",
+    "engine": "Benzinli turbo — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "NISSENS",
+    "turboCode": "93587",
+    "shortDescription": "NISSENS 93587 turboşarj. Volkswagen grubu benzinli turbo uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Yeti/Octavia; Audi A3/A1/Q3; Volkswagen Golf/Beetle/Sharan/Tiguan/Jetta/Polo; Seat Alhambra/Leon/Ibiza uyumlulukları listelenir. OEM referansları 04E145721F, 04E145703T ve 04E145704C'dir. Motor ve turbo numarasıyla kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "93587",
+      "4E145721F",
+      "04E145721F",
+      "4E145703T",
+      "04E145703T",
+      "4E145704C",
+      "04E145704C"
+    ],
+    "compatibility": [
+      "Skoda Yeti / Octavia",
+      "Audi A3 / A1 / Q3",
+      "Volkswagen Golf / Beetle / Sharan / Tiguan / Jetta / Polo",
+      "Seat Alhambra / Leon / Ibiza"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93626-mercedes",
+    "title": "Mercedes-Benz A Serisi Vaneo Nissens 93626 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "A Serisi W168, Vaneo W414",
+    "engine": "OM668 dizel — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93626",
+    "shortDescription": "NISSENS 93626 turboşarj. Mercedes-Benz A Serisi ve Vaneo OM668 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz A Serisi ve Vaneo uyumlulukları belirtilir. Tedarikçi açıklamasında OM668 W168/W414 motor ailesi yer alır. OEM referansları A6680960399, 6680960199, 668096019980, 6680960299, 668096029980 ve 6680960399'dur.",
+    "keywords": [
+      "93626",
+      "A6680960399",
+      "6680960199",
+      "668096019980",
+      "6680960299",
+      "668096029980",
+      "OM668"
+    ],
+    "compatibility": [
+      "Mercedes-Benz A Serisi W168",
+      "Mercedes-Benz Vaneo W414"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93446-renault-nissan-dacia",
+    "title": "Renault Nissan Dacia Nissens 93446 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia",
+    "vehicleModel": "Captur, Clio IV, Megane IV",
+    "engine": "1.2 TCe H5F — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93446",
+    "shortDescription": "NISSENS 93446 turboşarj. Renault 1.2 TCe H5F uygulamaları için.",
+    "description": "Kaynak tedarikçi açıklamasında Renault Captur, Clio IV ve Megane IV 1.2 H5F uygulamaları belirtilir. OEM referansları 144105784R, 144100054R, 144106351R, 144118534R, 1441000QAA ve 1441100Q3P'tir. Kesin uyumluluk motor ve turbo numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "93446",
+      "144105784R",
+      "144100054R",
+      "144106351R",
+      "144118534R",
+      "1441000QAA",
+      "1441100Q3P",
+      "H5F"
+    ],
+    "compatibility": [
+      "Renault Captur / Clio IV / Megane IV — 1.2 TCe H5F",
+      "Nissan/Dacia varyantları motor/turbo koduyla teyit edilmeli"
+    ],
+    "visible": true
   }
 ]
