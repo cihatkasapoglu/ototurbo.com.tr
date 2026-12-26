@@ -1516,5 +1516,204 @@
       "Ford Transit uygulaması — turbo/OEM numarası ile teyit gerekli"
     ],
     "visible": true
+  },
+  {
+    "slug": "maher-38768-peugeot-ford-volvo",
+    "title": "Peugeot Ford Citroen Volvo Maher 38768 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Ford / Volvo / Mazda / Mini",
+    "vehicleModel": "307, 207, 308, 407, 206, 5008, 3008, Partner, C4, C5, C3, C2, Xsara, Focus, C-Max, V50, S40, C30, V70, S80, Mazda 3, Mini, Clubman",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "38768",
+    "shortDescription": "MAHER 38768 turboşarj. Peugeot, Citroen, Ford, Volvo, Mazda ve Mini uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 307, 207, 308, 407, 206, 5008, 3008, Partner ve 1007; Citroen C4, C5, C3, C2, Xsara ve Berlingo; Ford Focus ve C-Max; Volvo V50, S40, C30, V70 ve S80; Mazda 3; Mini ve Clubman uyumlulukları listelenir. Motor ve turbo kodu ile teyit edilmelidir.",
+    "keywords": [
+      "38768"
+    ],
+    "compatibility": [
+      "Peugeot 307 / 207 / 308 / 407 / 206 / 5008 / 3008 / Partner / 1007",
+      "Citroen C4 / C5 / C3 / C2 / Xsara / Berlingo",
+      "Ford Focus / C-Max",
+      "Volvo V50 / S40 / C30 / V70 / S80",
+      "Mazda 3",
+      "Mini / Clubman"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-39451-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda Maher 39451 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda / Fiat",
+    "vehicleModel": "Golf IV/V, Touran, Transporter T5, Caddy III, Passat B6, Jetta, Polo, Bora, Fabia, Superb, Octavia, Altea, Leon, A3, Ducato",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "39451",
+    "shortDescription": "MAHER 39451 turboşarj. Volkswagen grubu araçları ve Fiat Ducato uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Golf IV/V, Touran, Transporter T5, Multivan T5, Caddy III, Bora, Passat B6, Jetta ve Polo; Seat Toledo III, Altea, Leon, Ibiza ve Cordoba; Audi A3; Skoda Fabia, Superb ve Octavia; Fiat Ducato uyumlulukları listelenir. Motor ve turbo numarası ile teyit edilmelidir.",
+    "keywords": [
+      "39451"
+    ],
+    "compatibility": [
+      "Volkswagen Golf IV/V / Touran / Transporter T5 / Multivan T5 / Caddy III / Bora / Passat B6 / Jetta / Polo",
+      "Seat Toledo III / Altea / Leon / Ibiza / Cordoba",
+      "Audi A3",
+      "Skoda Fabia / Superb / Octavia",
+      "Fiat Ducato"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-50053-fiat-opel",
+    "title": "Fiat Egea 500X Opel Corsa Maher 50053 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo",
+    "vehicleModel": "Egea, 500X, Doblo, Fiorino, Corsa E, Combo E",
+    "engine": "1.3 JTD / 1.3 CDTI B13DTE / A13FD — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "50053",
+    "shortDescription": "MAHER 50053 turboşarj. Fiat Egea, 500X ve Opel Corsa uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Egea, Fiat 500X ve Opel Corsa uyumlulukları listelenir. Tedarikçi açıklamasında Fiat Egea/Doblo/Fiorino ile Opel Corsa E/Combo E Euro 6 B13DTE/A13FD uygulamaları belirtilir. OEM referansları 55278598, 55256959, 55256743, 55266959, 55270995, 55278596, 71796466 ve 71796469'dur.",
+    "keywords": [
+      "50053",
+      "55278598",
+      "55256959",
+      "55256743",
+      "55266959",
+      "55270995",
+      "55278596",
+      "71796466",
+      "71796469",
+      "B13DTE",
+      "A13FD"
+    ],
+    "compatibility": [
+      "Fiat Egea / 500X / Doblo / Fiorino",
+      "Opel Corsa E / Combo E — Euro 6 1.3 CDTI",
+      "Alfa Romeo Mito — OEM kodu teyidi gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-31280-hyundai-kia",
+    "title": "Hyundai Kia Maher 31280 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Santa Fe, Elantra, Tucson, Trajet, Sportage, Cerato, Carens",
+    "engine": "2.0 CRDi / 2.2 CRDi uygulaması — motor kodu teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "31280",
+    "shortDescription": "MAHER 31280 turboşarj. Hyundai ve Kia SUV/dizel araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Kia Sportage, Cerato ve Carens; Hyundai Santa Fe, Elantra, Tucson ve Trajet uyumlulukları listelenir. OEM referansları 2823127000, 2823027000, 28230-27000 ve 28231-27000 olarak belirtilmiştir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "31280",
+      "2823127000",
+      "2823027000",
+      "28230-27000",
+      "28231-27000"
+    ],
+    "compatibility": [
+      "Kia Sportage / Cerato / Carens",
+      "Hyundai Santa Fe / Elantra / Tucson / Trajet"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-31284-vw-transporter",
+    "title": "Volkswagen Transporter Maher 31284 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Transporter",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "31284",
+    "shortDescription": "MAHER 31284 turboşarj. Volkswagen Transporter uygulaması için.",
+    "description": "Kaynak ürün kaydında Volkswagen Transporter uyumluluğu belirtilir. OEM referansları 70145701E, 070145701E, 70145701EV, 070145701EV, 70145701EX ve 070145701EX olarak listelenmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "31284",
+      "70145701E",
+      "070145701E",
+      "70145701EV",
+      "070145701EV",
+      "70145701EX",
+      "070145701EX"
+    ],
+    "compatibility": [
+      "Volkswagen Transporter"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-35794-hyundai-h350",
+    "title": "Hyundai H350 Maher 35794 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "H350",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "35794",
+    "shortDescription": "MAHER 35794 turboşarj. Hyundai H350 uygulaması için.",
+    "description": "Kaynak ürün kaydında Hyundai H350 uyumluluğu ve 282314A610 OEM referansı belirtilmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "35794",
+      "282314A610"
+    ],
+    "compatibility": [
+      "Hyundai H350"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-39442-vw-audi-skoda-seat",
+    "title": "Volkswagen Audi Skoda Seat Maher 39442 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda / Seat",
+    "vehicleModel": "Passat, Golf, Vento, Superb, A4, A6, Toledo, Ibiza",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "39442",
+    "shortDescription": "MAHER 39442 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Golf ve Vento; Audi A4 ve A6; Skoda Superb; Seat Toledo ve Ibiza uyumlulukları listelenir. OEM referansları 28145702H, 28145702D, 028145702D, 28145702DX ve 028145702H olarak belirtilmiştir. Motor ve turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "39442",
+      "28145702H",
+      "28145702D",
+      "028145702D",
+      "28145702DX",
+      "028145702H"
+    ],
+    "compatibility": [
+      "Volkswagen Passat / Golf / Vento",
+      "Audi A4 / A6",
+      "Skoda Superb",
+      "Seat Toledo / Ibiza"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135980027-fiat-opel",
+    "title": "Fiat Opel Chevrolet BorgWarner referanslı GTS TURBO 135980027 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Chevrolet / Lancia",
+    "vehicleModel": "Tipo, Astra J, Doblo, Fiorino, Qubo, Punto, Mito, Corsa D, Aveo, Idea, Strada",
+    "engine": "1.3 MultiJet / 1.3 CDTI — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980027",
+    "shortDescription": "GTS TURBO 135980027 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün görselinde Fiat Tipo, Doblo, Fiorino, Qubo, Punto, Idea, Strada; Opel Astra J, Combo, Meriva B, Corsa D; Alfa Romeo Mito; Chevrolet Aveo; Lancia Musa uyumlulukları ve 54359880027 referansı gösterilir. OEM referansları 55221160, 55212341, 55216672, 55225439, 71724439, 71794959, 860164, 860550 ve 95516200 olarak listelenmiştir.",
+    "keywords": [
+      "135980027",
+      "54359880027",
+      "55221160",
+      "55212341",
+      "55216672",
+      "55225439",
+      "71724439",
+      "71794959",
+      "860164",
+      "860550",
+      "95516200"
+    ],
+    "compatibility": [
+      "Fiat Tipo / Doblo / Fiorino / Qubo / Punto / Idea / Strada",
+      "Opel Astra J / Combo / Meriva B / Corsa D",
+      "Alfa Romeo Mito",
+      "Chevrolet Aveo",
+      "Lancia Musa"
+    ],
+    "visible": true
   }
 ]
