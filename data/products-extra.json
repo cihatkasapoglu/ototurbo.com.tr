@@ -987,5 +987,374 @@
       "Suzuki Ignis / Swift / Wagon R / Splash"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-54359880006-opel-suzuki",
+    "title": "Opel Suzuki BorgWarner 54359880006 sıfır turboşarj",
+    "vehicleBrand": "Opel / Suzuki",
+    "vehicleModel": "Corsa C, Combo, Meriva A, Tigra, Agila, Swift III, Splash, Ignis II, Wagon R+",
+    "engine": "1.3 CDTI Z13DT / Z13DTH — tedarikçi açıklamasına göre",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54359880006",
+    "shortDescription": "BorgWarner 54359880006 turboşarj. Opel ve Suzuki 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Corsa C, Combo, Meriva A, Tigra ve Agila; Suzuki Swift III, Splash, Ignis II ve Wagon R+ uyumlulukları listelenir. Tedarikçi açıklamasında Opel Corsa C/Combo C/Meriva/Tigra 1.3 CDTI 70 PS Z13DT uygulaması belirtilir. OEM referansları 4708710, 73501344, 860067, 860585, 93177409, 93193530, 95516208 ve 95516211'dir.",
+    "keywords": [
+      "54359880006",
+      "4708710",
+      "73501344",
+      "860067",
+      "860585",
+      "93177409",
+      "93193530",
+      "95516208",
+      "95516211",
+      "Z13DT",
+      "Z13DTH"
+    ],
+    "compatibility": [
+      "Opel Corsa C / Combo / Meriva A / Tigra / Agila — 1.3 CDTI",
+      "Suzuki Swift III / Splash / Ignis II / Wagon R+"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54359880027-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo BorgWarner 54359880027 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Chevrolet / Lancia",
+    "vehicleModel": "Tipo, Doblo, Fiorino, Qubo, Punto, Idea, Strada, Astra J, Combo, Meriva B, Corsa D, Mito, Aveo, Musa",
+    "engine": "1.3 MultiJet / 1.3 CDTI 95 HP Euro 5 — tedarikçi açıklamasına göre",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54359880027",
+    "shortDescription": "BorgWarner 54359880027 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Tipo, Doblo, Fiorino, Qubo, Punto, Idea ve Strada; Opel Astra J, Combo, Meriva B ve Corsa D; Alfa Romeo Mito; Chevrolet Aveo; Lancia Musa uyumlulukları listelenir. Tedarikçi açıklamasında 1.3 MultiJet/CDTI 95 HP Euro 5 uygulaması belirtilir. OEM referansları 55212341, 55216672, 55221160, 55225439, 71724439, 71794959, 860164, 860550 ve 95516200'dür.",
+    "keywords": [
+      "54359880027",
+      "55212341",
+      "55216672",
+      "55221160",
+      "55225439",
+      "71724439",
+      "71794959",
+      "860164",
+      "860550",
+      "95516200"
+    ],
+    "compatibility": [
+      "Fiat Tipo / Doblo / Fiorino / Qubo / Punto / Idea / Strada",
+      "Opel Astra J / Combo / Meriva B / Corsa D",
+      "Alfa Romeo Mito",
+      "Chevrolet Aveo",
+      "Lancia Musa"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54389880031-opel",
+    "title": "Opel Astra Insignia Mokka BorgWarner 54389880031 sıfır turboşarj",
+    "vehicleBrand": "Opel / Vauxhall",
+    "vehicleModel": "Astra J/K, Insignia A/B, Mokka, Zafira Tourer C",
+    "engine": "1.5/1.6 dizel B16DTH / D16DTH — tedarikçi açıklamasına göre",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54389880031",
+    "shortDescription": "BorgWarner 54389880031 turboşarj. Opel Astra, Insignia, Mokka ve Zafira uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Astra J/K, Insignia A/B, Mokka/Mokka X ve Zafira Tourer C ile Vauxhall Zafira Mk III uyumlulukları listelenir. Tedarikçi açıklamasında Astra J/K, Insignia A/B, Mokka, Zafira C ve Trax 1.5/1.6 dizel B16DTH/D16DTH uygulamaları belirtilir. OEM referansları 55493250, 55506594, 55510769, 55486151, 55589342, 55598494, 860492, 860995, 861036 ve 861075'tir.",
+    "keywords": [
+      "54389880031",
+      "55493250",
+      "55506594",
+      "55510769",
+      "55486151",
+      "55589342",
+      "55598494",
+      "860492",
+      "860995",
+      "861036",
+      "B16DTH",
+      "D16DTH"
+    ],
+    "compatibility": [
+      "Opel Astra J / Astra K",
+      "Opel Insignia A / Insignia B",
+      "Opel Mokka / Mokka X",
+      "Opel Zafira Tourer C",
+      "Vauxhall Zafira Mk III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "renault-144108206r-original-turbo",
+    "title": "Renault Clio Captur Dacia Duster Renault ORJINAL 144108206R sıfır turboşarj",
+    "vehicleBrand": "Renault / Dacia / Nissan",
+    "vehicleModel": "Captur II, Clio V, Duster II, Micra V, Taliant, Sandero III, Jogger",
+    "engine": "1.0 TCe H4D — tedarikçi açıklamasına göre",
+    "turboBrand": "RENAULT ORJINAL",
+    "turboCode": "144108206R",
+    "shortDescription": "RENAULT ORJINAL 144108206R turboşarj. Clio V, Captur II ve Dacia/Nissan uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Captur II ve Clio V; Dacia Duster; Nissan Micra V uyumlulukları listelenir. Tedarikçi açıklamasında Clio V, Captur II, Taliant, Duster II, Sandero III, Jogger ve Nissan Micra V K14 1.0 TCe H4D uygulamaları belirtilir. OEM referansları 144108206R, 1441000Q0J, 1441000Q1D, 1441000QAB, 144102778R, 144105083R ve 144108727R'dir.",
+    "keywords": [
+      "144108206R",
+      "1441000Q0J",
+      "1441000Q1D",
+      "1441000QAB",
+      "144102778R",
+      "144105083R",
+      "144108727R",
+      "H4D"
+    ],
+    "compatibility": [
+      "Renault Captur II / Clio V / Taliant — 1.0 TCe H4D",
+      "Dacia Duster II / Sandero III / Jogger",
+      "Nissan Micra V K14"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "renault-144106234r-original-turbo",
+    "title": "Renault Megane Dacia Duster Renault ORJINAL 144106234R sıfır turboşarj",
+    "vehicleBrand": "Renault / Dacia",
+    "vehicleModel": "Express, Megane IV, Duster, Lodgy",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "RENAULT ORJINAL",
+    "turboCode": "144106234R",
+    "shortDescription": "RENAULT ORJINAL 144106234R turboşarj. Renault Express/Megane ve Dacia Duster/Lodgy uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Express, Megane IV Grandtour/Hatchback; Dacia Duster ve Lodgy uyumlulukları listelenir. OEM referansları 144106234R, 144102267R ve 144106580R olarak belirtilmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "144106234R",
+      "144102267R",
+      "144106580R"
+    ],
+    "compatibility": [
+      "Renault Express",
+      "Renault Megane IV Grandtour / Hatchback",
+      "Dacia Duster / Lodgy"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135980009-ford-peugeot",
+    "title": "Ford Peugeot Citroen GTS TURBO 135980009 sıfır turboşarj",
+    "vehicleBrand": "Ford / Peugeot / Citroen / Mazda",
+    "vehicleModel": "Fiesta, Fusion, 206, 207, 307, 406, 1007, C1, C2, C3, Xsara, Mazda 2",
+    "engine": "1.4 HDi / 1.4 TDCi DV4 — OEM eşleşmesiyle teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980009",
+    "shortDescription": "GTS TURBO 135980009 turboşarj. Ford, Peugeot, Citroen ve Mazda 1.4 dizel uygulamaları için.",
+    "description": "Kaynak ürün görselinde ve OEM listesinde 2S6Q6K682AD, 375G9, 1148107, 1219456, 9643574980, 9643675880 ve 9648759980 referansları yer alır. Ürün kodu ve OEM eşleşmeleri 1.4 HDi/TDCi ailesine işaret eder; tam araç uyumluluğu turbo numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "135980009",
+      "2S6Q6K682AD",
+      "375G9",
+      "1148107",
+      "1219456",
+      "9643574980",
+      "9643675880",
+      "9648759980"
+    ],
+    "compatibility": [
+      "Ford Fiesta / Fusion",
+      "Peugeot 206 / 207 / 307 / 406 / 1007",
+      "Citroen C1 / C2 / C3 / Xsara",
+      "Mazda 2 — OEM kodu eşleşmesiyle teyit edilmeli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135980014-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo GTS TURBO 135980014 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Lancia",
+    "vehicleModel": "Idea, Linea, Doblo, Corsa D, Mito, Punto Evo, Ypsilon, Strada, Grande Punto",
+    "engine": "1.3 JTD / 1.3 CDTI — OEM eşleşmesiyle teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980014",
+    "shortDescription": "GTS TURBO 135980014 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Idea, Linea, Doblo, Punto Evo, Strada ve Grande Punto; Opel Corsa D; Alfa Romeo Mito; Lancia Musa ve Ypsilon uyumlulukları listelenir. OEM referansları 55198317, 5860020, 71723566, 71724104, 71724705, 71789039, 71789041, 71794040, 860127, 93169102 ve 93189317'dir.",
+    "keywords": [
+      "135980014",
+      "55198317",
+      "5860020",
+      "71723566",
+      "71724104",
+      "71724705",
+      "71789039",
+      "71789041",
+      "71794040",
+      "860127",
+      "93169102",
+      "93189317"
+    ],
+    "compatibility": [
+      "Fiat Idea / Linea / Doblo / Punto Evo / Strada / Grande Punto",
+      "Opel Corsa D",
+      "Alfa Romeo Mito",
+      "Lancia Musa / Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g13-400-n30-peugeot-opel",
+    "title": "Peugeot Citroen Opel JRONE 8G13-400-N30 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Opel / DS",
+    "vehicleModel": "5008, 308, 3008, 2008, 208, C4, C3, DS3, DS4, Grandland X, Crossland X",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G13-400-N30",
+    "shortDescription": "JRONE 8G13-400-N30 turboşarj. Peugeot, Citroen, Opel ve DS uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 5008, 308, 3008, 2008 ve 208; Citroen C4 ve C3; DS3 ve DS4; Opel Grandland X ve Crossland X uyumlulukları listelenir. OEM referansları 8362500001, 836250-0001, 9808492680, 9810681380, 9818479380 ve 9812723880 olarak belirtilmiştir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "8G13-400-N30",
+      "8362500001",
+      "836250-0001",
+      "9808492680",
+      "9810681380",
+      "9818479380",
+      "9812723880"
+    ],
+    "compatibility": [
+      "Peugeot 5008 / 308 / 3008 / 2008 / 208",
+      "Citroen C4 / C3",
+      "DS DS3 / DS4",
+      "Opel Grandland X / Crossland X"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8m02-200-q35-peugeot-opel-toyota",
+    "title": "Peugeot Opel Citroen Toyota JRONE 8M02-200-Q35 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Opel / Citroen / Toyota / DS",
+    "vehicleModel": "Partner, Combo, Berlingo, ProAce, Corsa, Crossland X, DS3, 208, 2008",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8M02-200-Q35",
+    "shortDescription": "JRONE 8M02-200-Q35 turboşarj. Peugeot, Opel, Citroen ve Toyota hafif ticari uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot Partner, Opel Combo/Corsa/Crossland X, Citroen Berlingo, Toyota ProAce, DS3, Peugeot 208 ve 2008 uyumlulukları listelenir. OEM referansları 4917203100, 9813245480, 1631887280, 95527173, 3553970, SU001A9531 ve SU001A7944 olarak belirtilmiştir. Motor ve turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "8M02-200-Q35",
+      "4917203100",
+      "49172-03100",
+      "9813245480",
+      "1631887280",
+      "95527173",
+      "3553970",
+      "SU001A9531",
+      "SU001A7944"
+    ],
+    "compatibility": [
+      "Peugeot Partner / 208 / 2008",
+      "Opel Combo / Corsa / Crossland X",
+      "Citroen Berlingo",
+      "Toyota ProAce",
+      "DS DS3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g14-400-n46-fiat-alfa-jeep",
+    "title": "Fiat Alfa Romeo Jeep JRONE 8G14-400-N46 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo / Jeep / Abarth",
+    "vehicleModel": "500X, Punto, Mito, Giulietta, Renegade",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G14-400-N46",
+    "shortDescription": "JRONE 8G14-400-N46 turboşarj. Fiat, Alfa Romeo, Abarth ve Jeep uygulamaları için.",
+    "description": "Kaynak ürün kaydında Abarth 500 ailesi ve Punto; Alfa Romeo Giulietta ve Mito; Fiat 500X; Jeep Renegade uyumlulukları listelenir. OEM referansları 8128120006, 812812-0006, 55248413, 55219660, 55228035, 55231115, 55238189, 71795196, 71796302 ve 55269969'dur. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "8G14-400-N46",
+      "8128120006",
+      "812812-0006",
+      "55248413",
+      "55219660",
+      "55228035",
+      "55231115",
+      "55238189",
+      "71795196",
+      "71796302",
+      "55269969"
+    ],
+    "compatibility": [
+      "Abarth 500 ailesi / Punto",
+      "Alfa Romeo Giulietta / Mito",
+      "Fiat 500X",
+      "Jeep Renegade"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8i03-400-q01-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda JRONE 8I03-400-Q01 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Yeti, A3, A1, Golf, Beetle, Sharan, Alhambra, Octavia, Leon, Tiguan, Ibiza, Q3, Jetta, Polo",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8I03-400-Q01",
+    "shortDescription": "JRONE 8I03-400-Q01 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Yeti/Octavia, Audi A3/A1/Q3, Volkswagen Golf/Beetle/Sharan/Tiguan/Jetta/Polo ve Seat Alhambra/Leon/Ibiza uyumlulukları listelenir. OEM referansları 9V205F31CEG, SR034B, 4E145721F, 04E145721F, 4E145721B, 04E145721B, 4E145713A, 04E145713A, 4E145703D ve 04E145703D'dir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "8I03-400-Q01",
+      "9V205F31CEG",
+      "SR034B",
+      "4E145721F",
+      "04E145721F",
+      "4E145721B",
+      "04E145721B",
+      "4E145713A",
+      "04E145713A",
+      "4E145703D",
+      "04E145703D"
+    ],
+    "compatibility": [
+      "Skoda Yeti / Octavia",
+      "Audi A3 / A1 / Q3",
+      "Volkswagen Golf / Beetle / Sharan / Tiguan / Jetta / Polo",
+      "Seat Alhambra / Leon / Ibiza"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g17-300-n32-bmw",
+    "title": "BMW JRONE 8G17-300-N32 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "1, 2 Active Tourer, 2 Coupe, 2 Cabrio, 3, 3 Touring, 3 Gran Turismo, 4, 4 Coupe, 4 Gran Coupe, 4 Cabrio, 5, 5 Touring, X3, X4",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G17-300-N32",
+    "shortDescription": "JRONE 8G17-300-N32 turboşarj. BMW 1/2/3/4/5 Serisi ve X3/X4 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 1, 2 Active Tourer/Coupe/Cabrio, 3, 3 Touring/Gran Turismo, 4, 4 Coupe/Gran Coupe/Cabrio, 5, 5 Touring, X3 ve X4 uyumlulukları listelenir. OEM referansları 8199760012, 8570082F05, 11658570083, 11658513616, 11658570082, 8513616, 8570082, 8570082D03, 8570082E04 ve 8570082J08'dir. Motor ve turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "8G17-300-N32",
+      "8199760012",
+      "8570082F05",
+      "11658570083",
+      "11658513616",
+      "11658570082",
+      "8513616",
+      "8570082"
+    ],
+    "compatibility": [
+      "BMW 1 / 2 / 3 / 4 / 5 Serisi",
+      "BMW X3 / X4"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g17-300-890-fiat-ducato",
+    "title": "Fiat Ducato JRONE 8G17-300-890 sıfır turboşarj",
+    "vehicleBrand": "Fiat",
+    "vehicleModel": "Ducato",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G17-300-890",
+    "shortDescription": "JRONE 8G17-300-890 turboşarj. Fiat Ducato uygulaması için.",
+    "description": "Kaynak ürün kaydında Fiat Ducato uyumluluğu belirtilir. OEM referansları 8068500003, 5801415501, 5801894377 ve 5801415508 olarak listelenmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "8G17-300-890",
+      "8068500003",
+      "5801415501",
+      "5801894377",
+      "5801415508"
+    ],
+    "compatibility": [
+      "Fiat Ducato"
+    ],
+    "visible": true
   }
 ]
