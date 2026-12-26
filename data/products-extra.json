@@ -1887,5 +1887,76 @@
       "Mercedes-Benz Vito / V Serisi"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-785448-5005s-vw-seat-skoda-audi",
+    "title": "Volkswagen Audi Seat Skoda Garrett 785448-5005S sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Sharan, Scirocco III, Tiguan, Yeti, Passat B7, Altea XL, Golf VI, A3, Superb II, Leon, TT, Touran, Alhambra",
+    "engine": "1.6/2.0 TDI ailesi — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "785448-5005S",
+    "shortDescription": "GARRETT 785448-5005S turboşarj. Volkswagen grubu dizel araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Sharan, Scirocco III, Tiguan, Passat B7, Golf VI ve Touran; Seat Alhambra, Altea XL ve Leon; Skoda Yeti ve Superb II; Audi A3 ve TT uyumlulukları listelenir. OEM referansları 03L253010F, 03L253010E ve 03L253019Q'dur. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "785448-5005S",
+      "03L253010F",
+      "03L253010E",
+      "03L253019Q"
+    ],
+    "compatibility": [
+      "Volkswagen Sharan / Scirocco III / Tiguan / Passat B7 / Golf VI / Touran",
+      "Seat Alhambra / Altea XL / Leon",
+      "Skoda Yeti / Superb II",
+      "Audi A3 / TT"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-850282-5012s-renault-mercedes-nissan",
+    "title": "Renault Mercedes-Benz Nissan Garrett 850282-5012S sıfır turboşarj",
+    "vehicleBrand": "Renault / Mercedes-Benz / Nissan",
+    "vehicleModel": "Megane IV, Koleos II, Kadjar, Talisman, Scenic IV, Grand Scenic IV, GLA, CLA, A Serisi, B Serisi, GLB, Qashqai II, X-Trail III",
+    "engine": "1.3 TCe / 1.3 turbo benzinli uygulamaları — şasi ve turbo koduyla teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "850282-5012S",
+    "shortDescription": "GARRETT 850282-5012S turboşarj. Renault, Mercedes-Benz ve Nissan uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane IV, Koleos II, Kadjar, Talisman, Scenic IV ve Grand Scenic IV; Mercedes-Benz GLA, CLA, A/B Serisi ve GLB; Nissan Qashqai II ve X-Trail III uyumlulukları listelenir. OEM referansları 144106434R ve A2820900280'dir. Uygulama ve motor kodu araç şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "850282-5012S",
+      "144106434R",
+      "A2820900280",
+      "A 282 090 02 80"
+    ],
+    "compatibility": [
+      "Renault Megane IV / Koleos II / Kadjar / Talisman / Scenic IV / Grand Scenic IV",
+      "Mercedes-Benz GLA / CLA / A Serisi / B Serisi / GLB",
+      "Nissan Qashqai II / X-Trail III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-847009-5007s-vw-seat-skoda",
+    "title": "Volkswagen Seat Skoda Garrett 847009-5007S sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Skoda",
+    "vehicleModel": "Caddy, Golf, Leon, Tiguan",
+    "engine": "1.5 TSI EA211 Evo 131 PS, 2018 sonrası — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "847009-5007S",
+    "shortDescription": "GARRETT 847009-5007S turboşarj. Volkswagen grubu 1.5 TSI EA211 Evo uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Caddy, Golf ve Tiguan ile Seat Leon uyumlulukları listelenir. Teknik bilgilerde 1.5 litre benzinli EA211 Evo, 131 PS, Euro 6, elektrik kumandalı ve 2018 sonrası uygulama belirtilir. OEM referansları 5E145701E, 05E145701E ve 05E.145.701.E'dir.",
+    "keywords": [
+      "847009-5007S",
+      "5E145701E",
+      "05E145701E",
+      "05E.145.701.E",
+      "EA211 Evo",
+      "1.5 TSI"
+    ],
+    "compatibility": [
+      "Volkswagen Caddy / Golf / Tiguan — 1.5 TSI EA211 Evo",
+      "Seat Leon — 1.5 TSI EA211 Evo"
+    ],
+    "visible": true
   }
 ]
