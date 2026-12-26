@@ -4958,5 +4958,115 @@
       "Ford Mondeo 2.0 TDCI Duratorq DI 115 PS"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-30-100-010-ford",
+    "title": "Ford BSG 30-100-010 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "C-Max, Connect, Mondeo, Galaxy",
+    "engine": "2.0 TDCI 110 PS — varyant teyidi gerekli",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-010",
+    "shortDescription": "BSG 30-100-010 turboşarj. Ford C-Max, Connect, Mondeo ve Galaxy uygulamaları için.",
+    "description": "BSG 30-100-010 egzoz turboşarjı. Kaynak ürün kaydında Ford C-Max, Connect, Mondeo ve Galaxy uyumlulukları belirtilir. OEM referansları 7G9Q6K682BD, 1453914, 1464596, 1478634, 1521485 ve 1567329'dur. Tedarikçi açıklamasında 110 PS bilgisi yer alır. Motor ve turbo kodu sipariş öncesinde şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "30-100-010",
+      "7G9Q6K682BD",
+      "1453914",
+      "1464596",
+      "1478634",
+      "1521485",
+      "1567329"
+    ],
+    "compatibility": [
+      "Ford C-Max",
+      "Ford Connect",
+      "Ford Mondeo",
+      "Ford Galaxy"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-006-fiat-opel",
+    "title": "Fiat Opel BSG 25-100-006 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel",
+    "vehicleModel": "Egea, 500X, Corsa",
+    "engine": "Euro 6 dizel — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-006",
+    "shortDescription": "BSG 25-100-006 turboşarj. Fiat Egea, Fiat 500X ve Opel Corsa uygulamaları için.",
+    "description": "BSG 25-100-006 turboşarj. Kaynak ürün kaydında Fiat Egea, Fiat 500X ve Opel Corsa uyumlulukları belirtilir. OEM referansları 55270995, 55256743, 55256959, 55278596 ve 55278598'dir. Ürün Euro 6 uygulaması olarak listelenmiştir; motor, üretim yılı ve turbo kodu şasi üzerinden teyit edilmelidir.",
+    "keywords": [
+      "25-100-006",
+      "55270995",
+      "55256743",
+      "55256959",
+      "55278596",
+      "55278598"
+    ],
+    "compatibility": [
+      "Fiat Egea",
+      "Fiat 500X",
+      "Opel Corsa"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u003-renault-nissan-dacia",
+    "title": "Renault Nissan Dacia SUPSAN U003 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia",
+    "vehicleModel": "Clio II, Clio III, Modus, Kangoo II, Symbol",
+    "engine": "1.5 dCi K9K 65 PS — uygulama teyidi gerekli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U003",
+    "shortDescription": "SUPSAN U003 turboşarj. Renault, Nissan ve Dacia 1.5 dCi uygulamaları için.",
+    "description": "SUPSAN U003 egzoz turboşarjı. Tedarikçi açıklamasında Renault Clio II, Modus, Clio III, Kangoo II ve Symbol 1.5 dCi K9K 65 BG uygulamaları belirtilir. OEM referansları 7701473122, 1441100QAF, 14411BN701, 7701473673 ve 7711135039'dur. Araç motor kodu ve turbo referansı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "U003",
+      "7701473122",
+      "1441100QAF",
+      "14411BN701",
+      "7701473673",
+      "7711135039"
+    ],
+    "compatibility": [
+      "Renault Clio II 1.5 dCi",
+      "Renault Clio III 1.5 dCi",
+      "Renault Modus 1.5 dCi",
+      "Renault Kangoo II 1.5 dCi",
+      "Renault Symbol 1.5 dCi",
+      "Nissan 1.5 dCi uygulamaları",
+      "Dacia 1.5 dCi uygulamaları"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u015-renault-nissan",
+    "title": "Renault Nissan SUPSAN U015 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan",
+    "vehicleModel": "Modus, Megane, Scenic, Qashqai, Tiida, Clio",
+    "engine": "1.5 dCi — motor varyantı teyit edilmeli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U015",
+    "shortDescription": "SUPSAN U015 turboşarj. Renault ve Nissan 1.5 dCi uygulamaları için.",
+    "description": "SUPSAN U015 egzoz turboşarjı. Kaynak ürün kaydında Renault Modus, Megane, Scenic ve Clio; Nissan Qashqai ve Tiida uyumlulukları listelenir. OEM referansları 7701476883, 1441100Q0F, 14411-00Q0F, 1441100Q0FEX, 1441100QFEX ve 7701368560'tır. Motor ve turbo kodu sipariş öncesinde şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "U015",
+      "7701476883",
+      "1441100Q0F",
+      "14411-00Q0F",
+      "1441100Q0FEX",
+      "1441100QFEX",
+      "7701368560"
+    ],
+    "compatibility": [
+      "Renault Modus",
+      "Renault Megane",
+      "Renault Scenic",
+      "Renault Clio",
+      "Nissan Qashqai",
+      "Nissan Tiida"
+    ],
+    "visible": true
   }
 ]
