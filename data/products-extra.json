@@ -4556,5 +4556,108 @@
       "Opel Astra H — 1.3 CDTI"
     ],
     "visible": true
+  },
+  {
+    "slug": "jrone-8g15-300-333-vw-audi-skoda",
+    "title": "Volkswagen Audi Skoda JRONE 8G15-300-333 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda",
+    "vehicleModel": "Passat, Superb, A4",
+    "engine": "1.9 TDI — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G15-300-333",
+    "shortDescription": "JRONE 8G15-300-333 turboşarj. Volkswagen Passat, Skoda Superb ve Audi A4 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Skoda Superb ve Audi A4 uyumlulukları listelenir. OEM referansları arasında 028145702H, 028145702L, 028145702LV, 028145702LX, 028145702R, 028145702RU, 028145702RV ve 038145702L ailesi bulunur. Motor ve turbo kodu sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "8G15-300-333",
+      "028145702H",
+      "028145702L",
+      "028145702LV",
+      "028145702LX",
+      "028145702R",
+      "028145702RU",
+      "028145702RV",
+      "038145702L"
+    ],
+    "compatibility": [
+      "Volkswagen Passat",
+      "Skoda Superb",
+      "Audi A4"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-001-vw-audi",
+    "title": "Volkswagen Audi BSG 90-100-001 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi",
+    "vehicleModel": "Passat, A4, A6",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-001",
+    "shortDescription": "BSG 90-100-001 turboşarj. Volkswagen Passat ve Audi A4/A6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Audi A4 ve Audi A6 uyumlulukları belirtilir. OEM referansları 038145702N, 038145702E, 038145702G ve 038145702J olarak listelenmiştir. Uygunluk turbo numarası ve şasi üzerinden teyit edilmelidir.",
+    "keywords": [
+      "90-100-001",
+      "038145702N",
+      "038145702E",
+      "038145702G",
+      "038145702J"
+    ],
+    "compatibility": [
+      "Volkswagen Passat",
+      "Audi A4",
+      "Audi A6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-39449-vw-audi-skoda-seat",
+    "title": "Volkswagen Audi Skoda Seat MAHER 39449 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda / Seat",
+    "vehicleModel": "Sharan, Passat, A4, Superb, Alhambra, A6, Exeo, Ibiza, Cordoba",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "39449",
+    "shortDescription": "MAHER 39449 turboşarj. Volkswagen Grubu araçlarının listelenen uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Sharan ve Passat, Audi A4 ve A6, Skoda Superb, Seat Alhambra, Exeo, Ibiza ve Cordoba uyumlulukları listelenmiştir. OEM referansları arasında 058145703J, 058145703JV ve 058145703JX bulunur. Motor ve turbo referansı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "39449",
+      "058145703J",
+      "058145703JV",
+      "058145703JX"
+    ],
+    "compatibility": [
+      "Volkswagen Sharan",
+      "Volkswagen Passat",
+      "Audi A4",
+      "Audi A6",
+      "Skoda Superb",
+      "Seat Alhambra",
+      "Seat Exeo",
+      "Seat Ibiza",
+      "Seat Cordoba"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b03-400-003-vw-audi",
+    "title": "Volkswagen Audi JRONE 8B03-400-003 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi",
+    "vehicleModel": "Passat B5/B5.5, A4 B5/B6, A6 C5",
+    "engine": "1.9 TDI — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8B03-400-003",
+    "shortDescription": "JRONE 8B03-400-003 turboşarj. Volkswagen Passat ve Audi A4/A6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat B5/B5.5 ve Audi A4 B5/B6 ile A6 C5 uyumlulukları listelenmiştir. OEM referansları 058145703J ve 058145703N'dir. Araç varyantı, motor ve turbo kodu sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "8B03-400-003",
+      "058145703J",
+      "058145703N"
+    ],
+    "compatibility": [
+      "Volkswagen Passat B5 / B5.5",
+      "Audi A4 B5 / B6",
+      "Audi A6 C5"
+    ],
+    "visible": true
   }
 ]
