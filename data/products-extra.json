@@ -611,5 +611,381 @@
       "Nissan NV200 / Note"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-15-100-001-bmw",
+    "title": "BMW 5 Serisi X3 BSG 15-100-001 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "5 Serisi, X3",
+    "engine": "Motor kodu kaynak kaydında belirtilmemiştir",
+    "turboBrand": "BSG",
+    "turboCode": "15-100-001",
+    "shortDescription": "BSG 15-100-001 turboşarj. BMW 5 Serisi ve X3 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 5 Serisi ve BMW X3 uyumlulukları listelenir. OEM referansları 11657794022, 11652287495, 11652433122, 11657794020F, 11657794020G ve 11657794020H olarak belirtilmiştir. Motor ve turbo kodu ile kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "15-100-001",
+      "11657794022",
+      "11652287495",
+      "11652433122",
+      "11657794020F",
+      "11657794020G",
+      "11657794020H"
+    ],
+    "compatibility": [
+      "BMW 5 Serisi",
+      "BMW X3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-020-ford-jaguar",
+    "title": "Ford Mondeo Transit Jaguar X-Type BSG 30-100-020 sıfır turboşarj",
+    "vehicleBrand": "Ford / Jaguar",
+    "vehicleModel": "Mondeo, Transit, X-Type",
+    "engine": "125 PS — tedarikçi açıklamasında belirtilen uygulama",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-020",
+    "shortDescription": "BSG 30-100-020 turboşarj. Ford Mondeo, Transit ve Jaguar X-Type uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Mondeo, Ford Transit ve Jaguar X-Type uyumlulukları listelenir. Tedarikçi açıklamasında 125 PS uygulaması belirtilmiştir. OEM referansları 3S7Q6K682AF, 1132648, 1146030, 1202122, 1219649 ve 1256751 olarak listelenmiştir.",
+    "keywords": [
+      "30-100-020",
+      "3S7Q6K682AF",
+      "1132648",
+      "1146030",
+      "1202122",
+      "1219649",
+      "1256751"
+    ],
+    "compatibility": [
+      "Ford Mondeo",
+      "Ford Transit",
+      "Jaguar X-Type"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-022-vw-seat-skoda",
+    "title": "Volkswagen Seat Skoda BSG 90-100-022 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Skoda / Audi",
+    "vehicleModel": "Golf, Touran, Tiguan, Jetta, Sharan, Scirocco, Passat, Beetle, CC, Polo, Fabia, Alhambra, Ibiza, A1",
+    "engine": "Motor kodu kaynak kaydında belirtilmemiştir",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-022",
+    "shortDescription": "BSG 90-100-022 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Golf, Touran, Tiguan, Jetta, Sharan, Scirocco, Eos, Passat, Beetle, CC ve Polo; Seat Alhambra ve Ibiza; Audi A1; Skoda Fabia uyumlulukları listelenir. OEM ve motor kodu sayfa özetinde yer almadığından araç üzerindeki turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "90-100-022",
+      "BSG turbo"
+    ],
+    "compatibility": [
+      "Volkswagen Golf / Touran / Tiguan / Jetta / Sharan / Scirocco / Eos / Passat / Beetle / CC / Polo",
+      "Seat Alhambra / Ibiza",
+      "Audi A1",
+      "Skoda Fabia"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004201020-ford-peugeot",
+    "title": "Ford Peugeot Citroen Magneti Marelli 359004201020 sıfır turboşarj",
+    "vehicleBrand": "Ford / Peugeot / Citroen / Mazda",
+    "vehicleModel": "Fiesta, Fusion, 206, 206+, 406, 607, 307, 1007, C1, C2, C3, C5, Xsara, Mazda 2",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004201020",
+    "shortDescription": "Magneti Marelli 359004201020 turboşarj. Ford, Peugeot, Citroen ve Mazda uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Fiesta ve Fusion; Peugeot 206, 206+, 406, 607, 307 ve 1007; Citroen C1, C2, C3, C5 ve Xsara; Mazda 2 uyumlulukları listelenir. Araç ve turbo numarası ile kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "359004201020"
+    ],
+    "compatibility": [
+      "Ford Fiesta / Fusion",
+      "Peugeot 206 / 206+ / 406 / 607 / 307 / 1007",
+      "Citroen C1 / C2 / C3 / C5 / Xsara",
+      "Mazda 2"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004200424-renault-nissan",
+    "title": "Renault Nissan Dacia Magneti Marelli 359004200424 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia / Mercedes-Benz / Infiniti",
+    "vehicleModel": "Megane, Kangoo, Lodgy, Kadjar, Juke, Qashqai, Clio, Captur, Talisman, Scenic, Duster, Citan, GLA, CLA, A Serisi, B Serisi, Q30",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004200424",
+    "shortDescription": "Magneti Marelli 359004200424 turboşarj. Renault, Nissan, Dacia ve seçili Mercedes-Benz uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane III/IV, Kangoo, Lodgy, Kadjar, Clio IV, Captur, Talisman, Scenic ve Fluence; Nissan Juke, Qashqai, Note, Pulsar ve NV200; Dacia Duster; Mercedes-Benz GLA, Citan, CLA, A ve B Serisi; Infiniti Q30 uyumlulukları listelenir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "359004200424"
+    ],
+    "compatibility": [
+      "Renault Megane / Kangoo / Lodgy / Kadjar / Clio / Captur / Talisman / Scenic / Fluence",
+      "Nissan Juke / Qashqai / Note / Pulsar / NV200",
+      "Dacia Duster",
+      "Mercedes-Benz GLA / Citan / CLA / A Serisi / B Serisi",
+      "Infiniti Q30"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004201970-renault-dacia",
+    "title": "Renault Dacia Nissan Magneti Marelli 359004201970 sıfır turboşarj",
+    "vehicleBrand": "Renault / Dacia / Nissan",
+    "vehicleModel": "Megane, Laguna, Qashqai, Fluence, Juke, Scenic, NV200, Duster, Logan, Lodgy, Cube, Clio, Kangoo",
+    "engine": "1.5 dCi 110 HP — Megane III tedarikçi açıklamasına göre",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004201970",
+    "shortDescription": "Magneti Marelli 359004201970 turboşarj. Renault, Dacia ve Nissan 1.5 dCi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane, Laguna, Fluence, Scenic, Clio ve Kangoo; Nissan Qashqai, Juke, NV200 ve Cube; Dacia Duster, Logan ve Lodgy uyumlulukları listelenir. Tedarikçi açıklamasında Megane III 1.5 dCi 110 HP uygulaması belirtilir. OEM referansları 144116289R, 144112505R, 144113843R, 144114256R, 144115320R, 7701479077, 8200808701 ve 8200889697'dir.",
+    "keywords": [
+      "359004201970",
+      "144116289R",
+      "144112505R",
+      "144113843R",
+      "144114256R",
+      "144115320R",
+      "7701479077",
+      "8200808701",
+      "8200889697"
+    ],
+    "compatibility": [
+      "Renault Megane / Laguna / Fluence / Scenic / Clio / Kangoo",
+      "Nissan Qashqai / Juke / NV200 / Cube",
+      "Dacia Duster / Logan / Lodgy"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-009-tc-17011-000",
+    "title": "MAHLE 009 TC 17011 000 sıfır turboşarj",
+    "vehicleBrand": "Ticari araç uygulaması — kesin marka/model teyidi gerekli",
+    "vehicleModel": "Kaynak sayfada uyumlu araç modeli belirtilmemiştir",
+    "engine": "Dizel; OEM referanslarından araç/motor doğrulaması gerekli",
+    "turboBrand": "MAHLE",
+    "turboCode": "009 TC 17011 000",
+    "shortDescription": "MAHLE 009 TC 17011 000 yeni turboşarj. OEM koduyla eşleştirme yapılmalıdır.",
+    "description": "Kaynak ürün kaydı MAHLE 009 TC 17011 000 kodunu yeni egzoz turboşarjı olarak tanımlar; conta seti dahildir. OEM referansları 504044516, 3592100, 3592853, 3593832, 3594557 ve 3594725 olarak listelenmiştir. Sayfada uyumlu araç modeli açıkça belirtilmediğinden yalnızca OEM/turbo kodu eşleşmesiyle kullanılmalıdır.",
+    "keywords": [
+      "009 TC 17011 000",
+      "504044516",
+      "3592100",
+      "3592853",
+      "3593832",
+      "3594557",
+      "3594725"
+    ],
+    "compatibility": [
+      "Uyumlu araç modeli kaynak sayfada belirtilmemiştir — OEM/turbo kodu ile teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93130-vw-seat-audi-skoda",
+    "title": "Volkswagen Audi Seat Skoda Nissens 93130 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Audi / Skoda",
+    "vehicleModel": "Golf, Touran, Tiguan, Jetta, Sharan, Scirocco, Ibiza, Eos, Passat, Beetle, CC, Fabia, Polo, Alhambra, A1",
+    "engine": "1.2 TSI BMY / CTH / CAV — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93130",
+    "shortDescription": "NISSENS 93130 turboşarj. Volkswagen grubu 1.2 TSI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Golf, Touran, Tiguan, Jetta, Sharan, Scirocco, Eos, Passat, Beetle, CC ve Polo; Seat Alhambra ve Ibiza; Audi A1; Skoda Fabia uyumlulukları listelenir. Tedarikçi açıklamasında VW BMY/CTH/CAV motor kodları belirtilir. OEM referansları 3C145701B, 03C145701B, 3C145701BV, 03C145701BV, 3C145701BX ve 03C145701BX'tir.",
+    "keywords": [
+      "93130",
+      "3C145701B",
+      "03C145701B",
+      "3C145701BV",
+      "03C145701BV",
+      "3C145701BX",
+      "BMY",
+      "CTH",
+      "CAV"
+    ],
+    "compatibility": [
+      "Volkswagen Golf / Touran / Tiguan / Jetta / Sharan / Scirocco / Eos / Passat / Beetle / CC / Polo",
+      "Seat Alhambra / Ibiza",
+      "Audi A1",
+      "Skoda Fabia"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93110-fiat-alfa-opel",
+    "title": "Fiat Alfa Romeo Opel Nissens 93110 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Lancia / Opel / Alfa Romeo",
+    "vehicleModel": "Doblo, Punto, Linea, Idea, Strada, Fiorino, Panda, 500, Corsa, Musa, Ypsilon, Mito",
+    "engine": "1.3 JTD / 1.3 CDTI — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93110",
+    "shortDescription": "NISSENS 93110 turboşarj. Fiat, Lancia, Opel ve Alfa Romeo 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Doblo, Punto, Linea, Idea, Strada, Fiorino ve Panda; Lancia Musa ve Y; Opel Corsa; Alfa Romeo Mito uyumlulukları listelenir. OEM referansları 55198317, 5860020, 71723566, 71724104, 71724705, 71789039, 71789041, 71794040, 860127, 93169102 ve 93189317'dir. Tedarikçi açıklamasında Fiat Egea/Doblo/Fiorino/Panda/Punto/Qubo 1.3 JTD ve Opel Combo/Corsa 1.3 CDTI uygulamaları belirtilir.",
+    "keywords": [
+      "93110",
+      "55198317",
+      "5860020",
+      "71723566",
+      "71724104",
+      "71724705",
+      "71789039",
+      "71789041",
+      "71794040",
+      "860127",
+      "93169102",
+      "93189317"
+    ],
+    "compatibility": [
+      "Fiat Doblo / Punto / Linea / Idea / Strada / Fiorino / Panda",
+      "Lancia Musa / Ypsilon",
+      "Opel Corsa",
+      "Alfa Romeo Mito",
+      "1.3 JTD / 1.3 CDTI tedarikçi açıklamasına göre"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93305-vw-seat-skoda-audi",
+    "title": "Volkswagen Audi Seat Skoda Nissens 93305 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Golf, Beetle, Leon, Rapid, Octavia, Fabia, A3, Yeti, Ibiza, Caddy, Polo, Touran, Toledo",
+    "engine": "1.2 TSI CYV / CJZ — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93305",
+    "shortDescription": "NISSENS 93305 turboşarj. Volkswagen grubu 1.2 TSI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Rapid, Octavia, Fabia ve Yeti; Volkswagen Golf, Beetle, Caddy, Polo ve Touran; Seat Leon, Ibiza ve Toledo; Audi A3 uyumlulukları listelenir. Tedarikçi açıklamasında VW CYV/CJZ ve Skoda Yeti 1.2 TSI uygulaması belirtilir. OEM referansları 4E145722E, 04E145722E, 4E145703Q, 04E145703Q, 4E145704L, 04E145704L, 4E145704N ve 4E145704T'dir.",
+    "keywords": [
+      "93305",
+      "4E145722E",
+      "04E145722E",
+      "4E145703Q",
+      "04E145703Q",
+      "4E145704L",
+      "04E145704L",
+      "CYV",
+      "CJZ"
+    ],
+    "compatibility": [
+      "Skoda Rapid / Octavia / Fabia / Yeti",
+      "Volkswagen Golf / Beetle / Caddy / Polo / Touran",
+      "Seat Leon / Ibiza / Toledo",
+      "Audi A3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93089-renault-nissan",
+    "title": "Renault Nissan Nissens 93089 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan",
+    "vehicleModel": "Modus, Megane, Scenic, Qashqai, Tiida, Clio",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "NISSENS",
+    "turboCode": "93089",
+    "shortDescription": "NISSENS 93089 turboşarj. Renault ve Nissan uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Modus, Megane, Scenic ve Clio; Nissan Qashqai ve Tiida uyumlulukları listelenir. OEM referansları 1441100Q0F, 1441100Q0FEX, 7701368560, 7701476883, 8200405203, 8200507856, 8200578381, 8200625683, 144113706R, 144116751R, 144119303R, 7701476598 ve 7711368560 olarak belirtilmiştir. Motor ve turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "93089",
+      "1441100Q0F",
+      "7701368560",
+      "7701476883",
+      "8200405203",
+      "8200507856",
+      "8200578381",
+      "8200625683",
+      "144113706R",
+      "144116751R",
+      "144119303R"
+    ],
+    "compatibility": [
+      "Renault Modus / Megane / Scenic / Clio",
+      "Nissan Qashqai / Tiida"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93342-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo Nissens 93342 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo",
+    "vehicleModel": "500L, Egea, Doblo, Fiorino, 500X, Corsa, Panda, Mito",
+    "engine": "1.3 JTD / 1.3 CDTI — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93342",
+    "shortDescription": "NISSENS 93342 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat 500L, Egea, Doblo, Fiorino, 500X ve Panda; Alfa Romeo Mito; Opel Corsa uyumlulukları listelenir. Tedarikçi açıklamasında Fiat Egea/Doblo/Fiorino/Panda/Punto/Qubo 1.3 JTD, Opel Combo/Corsa E 1.3 CDTI ve Alfa Romeo Mito 1.3 JTD uygulamaları belirtilir. OEM referansları 55278598, 55270995, 55278596, 71796466, 71796469, 6000633750, 55256743 ve 55266959'dur.",
+    "keywords": [
+      "93342",
+      "55278598",
+      "55270995",
+      "55278596",
+      "71796466",
+      "71796469",
+      "6000633750",
+      "55256743",
+      "55266959"
+    ],
+    "compatibility": [
+      "Fiat 500L / Egea / Doblo / Fiorino / 500X / Panda",
+      "Alfa Romeo Mito",
+      "Opel Corsa / Combo — 1.3 CDTI tedarikçi açıklamasına göre"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93414-opel-chevrolet",
+    "title": "Opel Chevrolet Nissens 93414 sıfır turboşarj",
+    "vehicleBrand": "Opel / Chevrolet",
+    "vehicleModel": "Insignia, Zafira, Mokka, Astra, Meriva, Trax, Adam, Cruze",
+    "engine": "1.4 NET — tedarikçi açıklamasına göre",
+    "turboBrand": "NISSENS",
+    "turboCode": "93414",
+    "shortDescription": "NISSENS 93414 turboşarj. Opel ve Chevrolet 1.4 turbo benzinli uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Insignia, Zafira, Mokka, Astra, Meriva ve Adam; Chevrolet Trax ve Cruze uyumlulukları listelenir. Tedarikçi açıklamasında 1.4 NET motor uygulaması belirtilir. OEM referansları 860156, 25198550, 25199832, 55565353, 55574901, 25201063, 25201066, 860553, 95516203, 95524281, 95524461, 95527141 ve 95527142'dir.",
+    "keywords": [
+      "93414",
+      "860156",
+      "25198550",
+      "25199832",
+      "55565353",
+      "55574901",
+      "25201063",
+      "25201066",
+      "860553",
+      "95516203",
+      "95524281",
+      "95524461"
+    ],
+    "compatibility": [
+      "Opel Insignia / Zafira / Mokka / Astra / Meriva / Adam",
+      "Chevrolet Trax / Cruze"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93134-opel-suzuki",
+    "title": "Opel Suzuki Nissens 93134 sıfır turboşarj",
+    "vehicleBrand": "Opel / Suzuki",
+    "vehicleModel": "Corsa, Agila, Combo, Tigra, Meriva, Ignis, Swift, Wagon R, Splash",
+    "engine": "Motor kodu kaynak kaydında belirtilmemiştir",
+    "turboBrand": "NISSENS",
+    "turboCode": "93134",
+    "shortDescription": "NISSENS 93134 turboşarj. Opel ve Suzuki küçük sınıf araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Corsa, Agila, Combo, Tigra ve Meriva; Suzuki Ignis, Swift, Wagon R ve Splash uyumlulukları listelenir. OEM referansları 860067, 4708710, 73501344, 860585, 860588, 93177409, 93193530, 95516208, 95516211, 1390084E50, 1390086J00 ve 13900N86J00'dur. Motor ve turbo kodu araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "93134",
+      "860067",
+      "4708710",
+      "73501344",
+      "860585",
+      "860588",
+      "93177409",
+      "93193530",
+      "95516208",
+      "95516211",
+      "1390084E50",
+      "1390086J00"
+    ],
+    "compatibility": [
+      "Opel Corsa / Agila / Combo / Tigra / Meriva",
+      "Suzuki Ignis / Swift / Wagon R / Splash"
+    ],
+    "visible": true
   }
 ]
