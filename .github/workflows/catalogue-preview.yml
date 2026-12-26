@@ -1,0 +1,71 @@
+name: Build OtoTurbo catalogue import preview
+on:
+  push:
+    branches: ["catalog/sifirturbo-import"]
+    paths:
+      - "scripts/prepare_catalogue_preview.mjs"
+      - ".github/workflows/catalogue-preview.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: catalog/sifirturbo-import
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Prepare merged preview
+        run: node scripts/prepare_catalogue_preview.mjs
+      - name: Build and validate every product page
+        run: |
+          set -euo pipefail
+          cp data/products-import-preview.json data/products.json
+          node build.mjs
+          expected="$(node -p "JSON.parse(require('fs').readFileSync('data/products-import-preview-report.json','utf8')).totalProducts")"
+          actual="$(find dist/urun -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ')"
+          echo "Expected product pages: $expected"
+          echo "Built product pages: $actual"
+          test "$actual" = "$expected"
+          test -f dist/assets/temsiliturbo.svg
+          test -f dist/sitemap.xml
+      - name: Package preview
+        run: |
+          set -euo pipefail
+          mkdir -p package/site-preview
+          cp data/products-import-preview.json data/products-import-preview-report.json package/
+          cp -a dist/. package/site-preview/
+          zip -qr ototurbo-catalogue-import-preview.zip package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ototurbo-catalogue-import-preview
+          path: ototurbo-catalogue-import-preview.zip
+          if-no-files-found: error
+          retention-days: 30
+      - name: Save compressed preview and QA report to staging branch
+        env:
+          TARGET_BRANCH: catalog/sifirturbo-import
+        run: |
+          set -euo pipefail
+          gzip -9 -c data/products-import-preview.json > data/products-import-preview.json.gz
+          backup_dir="$(mktemp -d)"
+          cp data/products-import-preview.json.gz "$backup_dir/preview.json.gz"
+          cp data/products-import-preview-report.json "$backup_dir/report.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$TARGET_BRANCH"
+            git reset --hard "origin/$TARGET_BRANCH"
+            cp "$backup_dir/preview.json.gz" data/products-import-preview.json.gz
+            cp "$backup_dir/report.json" data/products-import-preview-report.json
+            git add data/products-import-preview.json.gz data/products-import-preview-report.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Save merged catalogue import preview"
+            if git push origin "HEAD:$TARGET_BRANCH"; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
