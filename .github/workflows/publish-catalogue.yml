@@ -30,6 +30,7 @@ jobs:
           set -euo pipefail
           git fetch origin catalog/sifirturbo-import
           git show origin/catalog/sifirturbo-import:data/products-import-preview.json.gz | gzip -dc > data/products.json
+          git show origin/catalog/sifirturbo-import:data/products-import-preview-report.json > data/products-import-preview-report.json
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           const products = JSON.parse(fs.readFileSync('data/products.json', 'utf8'));
