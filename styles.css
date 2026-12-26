@@ -22,9 +22,3 @@
 
 /* Respect the HTML hidden flag even when global img styles are applied. */
 img[hidden]{display:none!important}
-
-
-/* Homepage catalogue pagination */
-.load-more-products{display:block;margin:28px auto 0;padding:13px 24px;border:1px solid #d91f2b;border-radius:8px;background:#fff;color:#d91f2b;font:inherit;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
-.load-more-products:hover{background:#d91f2b;color:#fff}
-.load-more-products[hidden]{display:none!important}
