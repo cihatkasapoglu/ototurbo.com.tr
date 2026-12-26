@@ -318,5 +318,298 @@
       "Ford Transit / Transit Custom — 2.0 EcoBlue dizel"
     ],
     "visible": true
+  },
+  {
+    "slug": "gts-135980612-kia-hyundai",
+    "title": "Kia Rio Ceed GTS TURBO 135980612 sıfır turboşarj",
+    "vehicleBrand": "Kia",
+    "vehicleModel": "Rio, Ceed, ProCeed, Cerato",
+    "engine": "1.5 CRDi 110 HP / 1.6 CRDi 90–115 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980612",
+    "shortDescription": "GTS TURBO 135980612. Kia Rio, Ceed ve ProCeed dizel uygulamaları için OEM referanslı turboşarj.",
+    "description": "Kaynak uyumluluk kaydında Kia Cerato belirtilir. Tedarikçi açıklamasında Kia Rio 1.5 CRDi 110 HP ile Ceed ve ProCeed 1.6 CRDi 90/115 HP uygulamaları yer alır. OEM referansları 282002A110 ve 282012A110 olarak listelenmiştir. Araç ve turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "135980612",
+      "282002A110",
+      "282012A110",
+      "Kia Rio 1.5 CRDi",
+      "Kia Ceed 1.6 CRDi"
+    ],
+    "compatibility": [
+      "Kia Cerato",
+      "Kia Rio — 1.5 CRDi 110 HP (tedarikçi açıklaması)",
+      "Kia Ceed — 1.6 CRDi 90/115 HP (tedarikçi açıklaması)",
+      "Kia ProCeed — 1.6 CRDi 90/115 HP (tedarikçi açıklaması)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135986938-hyundai-h1-starex",
+    "title": "Hyundai H-1 Starex GTS TURBO 135986938 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "H-1, Starex",
+    "engine": "2.5 CRDi 110 PS, 2008 sonrası — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135986938",
+    "shortDescription": "GTS TURBO 135986938. Hyundai H-1 ve Starex 2.5 CRDi uygulaması için.",
+    "description": "Kaynak sayfada OEM referansı 2820042560 listelenmiştir. Tedarikçi açıklamasında Hyundai H-1 / Starex 2.5 CRDi, 2008 sonrası, 110 PS ve Garrett 716938-5001S referansı belirtilir. Kaynak uyumluluk alanında araç listesi bulunmadığından şasi ve turbo numarası ile doğrulanmalıdır.",
+    "keywords": [
+      "135986938",
+      "2820042560",
+      "716938-5001S",
+      "Hyundai H1",
+      "Starex 2.5 CRDi"
+    ],
+    "compatibility": [
+      "Hyundai H-1 / Starex — 2.5 CRDi 110 PS (tedarikçi açıklamasına göre)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g15-200-116-peugeot-citroen",
+    "title": "Peugeot Citroen JRONE 8G15-200-116 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen",
+    "vehicleModel": "307, Xsara, Partner, Berlingo, 206, 406",
+    "engine": "2.0 HDi DW10TD 8V — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8G15-200-116",
+    "shortDescription": "JRONE 8G15-200-116 turboşarj. Peugeot ve Citroen 2.0 HDi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 307, Partner, 206 ve 406 ile Citroen Xsara ve Berlingo uyumlulukları listelenir. Tedarikçi açıklamasında 2.0 HDi DW10TD 8V uygulaması ve 206, 306, 307, 406, Partner, Berlingo, C5 ve Xantia modelleri belirtilir. OEM referansları 9622526980, 9633614180, 375C8, 0375C8, 375E1 ve 0375E1 olarak listelenmiştir.",
+    "keywords": [
+      "8G15-200-116",
+      "9622526980",
+      "9633614180",
+      "375C8",
+      "0375C8",
+      "375E1",
+      "0375E1",
+      "DW10TD"
+    ],
+    "compatibility": [
+      "Peugeot 307 / 206 / 406 / Partner",
+      "Citroen Xsara / Berlingo",
+      "Tedarikçi açıklamasına göre ayrıca Peugeot 306 ve Citroen C5 / Xantia"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-31288-vw-audi-skoda",
+    "title": "Volkswagen Passat Audi A4 A6 Maher 31288 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda",
+    "vehicleModel": "Passat, Superb, A4, A6",
+    "engine": "1.9 / 2.0 TDI AVF, AWX, BLB, BNA — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "31288",
+    "shortDescription": "MAHER 31288 turboşarj. Volkswagen Passat, Skoda Superb ve Audi A4/A6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Skoda Superb, Audi A4 ve Audi A6 uyumlulukları listelenir. Tedarikçi açıklamasında AVF, AWX, BLB ve BNA motor kodları ile 1.9/2.0 TDI uygulamaları belirtilir. OEM referansları 38145702E, 38145702, 038145702, 038145702E, 38145702G ve 038145702G olarak listelenmiştir.",
+    "keywords": [
+      "31288",
+      "38145702E",
+      "38145702",
+      "038145702",
+      "038145702E",
+      "38145702G",
+      "038145702G",
+      "AVF",
+      "AWX",
+      "BLB",
+      "BNA"
+    ],
+    "compatibility": [
+      "Volkswagen Passat — 1.9/2.0 TDI (AVF/AWX/BLB/BNA)",
+      "Skoda Superb",
+      "Audi A4",
+      "Audi A6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "psa-9842096580-peugeot-citroen-opel",
+    "title": "Peugeot Citroen Opel PSA ORJINAL 9842096580 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Opel / Toyota / DS",
+    "vehicleModel": "Partner, Expert, Jumpy, Berlingo, C3, C4, 2008, 208, 3008, Rifter, ProAce, Crossland",
+    "engine": "100 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "PSA ORJINAL",
+    "turboCode": "9842096580",
+    "shortDescription": "PSA ORJINAL 9842096580 turboşarj. Peugeot, Citroen, Opel ve Toyota hafif ticari uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot Partner, Expert, 2008, 208, 301, 3008, 308, 5008, Traveller ve Rifter; Citroen Jumpy, Berlingo, C3, C4, C-Elysee ve DS3; Opel Crossland; Toyota ProAce uyumlulukları listelenir. OEM referansları 9842096580, 1611139180, 2101260 ve 9804945280 olarak belirtilmiştir. Tedarikçi açıklamasında 100 PS ifadesi yer alır.",
+    "keywords": [
+      "9842096580",
+      "1611139180",
+      "1611139180",
+      "2101260",
+      "9804945280"
+    ],
+    "compatibility": [
+      "Peugeot Partner / Expert / 2008 / 208 / 301 / 3008 / 308 / 5008 / Traveller / Rifter",
+      "Citroen Jumpy / Berlingo / C3 / C4 / C-Elysee / DS3",
+      "Opel Crossland",
+      "Toyota ProAce"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "psa-9841634380-ducato-boxer-jumper",
+    "title": "Fiat Ducato Peugeot Boxer Citroen Jumper PSA ORJINAL 9841634380 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Peugeot / Citroen / Opel",
+    "vehicleModel": "Ducato, Boxer, Jumper, Movano",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "PSA ORJINAL",
+    "turboCode": "9841634380",
+    "shortDescription": "PSA ORJINAL 9841634380 turboşarj. Ducato, Boxer, Jumper ve Movano uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Ducato, Citroen Jumper, Peugeot Boxer ve Opel Movano uyumlulukları listelenir. OEM referansları 9841634380, 9812386080, 1613424680, 1679597380 ve 9810613380 olarak belirtilmiştir. Motor ve turbo numarası sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "9841634380",
+      "9812386080",
+      "1613424680",
+      "1679597380",
+      "9810613380"
+    ],
+    "compatibility": [
+      "Fiat Ducato",
+      "Peugeot Boxer",
+      "Citroen Jumper",
+      "Opel Movano"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "zegen-ztc221-renault-dacia-nissan",
+    "title": "Renault Dacia Nissan ZEGEN ZTC221 sıfır turboşarj",
+    "vehicleBrand": "Renault / Dacia / Nissan",
+    "vehicleModel": "Fluence, Megane III, Scenic III, Clio, Modus, Kangoo, Symbol, Duster, Logan, Sandero, Dokker, Lodgy, NV200, Note",
+    "engine": "1.5 dCi K9K Euro 5 — tedarikçi açıklamasına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC221",
+    "shortDescription": "ZEGEN ZTC221 turboşarj. Renault, Dacia ve Nissan 1.5 dCi K9K uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Modus, Clio, Megane, Fluence, Kangoo, Symbol ve Twingo; Dacia Sandero, Logan, Dokker, Duster ve Lodgy; Nissan NV200 ve Note uyumlulukları listelenir. Tedarikçi açıklamasında Fluence 1.5 dCi K9K Euro 5, Megane III, Scenic III, Duster ve Nissan Qashqai J10 uygulamaları belirtilir. OEM referansları 144116446, 144116446R, 8200439551, 8200728090, 8200841167 ve 1441100Q2E'dir.",
+    "keywords": [
+      "ZTC221",
+      "144116446",
+      "144116446R",
+      "8200439551",
+      "8200728090",
+      "8200841167",
+      "1441100Q2E",
+      "K9K"
+    ],
+    "compatibility": [
+      "Renault Fluence / Megane III / Scenic III / Clio / Modus / Kangoo / Symbol / Twingo — 1.5 dCi K9K",
+      "Dacia Duster / Logan / Sandero / Dokker / Lodgy",
+      "Nissan NV200 / Note",
+      "Tedarikçi açıklamasına göre Nissan Qashqai J10"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u020-renault-master",
+    "title": "Renault Master Opel Movano SUPSAN U020 sıfır turboşarj",
+    "vehicleBrand": "Renault / Opel",
+    "vehicleModel": "Master II, Movano, Vivaro",
+    "engine": "2.5 dCi G9U 110/120 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U020",
+    "shortDescription": "SUPSAN U020 turboşarj. Renault Master II ve Opel Movano/Vivaro uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Master, Opel Movano ve Opel Vivaro uyumlulukları listelenir. Tedarikçi açıklamasında Renault Master II 2.5 dCi G9U 110/120 HP uygulaması belirtilmiştir. OEM referansları 7701473757, 9112327, 09112327, 93161963, 1441100QAD, 4404327, 7711134973, 8200036999 ve 8200715889 olarak listelenmiştir.",
+    "keywords": [
+      "U020",
+      "7701473757",
+      "9112327",
+      "09112327",
+      "93161963",
+      "1441100QAD",
+      "4404327",
+      "8200036999",
+      "8200715889",
+      "G9U"
+    ],
+    "compatibility": [
+      "Renault Master II — 2.5 dCi G9U",
+      "Opel Movano",
+      "Opel Vivaro"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u503-mercedes-axor-actros",
+    "title": "Mercedes Axor Actros SUPSAN U503 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Axor, Actros, Atego, Econic, Unimog, Travego, Tourismo",
+    "engine": "457 motor / S410G turbo — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U503",
+    "shortDescription": "SUPSAN U503 turboşarj. Mercedes-Benz ağır ticari araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz Axor, Actros, Atego, Econic, Unimog, Travego, Tourismo, Antos, Arocs, Citaro ve diğer ağır ticari/otobüs serileri listelenir. Tedarikçi açıklamasında Mercedes 457 Axor 1840/3240/4140 Euro 4/5 uygulaması belirtilmiştir. Teknik bilgilerde 24V ve S410G turbo spesifikasyonu yer alır. OEM referansları 90969299, 80969899, 80969999, 90961199 ve 0090961199 olarak listelenmiştir.",
+    "keywords": [
+      "U503",
+      "90969299",
+      "80969899",
+      "80969999",
+      "90961199",
+      "0090961199",
+      "S410G",
+      "Mercedes 457"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Axor 1840 / 3240 / 4140 — 457 motor Euro 4/5",
+      "Mercedes-Benz Actros / Atego / Econic / Unimog / Travego / Tourismo (kaynak uyumluluk listesine göre)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u005-peugeot-ford-citroen",
+    "title": "Peugeot Ford Citroen SUPSAN U005 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Ford / Citroen / Mazda",
+    "vehicleModel": "206, 207, 307, 406, 1007, Fiesta, Fusion, C1, C2, C3, C5, Xsara, Mazda 2",
+    "engine": "1.4 HDi / 1.4 TDCi DV4TD 8V — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U005",
+    "shortDescription": "SUPSAN U005 turboşarj. Peugeot, Ford, Citroen ve Mazda 1.4 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Fiesta ve Fusion; Peugeot 206, 207, 307, 406 ve 1007; Citroen C1, C2, C3, C5 ve Xsara; Mazda 2 uyumlulukları listelenir. Tedarikçi açıklamasında DV4TD 1.4 HDi 8V / Ford 1.4 TDCi uygulaması belirtilir. OEM referansları 2S6Q6K682AD, 375G9, 1148107, 01148107, 1219456 ve 01219456'dır.",
+    "keywords": [
+      "U005",
+      "2S6Q6K682AD",
+      "375G9",
+      "1148107",
+      "01148107",
+      "1219456",
+      "01219456",
+      "DV4TD"
+    ],
+    "compatibility": [
+      "Peugeot 206 / 207 / 307 / 406 / 1007",
+      "Ford Fiesta / Fusion — 1.4 TDCi",
+      "Citroen C1 / C2 / C3 / C5 / Xsara — 1.4 HDi",
+      "Mazda 2"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u036-renault-dacia-nissan",
+    "title": "Renault Dacia Nissan SUPSAN U036 sıfır turboşarj",
+    "vehicleBrand": "Renault / Dacia / Nissan",
+    "vehicleModel": "Clio, Megane, Fluence, Kangoo, Symbol, Modus, Twingo, Sandero, Logan, Dokker, Duster, Lodgy, NV200, Note",
+    "engine": "1.5 dCi K9K 75/90 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U036",
+    "shortDescription": "SUPSAN U036 turboşarj. Renault, Dacia ve Nissan 1.5 dCi K9K uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Modus, Clio, Megane, Kangoo, Fluence, Symbol ve Twingo; Dacia Sandero, Logan, Dokker, Duster ve Lodgy; Nissan NV200 ve Note uyumlulukları listelenir. Tedarikçi açıklamasında 1.5 dCi K9K 75/90 HP uygulamaları belirtilir. OEM referansları 7701478939, 1441100Q2E, 144110429R, 144116446R, 144118936R ve 8200728090'dır.",
+    "keywords": [
+      "U036",
+      "7701478939",
+      "1441100Q2E",
+      "144110429R",
+      "144116446R",
+      "144118936R",
+      "8200728090",
+      "K9K"
+    ],
+    "compatibility": [
+      "Renault Clio / Megane / Fluence / Kangoo / Symbol / Modus / Twingo — 1.5 dCi K9K",
+      "Dacia Sandero / Logan / Dokker / Duster / Lodgy",
+      "Nissan NV200 / Note"
+    ],
+    "visible": true
   }
 ]
