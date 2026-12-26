@@ -111,3 +111,12 @@ img[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){
   .floating-wa,.btn-wa,.hero-contact a[href*="wa.me"],.text-link[href*="wa.me"],.footer a[href*="wa.me"]{transition:none}
 }
+
+
+/* Keep the WhatsApp brand mark clearly visible inside the green header/contact button */
+.btn-wa .whatsapp-icon,
+.hero-contact a[href*="wa.me"] .whatsapp-icon,
+.text-link[href*="wa.me"] .whatsapp-icon,
+.footer a[href*="wa.me"] .whatsapp-icon{
+  filter:brightness(0) invert(1);
+}
