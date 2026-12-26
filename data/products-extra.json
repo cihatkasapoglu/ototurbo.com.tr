@@ -5068,5 +5068,104 @@
       "Nissan Tiida"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-25-100-001-fiat-opel-alfa",
+    "title": "Fiat Opel Alfa Romeo BSG 25-100-001 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Lancia",
+    "vehicleModel": "Doblo, Punto, Linea, Idea, Strada, Corsa, Mito, Musa, Ypsilon",
+    "engine": "1.3 Multijet / 1.3 CDTI — varyant teyidi gerekli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-001",
+    "shortDescription": "BSG 25-100-001 turboşarj. Fiat, Opel, Alfa Romeo ve Lancia 1.3 dizel uygulamaları için.",
+    "description": "BSG 25-100-001 turboşarj. Kaynak ürün kaydında Fiat Doblo, Punto, Linea, Idea ve Strada; Opel Corsa; Alfa Romeo Mito; Lancia Musa ve Y uygulamaları belirtilir. OEM referansları 55198317, 71723566, 71789039, 71789041, 71724104, 5860020, 860127, 93169102 ve 93189317'dir. Tedarikçi açıklamasında 90 BG bilgisi yer alır. Motor ve turbo kodu sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "25-100-001",
+      "55198317",
+      "71723566",
+      "71789039",
+      "71789041",
+      "71724104",
+      "5860020",
+      "860127",
+      "93169102",
+      "93189317"
+    ],
+    "compatibility": [
+      "Fiat Doblo",
+      "Fiat Punto",
+      "Fiat Linea",
+      "Fiat Idea",
+      "Fiat Strada",
+      "Opel Corsa",
+      "Alfa Romeo Mito",
+      "Lancia Musa",
+      "Lancia Y"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-011-iveco-citroen-peugeot",
+    "title": "Iveco Citroen Peugeot BSG 25-100-011 sıfır turboşarj",
+    "vehicleBrand": "Iveco / Citroen / Peugeot",
+    "vehicleModel": "Daily, Jumper, Boxer",
+    "engine": "Motor varyantı şasi ve turbo koduyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-011",
+    "shortDescription": "BSG 25-100-011 turboşarj. Iveco Daily, Citroen Jumper ve Peugeot Boxer uygulamaları için.",
+    "description": "BSG 25-100-011 egzoz turboşarjı. Kaynak ürün kaydında Iveco Daily, Citroen Jumper ve Peugeot Boxer uyumlulukları belirtilir. OEM referansları 504373677, 375R8, 0375R8, 1616838080, 1651753680, 504364177, 504373577, 504384136, 71795130 ve 71795131'dir. Araç motoru ve turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-011",
+      "504373677",
+      "375R8",
+      "0375R8",
+      "1616838080",
+      "1651753680",
+      "504364177",
+      "504373577",
+      "504384136",
+      "71795130",
+      "71795131"
+    ],
+    "compatibility": [
+      "Iveco Daily",
+      "Citroen Jumper",
+      "Peugeot Boxer"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u051-fiat-alfa",
+    "title": "Fiat Alfa Romeo SUPSAN U051 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo",
+    "vehicleModel": "Tipo, 500X, Panda, Doblo, 500L, Punto, Mito, Fiorino",
+    "engine": "1.3 Multijet — motor varyantı teyit edilmeli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U051",
+    "shortDescription": "SUPSAN U051 turboşarj. Fiat ve Alfa Romeo 1.3 dizel uygulamaları için.",
+    "description": "SUPSAN U051 egzoz turboşarjı. Kaynak ürün kaydında Fiat Tipo, 500X, Panda, Doblo, 500L, Punto ve Fiorino; Alfa Romeo Mito uygulamaları listelenir. OEM referansları 55256959, 50825117, 55256743, 55266959, 55270995, 55278596, 55278598, 71796466 ve 71796469'dur. Motor ve turbo kodu sipariş öncesinde şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "U051",
+      "55256959",
+      "50825117",
+      "55256743",
+      "55266959",
+      "55270995",
+      "55278596",
+      "55278598",
+      "71796466",
+      "71796469"
+    ],
+    "compatibility": [
+      "Fiat Tipo",
+      "Fiat 500X",
+      "Fiat Panda",
+      "Fiat Doblo",
+      "Fiat 500L",
+      "Fiat Punto",
+      "Fiat Fiorino",
+      "Alfa Romeo Mito"
+    ],
+    "visible": true
   }
 ]
