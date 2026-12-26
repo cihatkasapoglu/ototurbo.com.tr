@@ -2437,5 +2437,129 @@
       "Nissan NV300 / Qashqai / X-Trail"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-061-tc-19927-000-scania",
+    "title": "Scania MAHLE 061 TC 19927 000 sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "S, T, G, P, R, 2 Serisi, 3 Serisi, 4 Serisi, Citywide, K Serisi, OmniExpress",
+    "engine": "Ağır vasıta dizel — motor kodu şasi üzerinden teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 19927 000",
+    "shortDescription": "MAHLE 061 TC 19927 000 turboşarj. Scania ağır vasıta ve otobüs uygulamaları için.",
+    "description": "Kaynak ürün kaydında Scania S, T, G, P, R serileri; 2, 3 ve 4 serileri; Citywide, K Serisi ve OmniExpress otobüs uygulamaları listelenir. OEM referansları 1854855, 2155074, 2057668, 2552125, 572870 ve 0572870'tir. Motor ve turbo numarası şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "061 TC 19927 000",
+      "1854855",
+      "2155074",
+      "2057668",
+      "2552125",
+      "572870",
+      "0572870"
+    ],
+    "compatibility": [
+      "Scania S / T / G / P / R Serileri",
+      "Scania 2 / 3 / 4 Serileri",
+      "Scania Citywide / K Serisi / OmniExpress"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-14625-000-mercedes",
+    "title": "Mercedes-Benz MAHLE 001 TC 14625 000 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Ticari araç uygulaması — ürün sayfasında model listesi verilmemiştir",
+    "engine": "Dizel — motor ve turbo kodu ile teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 14625 000",
+    "shortDescription": "MAHLE 001 TC 14625 000 turboşarj. Mercedes-Benz OEM referanslı uygulama.",
+    "description": "Kaynak ürün kaydında MAHLE 001 TC 14625 000 turboşarj Mercedes-Benz uygulaması olarak tanımlanır. OEM referansları 80960799, 0080960799, 50965399, 0050965399, 50967099, 0050967099 ve A0060967399'dur. Kaynakta araç modeli ayrıntısı bulunmadığından turbo/OEM numarası ve şasi ile uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "001 TC 14625 000",
+      "80960799",
+      "0080960799",
+      "50965399",
+      "0050965399",
+      "50967099",
+      "0050967099",
+      "A0060967399",
+      "001TA14625000"
+    ],
+    "compatibility": [
+      "Mercedes-Benz — model ve motor kodu araç üzerinden teyit edilmeli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b27-100-a88t-mercedes-actros",
+    "title": "Mercedes-Benz Actros Travego Tourismo JRONE 8B27-100-A88T sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Actros 1848, 1850, 1851, 1853, 3350, Tourismo, Travego",
+    "engine": "Ağır vasıta dizel — K27, 24V; motor kodu şasi üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8B27-100-A88T",
+    "shortDescription": "JRONE 8B27-100-A88T turboşarj. Mercedes-Benz Actros ve otobüs uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz Actros 1848/1850/1851/1853/3350 ile Tourismo ve Travego uygulamaları belirtilir. Teknik bilgilerde 24V, BorgWarner üretici kısıtlaması ve K27 turbo spesifikasyonu yer alır. OEM referansları 53279706533, 90968699, 90968799, 0090968699 ve 0090968799'dur.",
+    "keywords": [
+      "8B27-100-A88T",
+      "53279706533",
+      "90968699",
+      "90968799",
+      "0090968699",
+      "0090968799",
+      "K27"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Actros 1848 / 1850 / 1851 / 1853 / 3350",
+      "Mercedes-Benz Tourismo / Travego"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g17-300-h71-land-rover",
+    "title": "Land Rover Defender JRONE 8G17-300-H71 sıfır turboşarj",
+    "vehicleBrand": "Land Rover",
+    "vehicleModel": "Defender",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8G17-300-H71",
+    "shortDescription": "JRONE 8G17-300-H71 turboşarj. Land Rover Defender uygulaması için.",
+    "description": "Kaynak ürün kaydında Land Rover Defender uyumluluğu belirtilir. OEM referansları LR029972, LR042752, LR057852, BH1Q6K682CA, BH1Q6K682CB ve bunların tireli varyantlarıdır. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "8G17-300-H71",
+      "LR029972",
+      "LR042752",
+      "LR057852",
+      "BH1Q6K682CA",
+      "BH1Q-6K682-CA",
+      "BH1Q6K682CB",
+      "BH1Q-6K682-CB"
+    ],
+    "compatibility": [
+      "Land Rover Defender"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8i04-400-r38-honda",
+    "title": "Honda Accord JRONE 8I04-400-R38 sıfır turboşarj",
+    "vehicleBrand": "Honda",
+    "vehicleModel": "Accord",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8I04-400-R38",
+    "shortDescription": "JRONE 8I04-400-R38 turboşarj. Honda Accord uygulaması için.",
+    "description": "Kaynak ürün kaydında Honda Accord uyumluluğu ve OEM referansları 1890A6A0A01, 1890A-6A0-A01, 189006A0003 ve 18900-6A0-003 olarak listelenir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "8I04-400-R38",
+      "1890A6A0A01",
+      "1890A-6A0-A01",
+      "189006A0003",
+      "18900-6A0-003"
+    ],
+    "compatibility": [
+      "Honda Accord"
+    ],
+    "visible": true
   }
 ]
