@@ -22,31 +22,3 @@
 
 /* Respect the HTML hidden flag even when global img styles are applied. */
 img[hidden]{display:none!important}
-
-/* Ana katalog: solda araç markaları, sağda ürünler */
-.catalog-layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:26px;align-items:start}
-.vehicle-sidebar{background:#fff;border:1px solid #e5e8ee;border-radius:13px;padding:18px;position:sticky;top:105px;max-height:calc(100vh - 125px);overflow:auto}
-.sidebar-heading{margin-bottom:15px}
-.sidebar-heading h2{font-size:21px;line-height:1.2;letter-spacing:-.035em;margin:0 0 6px}
-.sidebar-heading p:not(.eyebrow){font-size:11px;color:#697386;margin:0}
-.vehicle-sidebar .brand-grid{display:grid;grid-template-columns:1fr;gap:7px}
-.vehicle-sidebar .brand-card{min-height:43px;padding:9px 10px;text-align:left}
-.vehicle-sidebar .brand-card strong{font-size:12px}
-.vehicle-sidebar .brand-card small{font-size:10px}
-.vehicle-sidebar .brand-card.active{border-color:#d91f2b;background:#fff5f5;color:#b81420}
-.catalog-main{min-width:0}
-.catalog-main .section-head{margin-bottom:20px}
-@media(max-width:820px){
- .catalog-layout{grid-template-columns:190px minmax(0,1fr);gap:14px}
- .vehicle-sidebar{padding:12px;top:95px}
- .sidebar-heading h2{font-size:18px}
- .vehicle-sidebar .brand-card{padding:8px}
- .vehicle-sidebar .brand-card strong{font-size:11px}
- .vehicle-sidebar .brand-card small{font-size:9px}
-}
-@media(max-width:600px){
- .catalog-layout{grid-template-columns:1fr;gap:18px}
- .vehicle-sidebar{position:static;max-height:none;padding:14px}
- .vehicle-sidebar .brand-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
- .vehicle-sidebar .brand-card{min-height:42px}
-}
