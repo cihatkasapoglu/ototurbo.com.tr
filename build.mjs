@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const ROOT=path.dirname(fileURLToPath(import.meta.url));
 const OUT=path.join(ROOT,"dist");
 const BASE="https://ototurbo.com.tr";
-const ASSETS=["ototurbo.png","ototurbo-com-tr.JFIF","borgwarner.jpg","garrett.png","jrone.png","marelli.png","nissens.png","nrf.png","pierburg.png","supsan.png","valeo.png"];
+const ASSETS=["ototurbo.png","ototurbo-com-tr.JFIF","borgwarner.jpg","garrett.png","jrone.png","marelli.png","nissens.png","nrf.png","pierburg.png","supsan.png","valeo.png","temsil-turbo.svg"];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug=v=>String(v||"").toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),"utf8"));
@@ -19,7 +19,7 @@ for(const f of ["products.json","vehicle-brands.json","blog.json"])fs.copyFileSy
 fs.mkdirSync(path.join(OUT,"assets"),{recursive:true});
 for(const f of ASSETS){const src=path.join(ROOT,f);if(fs.existsSync(src))fs.copyFileSync(src,path.join(OUT,"assets",f));}
 if(fs.existsSync(path.join(ROOT,"CNAME")))fs.copyFileSync(path.join(ROOT,"CNAME"),path.join(OUT,"CNAME"));else put(path.join(OUT,"CNAME"),"ototurbo.com.tr\n");
-const products=read("data/products.json").filter(p=>p&&p.slug&&p.title&&p.visible!==false);
+const products=read("data/products.json").filter(p=>p&&p.slug&&p.title&&p.visible!==false).map(p=>({...p,image:"temsil-turbo.svg",imageAlt:"Temsili turbo görselidir"}));
 const brands=read("data/vehicle-brands.json");
 const blog=read("data/blog.json");
 const seen=new Set();
