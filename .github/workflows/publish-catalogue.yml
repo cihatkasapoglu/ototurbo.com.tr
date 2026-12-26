@@ -1,0 +1,68 @@
+name: Publish approved OtoTurbo catalogue
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/publish-catalogue.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout production site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install image optimization tools
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - name: Retrieve validated catalogue preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin catalog/sifirturbo-import
+          git show origin/catalog/sifirturbo-import:data/products-import-preview.json.gz | gzip -dc > data/products.json
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const products = JSON.parse(fs.readFileSync('data/products.json', 'utf8'));
+          const report = JSON.parse(fs.readFileSync('data/products-import-preview-report.json', 'utf8'));
+          if (products.length !== 3050 || report.totalProducts !== 3050) throw new Error('Unexpected catalogue size');
+          const slugs = new Set();
+          for (const p of products) {
+            if (!p.slug || !p.title) throw new Error('Product missing slug/title');
+            if (slugs.has(p.slug)) throw new Error('Duplicate slug: ' + p.slug);
+            slugs.add(p.slug);
+          }
+          const imported = products.slice(report.existingProductsPreserved);
+          const pt = imported.filter(p => /^PT/i.test(String(p.productCode || p.turboCode || '').trim()));
+          if (pt.length) throw new Error('Pak Turbo PT products found: ' + pt.length);
+          if (imported.some(p => p.image !== 'assets/temsiliturbo.svg')) throw new Error('Unexpected imported product image');
+          if (report.externalSourceImagesImported !== 0 || report.pricesImported !== 0 || report.stockImported !== 0) throw new Error('Source photos/prices/stock must not be imported');
+          if (!fs.existsSync('assets/temsiliturbo.svg')) throw new Error('Representative turbo image missing');
+          console.log('Validated products:', products.length, 'Imported:', imported.length, 'Existing preserved:', report.existingProductsPreserved);
+          NODE
+      - name: Commit catalogue to production branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json
+          git commit -m "Publish expanded zero-turbo catalogue" || echo "Catalogue already current"
+          git push origin HEAD:main
+      - name: Build production website
+        run: npm run build
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+      - name: Deploy OtoTurbo.com.tr
+        id: deployment
+        uses: actions/deploy-pages@v4
