@@ -176,7 +176,7 @@ def parse_product(url):
     if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
     features = after_heading(lines, [r"Ürün Açıklaması", r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
     # Category/type is derived from explicit product type first, then page taxonomy/title.
-    low = (product_type + " " + title).lower()
+    low = fold_text(product_type + " " + title).lower()
     if "wastegate" in low or "aktüatör" in low or "actuator" in low:
         category, subcategory = "Turbo Parçaları", "Wastegate ve Aktüatör"
     elif "salyangoz" in low or "manifold" in low:
@@ -273,7 +273,7 @@ def parse_product(url):
     slug = slug_base[:110].strip("-")
     if not slug: slug = hashlib.sha1(url.encode()).hexdigest()[:16]
     return {
-        "slug": slug, "sourceUrl": url, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
+        "slug": slug, "title": title, "vehicleBrand": brand, "vehicleModel": vehicle,
         "engine": engine, "turboBrand": turbo_maker, "turboCode": turbo_code,
         "image": "assets/temsiliturbo.svg", "imageAlt": "Temsili turboşarj görseli",
         "shortDescription": (vehicle + " " + (engine + " " if engine else "") + "uygulaması için " + (product_type.lower() if product_type else subcategory.lower()) + ". Temsili görseldir.")[:220],
