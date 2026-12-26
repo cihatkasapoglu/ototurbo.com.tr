@@ -31,3 +31,83 @@ img[hidden]{display:none!important}
 .catalog-pagination[hidden]{display:none!important}
 @media(max-width:560px){.catalog-pagination{gap:5px;margin-top:21px}.catalog-pagination button{min-width:35px;height:36px;padding:0 9px;font-size:12px}}
 .whatsapp-icon circle{fill:#25D366}.whatsapp-icon{width:18px;height:18px;display:inline-block;flex:0 0 18px;vertical-align:middle;color:currentColor}.btn-wa,.hero-contact a[href*="wa.me"],.text-link[href*="wa.me"],.footer a[href*="wa.me"]{display:inline-flex;align-items:center;gap:7px}.floating-wa .whatsapp-icon{width:31px;height:31px;flex-basis:31px}
+
+/* WhatsApp buttons: clearer brand treatment and stronger tap targets */
+.btn-wa,
+.hero-contact a[href*="wa.me"],
+.text-link[href*="wa.me"],
+.footer a[href*="wa.me"]{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:46px;
+  padding:0 19px;
+  border:1px solid #20b957;
+  border-radius:12px;
+  background:#25D366;
+  color:#073b20;
+  font-weight:800;
+  text-decoration:none;
+  box-shadow:0 3px 10px rgba(37,211,102,.18);
+  transition:background .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.btn-wa:hover,
+.hero-contact a[href*="wa.me"]:hover,
+.text-link[href*="wa.me"]:hover,
+.footer a[href*="wa.me"]:hover{
+  background:#20c45d;
+  color:#06351c;
+  transform:translateY(-2px);
+  box-shadow:0 7px 18px rgba(37,211,102,.26);
+}
+.whatsapp-icon{
+  width:21px;
+  height:21px;
+  flex:0 0 21px;
+  display:inline-block;
+  vertical-align:middle;
+}
+.floating-wa{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:100;
+  width:60px;
+  height:60px;
+  padding:0;
+  border:3px solid #fff;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  display:grid;
+  place-items:center;
+  box-shadow:0 5px 18px rgba(0,0,0,.22),0 0 0 5px rgba(37,211,102,.13);
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.floating-wa .whatsapp-icon{
+  width:34px;
+  height:34px;
+  flex-basis:34px;
+  filter:brightness(0) invert(1);
+}
+.floating-wa:hover{
+  transform:translateY(-3px) scale(1.04);
+  background:#1fbd5b;
+  box-shadow:0 8px 23px rgba(0,0,0,.25),0 0 0 7px rgba(37,211,102,.16);
+}
+.floating-wa:focus-visible,
+.btn-wa:focus-visible,
+.hero-contact a[href*="wa.me"]:focus-visible,
+.text-link[href*="wa.me"]:focus-visible,
+.footer a[href*="wa.me"]:focus-visible{
+  outline:3px solid #128c45;
+  outline-offset:4px;
+}
+@media(max-width:600px){
+  .floating-wa{right:16px;bottom:16px;width:58px;height:58px}
+  .btn-wa,.hero-contact a[href*="wa.me"],.text-link[href*="wa.me"],.footer a[href*="wa.me"]{min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){
+  .floating-wa,.btn-wa,.hero-contact a[href*="wa.me"],.text-link[href*="wa.me"],.footer a[href*="wa.me"]{transition:none}
+}
