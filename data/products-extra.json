@@ -3968,5 +3968,178 @@
       "Opel Grandland / Grandland X"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-843814-5008s-hyundai-kia",
+    "title": "Hyundai Kia Garrett 843814-5008S sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Ceed, XCeed, Sportage, i30, Optima, Kona, ProCeed",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "843814-5008S",
+    "shortDescription": "GARRETT 843814-5008S turboşarj. Hyundai ve Kia araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Kia Ceed, XCeed, Sportage, Optima ve ProCeed; Hyundai i30, Tucson ve Kona uyumlulukları listelenir. OEM referansı 282312U000'dır. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "843814-5008S",
+      "282312U000"
+    ],
+    "compatibility": [
+      "Kia Ceed / XCeed / Sportage / Optima / ProCeed",
+      "Hyundai i30 / Tucson / Kona"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-778400-5005s-jaguar",
+    "title": "Jaguar XJ XF Garrett 778400-5005S sıfır turboşarj",
+    "vehicleBrand": "Jaguar",
+    "vehicleModel": "XJ, XF",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "778400-5005S",
+    "shortDescription": "GARRETT 778400-5005S turboşarj. Jaguar XJ ve XF uygulamaları için.",
+    "description": "Kaynak ürün kaydında Jaguar XJ ve XF uyumlulukları belirtilir. OEM referansı LR013202'dir. Motor ve turbo numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "778400-5005S",
+      "LR013202"
+    ],
+    "compatibility": [
+      "Jaguar XJ / XF"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-833714-5002s-bmw",
+    "title": "BMW 1 2 Serisi X5 Garrett 833714-5002S sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "1 Serisi, 2 Coupe, 2 Cabrio, X5",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "833714-5002S",
+    "shortDescription": "GARRETT 833714-5002S turboşarj. BMW 1/2 Serisi ve X5 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 1 Serisi, 2 Coupe, 2 Cabrio ve X5 uyumlulukları listelenir. OEM referansları 11658513567 ve 851356603'tür. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "833714-5002S",
+      "11658513567",
+      "851356603"
+    ],
+    "compatibility": [
+      "BMW 1 Serisi / 2 Coupe / 2 Cabrio / X5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-775274-5002s-hyundai-kia",
+    "title": "Hyundai Kia Garrett 775274-5002S sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Soul II, i20 I, i30, ProCeed, Ceed SW, Soul I, Cerato I",
+    "engine": "1.6 U2 dizel 122 PS Euro 4 — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "775274-5002S",
+    "shortDescription": "GARRETT 775274-5002S turboşarj. Hyundai/Kia 1.6 U2 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Kia Soul I/II, ProCeed, Ceed SW ve Cerato I; Hyundai i20 I ve i30 uyumlulukları listelenir. Teknik bilgilerde 1.6 U2 dizel, 122 PS, Euro 4 ve 2008 sonrası uygulama belirtilir. OEM referansları 282012A700 ve M282012A701'dir.",
+    "keywords": [
+      "775274-5002S",
+      "282012A700",
+      "M282012A701",
+      "U2"
+    ],
+    "compatibility": [
+      "Kia Soul I / II / ProCeed / Ceed SW / Cerato I",
+      "Hyundai i20 I / i30 — 1.6 U2 dizel"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-778794-5002s-mercedes-sprinter",
+    "title": "Mercedes-Benz Sprinter Garrett 778794-5002S sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter",
+    "engine": "2.2 CDI OM611 — tedarikçi açıklamasına göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "778794-5002S",
+    "shortDescription": "GARRETT 778794-5002S turboşarj. Mercedes-Benz Sprinter CDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz Sprinter uyumluluğu belirtilir. Tedarikçi açıklamasında 611 CDI motor ailesi yer alır. OEM referansları A6110960899 ve A6110961699'dur.",
+    "keywords": [
+      "778794-5002S",
+      "A6110960899",
+      "A6110961699"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Sprinter — 611 CDI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-853603-5002s-peugeot-opel",
+    "title": "Peugeot Opel Citroen Fiat Garrett 853603-5002S sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Opel / Citroen / Fiat",
+    "vehicleModel": "308 II, Combo E, Grandland, Rifter, Boxer/ilişkili ticari uygulamalar",
+    "engine": "1.5 BlueHDi DV5RC 130 PS Euro 6 — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "853603-5002S",
+    "shortDescription": "GARRETT 853603-5002S turboşarj. 1.5 BlueHDi DV5RC Euro 6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 308 II 1.5 BlueHDi, Opel Combo E/Grandland ve Rifter uygulamaları belirtilir. Teknik bilgilerde DV5RC 1.5 dizel, 130 PS, Euro 6 ve elektrik kumandalı turbo yer alır. OEM referansları 9835855380 ve 9820728080'dir.",
+    "keywords": [
+      "853603-5002S",
+      "9835855380",
+      "9820728080",
+      "DV5RC",
+      "1.5 BlueHDi"
+    ],
+    "compatibility": [
+      "Peugeot 308 II — 1.5 BlueHDi DV5RC 130 PS",
+      "Opel Combo E / Grandland",
+      "Peugeot Rifter"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-789016-5002s-vw-seat-skoda",
+    "title": "Volkswagen Seat Skoda Garrett 789016-5002S sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Skoda",
+    "vehicleModel": "Fabia II, Ibiza IV, Polo V, Roomster",
+    "engine": "1.2 TDI — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "789016-5002S",
+    "shortDescription": "GARRETT 789016-5002S turboşarj. Volkswagen grubu 1.2 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Fabia II ve Roomster; Seat Ibiza IV; Volkswagen Polo V uyumlulukları listelenir. OEM referansları 03P253019B ve 03P253019BV050'dir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "789016-5002S",
+      "3P253019B",
+      "03P253019B",
+      "3P253019BV050",
+      "03P253019BV050"
+    ],
+    "compatibility": [
+      "Skoda Fabia II / Roomster",
+      "Seat Ibiza IV",
+      "Volkswagen Polo V"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-767032-5001s-hyundai-kia",
+    "title": "Kia Sorento Hyundai H-1 Garrett 767032-5001S sıfır turboşarj",
+    "vehicleBrand": "Kia / Hyundai",
+    "vehicleModel": "Sorento, H-1",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GARRETT",
+    "turboCode": "767032-5001S",
+    "shortDescription": "GARRETT 767032-5001S turboşarj. Kia Sorento ve Hyundai H-1 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Kia Sorento ve Hyundai H-1 uyumlulukları listelenir. OEM referansları 282004A380, 28200-4A380, 28200-4A001, 28200-4A101 ve 28241-4A004'tür. Motor ve turbo numarasıyla kesin uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "767032-5001S",
+      "282004A380",
+      "28200-4A380",
+      "28200-4A001",
+      "28200-4A101",
+      "28241-4A004"
+    ],
+    "compatibility": [
+      "Kia Sorento",
+      "Hyundai H-1"
+    ],
+    "visible": true
   }
 ]
