@@ -5515,5 +5515,35 @@
       "Alfa Romeo Mito"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-25-100-014-fiat-iveco-renault",
+    "title": "Fiat Iveco Renault BSG 25-100-014 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Iveco / Renault",
+    "vehicleModel": "Ducato, Daily III, Master II",
+    "engine": "Motor varyantı turbo ve şasi numarasıyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-014",
+    "shortDescription": "BSG 25-100-014 turboşarj. Fiat Ducato, Iveco Daily III ve Renault Master II uygulamaları için.",
+    "description": "BSG 25-100-014 egzoz turboşarjı. Ürün kayıtlarında Fiat Ducato, Iveco Daily III ve Renault Master II uygulamaları listelenir. OEM referansları 7701044612, 4540610010, 45406111, 4540615008S, 4540615007S, 99466793, 4540615014S, 4540610006, 4540610014 ve 45406112'dir. Motor kodu, üretim yılı ve mevcut turbo referansı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-014",
+      "7701044612",
+      "4540610010",
+      "45406111",
+      "4540615008S",
+      "4540615007S",
+      "99466793",
+      "4540615014S",
+      "4540610006",
+      "4540610014",
+      "45406112"
+    ],
+    "compatibility": [
+      "Fiat Ducato",
+      "Iveco Daily III",
+      "Renault Master II"
+    ],
+    "visible": true
   }
 ]
