@@ -9,6 +9,8 @@
   "deduplicatedProducts": 2982,
   "duplicateRecordsSkipped": 1,
   "missingOEMCount": 113,
+  "excludedPakTurboPTCount": 0,
+  "excludedPakTurboPT": [],
   "errors": [],
   "missingOEM": [
     {
