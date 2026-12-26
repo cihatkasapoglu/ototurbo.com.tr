@@ -176,7 +176,8 @@ def parse_product(url):
     if turbo_code and turbo_code not in reference_codes: reference_codes.insert(0, turbo_code)
     features = after_heading(lines, [r"Ürün Açıklaması", r"Teknik Özellikler", r"Ürün Özellikleri", r"Teknik Bilgiler"], [r"Sipariş Öncesi", r"Montaj Öncesi Kontrol", r"Benzer Ürünler", r"Ürün Değerlendirmeleri", r"Ürün Etiketleri"])
     # Category/type is derived from explicit product type first, then page taxonomy/title.
-    low = fold_text(product_type + " " + title).lower()
+    low = unicodedata.normalize("NFKD", product_type + " " + title)
+    low = "".join(ch for ch in low if not unicodedata.combining(ch)).lower()
     if "wastegate" in low or "aktüatör" in low or "actuator" in low:
         category, subcategory = "Turbo Parçaları", "Wastegate ve Aktüatör"
     elif "salyangoz" in low or "manifold" in low:
