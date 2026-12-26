@@ -4825,5 +4825,138 @@
       "Jaguar X-Type I 2.0 D"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-30-100-018-ford-ranger",
+    "title": "Ford Ranger BSG 30-100-018 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Ranger P375",
+    "engine": "2.2 TDCI",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-018",
+    "shortDescription": "BSG 30-100-018 turboşarj. Ford Ranger 2.2 TDCI uygulaması için.",
+    "description": "BSG 30-100-018 turboşarj. Ford Ranger P375 2.2 TDCI uygulaması ve 2011 sonrası model bilgisi kaynak ürün kayıtlarında belirtilmiştir. OEM referansı FB3Q6K682MC'dir. Sipariş öncesinde turbo üzerindeki numara ve şasi uyumluluğu teyit edilmelidir.",
+    "keywords": [
+      "30-100-018",
+      "FB3Q6K682MC"
+    ],
+    "compatibility": [
+      "Ford Ranger P375 2.2 TDCI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-019-ford-volvo",
+    "title": "Ford Volvo BSG 30-100-019 sıfır turboşarj",
+    "vehicleBrand": "Ford / Volvo",
+    "vehicleModel": "Mondeo, Focus, C-Max, Galaxy, S-Max, Kuga, S40, C30, V50, V70, C70, S80",
+    "engine": "2.0 dizel DW10",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-019",
+    "shortDescription": "BSG 30-100-019 turboşarj. Ford ve Volvo 2.0 dizel uygulamaları için.",
+    "description": "BSG 30-100-019 egzoz turboşarjı. Kaynak ürün kaydında Ford Mondeo, Focus, C-Max, Galaxy, S-Max ve Kuga; Volvo S40, C30, V50, V70, C70 ve S80 uygulamaları listelenir. OEM referansları 3M5Q6K682CD, 1231955, 1327582, 1331247, 1406472, 1432212, 1483819, 1590093, 1706184, 30725134 ve 36002265 ailesini içerir. Motor ve turbo kodu sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "30-100-019",
+      "3M5Q6K682CD",
+      "1231955",
+      "1327582",
+      "1331247",
+      "1406472",
+      "1432212",
+      "1483819",
+      "1590093",
+      "1706184",
+      "30725134",
+      "36002265",
+      "9654262180",
+      "9654931780",
+      "9659667380",
+      "9662464980",
+      "30757524",
+      "36000059",
+      "36000248",
+      "36051118",
+      "8603178",
+      "8603435"
+    ],
+    "compatibility": [
+      "Ford Mondeo",
+      "Ford Focus",
+      "Ford C-Max",
+      "Ford Galaxy",
+      "Ford S-Max",
+      "Ford Kuga",
+      "Volvo S40",
+      "Volvo C30",
+      "Volvo V50",
+      "Volvo V70",
+      "Volvo C70",
+      "Volvo S80"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-022-ford-focus",
+    "title": "Ford Focus BSG 30-100-022 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Focus",
+    "engine": "1.8 TDCI 115 PS",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-022",
+    "shortDescription": "BSG 30-100-022 turboşarj. Ford Focus 1.8 TDCI 115 PS uygulaması için.",
+    "description": "BSG 30-100-022 egzoz turboşarjı. Kaynak ürün kayıtlarında Ford Focus 1.8 TDCI 115 PS uygulaması belirtilir. OEM referansları 1S4Q6K682AR, 1131931, 1133646, 1138536, 1203083, 1207990, 1207999, 1210912, 1212163, 1212579, 1222163, 1251396, 1257260, 1349413, 1351396, 1520781, 1590032, 1590069 ve 1789091'dir. Motor ve turbo kodu şasi üzerinden teyit edilmelidir.",
+    "keywords": [
+      "30-100-022",
+      "1S4Q6K682AR",
+      "1131931",
+      "1133646",
+      "1138536",
+      "1203083",
+      "1207990",
+      "1207999",
+      "1210912",
+      "1212163",
+      "1212579",
+      "1222163",
+      "1251396",
+      "1257260",
+      "1349413",
+      "1351396",
+      "1520781",
+      "1590032",
+      "1590069",
+      "1789091"
+    ],
+    "compatibility": [
+      "Ford Focus 1.8 TDCI 115 PS"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-024-ford-mondeo",
+    "title": "Ford Mondeo BSG 30-100-024 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Mondeo",
+    "engine": "2.0 TDCI Duratorq DI 115 PS",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-024",
+    "shortDescription": "BSG 30-100-024 turboşarj. Ford Mondeo 2.0 TDCI 115 PS uygulaması için.",
+    "description": "BSG 30-100-024 egzoz turboşarjı. Kaynak ürün teknik verilerinde Ford Mondeo 2.0 TDCI Duratorq DI, 115 PS, 2.0 litre, 4 silindir, Euro 3 ve 2005 sonrası uygulama bilgileri belirtilir. OEM referansları 1S7Q6K682AK, 1126057, 1129295, 1201278, 1201279, 1313907, 1346562, 1358489 ve 1404041'dir. Araç varyantı ve turbo kodu teyit edilmelidir.",
+    "keywords": [
+      "30-100-024",
+      "1S7Q6K682AK",
+      "1126057",
+      "1129295",
+      "1201278",
+      "1201279",
+      "1313907",
+      "1346562",
+      "1358489",
+      "1404041"
+    ],
+    "compatibility": [
+      "Ford Mondeo 2.0 TDCI Duratorq DI 115 PS"
+    ],
+    "visible": true
   }
 ]
