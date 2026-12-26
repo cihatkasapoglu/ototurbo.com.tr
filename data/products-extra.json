@@ -3232,5 +3232,115 @@
       "BMW X1 / X3"
     ],
     "visible": true
+  },
+  {
+    "slug": "zegen-ztc200-fiat-ford-opel",
+    "title": "Fiat Ford Opel Lancia Zegen ZTC200 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Ford / Opel / Lancia / Mini / Volkswagen / Skoda / Renault / Mitsubishi / Jaguar",
+    "vehicleModel": "Idea, Fiorino, 500, Panda, Punto, Transit, Mondeo, Corsa D, Doblo, Qubo, Countryman, EOS, Musa, Pajero, Modus, X-Type, Ka, Ypsilon, New Beetle, Fabia",
+    "engine": "1.3 MultiJet 75 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC200",
+    "shortDescription": "ZEGEN ZTC200 turboşarj. Fiat 1.3 MultiJet ve çoklu Avrupa araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Idea, Fiorino, 500, Panda, Punto, Tempra, Qubo, Doblo ve Punto Evo; Ford Transit, Mondeo ve Ka; Opel Corsa D; Lancia Musa/Ypsilon; Mini Countryman; VW EOS/New Beetle; Skoda Fabia; Renault Modus; Mitsubishi Pajero; Jaguar X-Type ve Ford Australia F-350 uyumlulukları listelenir. Tedarikçi açıklamasında Fiat Albea 1.3 MultiJet 75 HP uygulaması belirtilir. OEM referansları 5860030, 71724166, 71724701, 71784113, 73501343, 93191993, 55202637, 71724445, 71724447, 71724552, 71724702, 71784115, 71794552, 1539469, 861072 ve 95519812'dir.",
+    "keywords": [
+      "ZTC200",
+      "5860030",
+      "71724166",
+      "71724701",
+      "71784113",
+      "73501343",
+      "93191993",
+      "55202637",
+      "71724445",
+      "71724447",
+      "71724552",
+      "71724702",
+      "71784115",
+      "71794552",
+      "1539469",
+      "861072",
+      "95519812"
+    ],
+    "compatibility": [
+      "Fiat Idea / Fiorino / 500 / Panda / Punto / Tempra / Qubo / Doblo / Punto Evo",
+      "Ford Transit / Mondeo / Ka / F-350",
+      "Opel Corsa D",
+      "Lancia Musa / Ypsilon",
+      "Mini Countryman",
+      "Volkswagen EOS / New Beetle",
+      "Skoda Fabia",
+      "Renault Modus",
+      "Mitsubishi Pajero",
+      "Jaguar X-Type"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "zegen-ztc222-renault-opel-nissan",
+    "title": "Renault Opel Nissan Mitsubishi Volvo Zegen ZTC222 sıfır turboşarj",
+    "vehicleBrand": "Renault / Opel / Nissan / Mitsubishi / Volvo",
+    "vehicleModel": "Trafic, Laguna, Vivaro, Movano, Master, Qashqai, Primastar, Megane, Scenic, Carisma, S40, V40, Space, Interstar",
+    "engine": "1.9 dCi F9Q — tedarikçi açıklamasına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC222",
+    "shortDescription": "ZEGEN ZTC222 turboşarj. Renault/Opel/Nissan 1.9 dCi F9Q uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Trafic, Laguna, Master, Megane ve Scenic; Opel Vivaro ve Movano; Nissan Qashqai, Primastar ve Interstar; Mitsubishi Carisma ve Space; Volvo S40 ve V40 uyumlulukları listelenir. Tedarikçi açıklamasında Laguna II, Megane I ve Trafic II 1.9 dCi F9Q uygulamaları belirtilir. OEM referansları 7700105102, 7700108052, 7701472228, 7701474358, 7701478022, 7711134299 ve 36002418'dir.",
+    "keywords": [
+      "ZTC222",
+      "7700105102",
+      "7700108052",
+      "7701472228",
+      "7701474358",
+      "7701478022",
+      "7711134299",
+      "36002418",
+      "F9Q"
+    ],
+    "compatibility": [
+      "Renault Trafic / Laguna / Master / Megane / Scenic — 1.9 dCi F9Q",
+      "Opel Vivaro / Movano",
+      "Nissan Qashqai / Primastar / Interstar",
+      "Mitsubishi Carisma / Space",
+      "Volvo S40 / V40"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-31286-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda Maher 31286 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Sharan, Passat, A4, Superb, Alhambra, A6, Exeo, Ibiza, Cordoba",
+    "engine": "1.8T AEB / AJL — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "31286",
+    "shortDescription": "MAHER 31286 turboşarj. Volkswagen grubu 1.8T ve ilgili uygulamalar için.",
+    "description": "Kaynak ürün kaydında Volkswagen Sharan ve Passat; Audi A4 ve A6; Skoda Superb; Seat Alhambra, Exeo, Ibiza ve Cordoba uyumlulukları listelenir. Tedarikçi açıklamasında Passat/A4 1997–2000 AEB/AJL 1.8T uygulaması belirtilir. OEM referansları 58145703C, 58145703J, 058145703J, 58145703JV, 058145703JV, 58145703JX, 058145703JX, 58145703K, 58145703N, 6A145704H ve 6A145713H varyantlarıdır.",
+    "keywords": [
+      "31286",
+      "58145703C",
+      "58145703J",
+      "058145703J",
+      "58145703JV",
+      "058145703JV",
+      "58145703JX",
+      "058145703JX",
+      "58145703K",
+      "58145703N",
+      "058145703N",
+      "6A145704H",
+      "06A145704H",
+      "6A145713H",
+      "06A145713H",
+      "AEB",
+      "AJL"
+    ],
+    "compatibility": [
+      "Volkswagen Sharan / Passat",
+      "Audi A4 / A6",
+      "Skoda Superb",
+      "Seat Alhambra / Exeo / Ibiza / Cordoba"
+    ],
+    "visible": true
   }
 ]
