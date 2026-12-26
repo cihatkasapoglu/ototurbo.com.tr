@@ -30,3 +30,4 @@ img[hidden]{display:none!important}
 .catalog-pagination button:disabled{opacity:.35;cursor:not-allowed}
 .catalog-pagination[hidden]{display:none!important}
 @media(max-width:560px){.catalog-pagination{gap:5px;margin-top:21px}.catalog-pagination button{min-width:35px;height:36px;padding:0 9px;font-size:12px}}
+.whatsapp-icon{width:18px;height:18px;display:inline-block;flex:0 0 18px;vertical-align:middle;color:currentColor}.btn-wa,.hero-contact a[href*="wa.me"],.text-link[href*="wa.me"],.footer a[href*="wa.me"]{display:inline-flex;align-items:center;gap:7px}.floating-wa .whatsapp-icon{width:31px;height:31px;flex-basis:31px}
