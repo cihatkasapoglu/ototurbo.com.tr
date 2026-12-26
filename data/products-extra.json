@@ -4314,5 +4314,189 @@
       "Renault Megane II / Grand Scenic II / Scenic II / Clio II — 1.5 dCi"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-18031-000-mercedes",
+    "title": "Mercedes-Benz MAHLE 001 TC 18031 000 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Ticari araç uygulaması — kaynak ürün kaydında model listesi verilmemiştir",
+    "engine": "Dizel — motor ve turbo kodu şasiyle teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 18031 000",
+    "shortDescription": "MAHLE 001 TC 18031 000 turboşarj. Mercedes-Benz OEM kodlu uygulama.",
+    "description": "Kaynak ürün kaydında MAHLE 001 TC 18031 000 turboşarj Mercedes-Benz uygulaması olarak listelenir. OEM referansları 9060969399, 9060964699 ve A9060969399'dur. Kaynak sayfada araç modeli ayrıntısı bulunmadığından uyumluluk şasi ve turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "001 TC 18031 000",
+      "9060969399",
+      "9060964699",
+      "A9060969399",
+      "001TA18031000"
+    ],
+    "compatibility": [
+      "Mercedes-Benz — araç modeli ve motor kodu şasi/turbo numarasıyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-17023-000-mercedes",
+    "title": "Mercedes-Benz MAHLE 001 TC 17023 000 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Ticari araç uygulaması — kaynak ürün kaydında model listesi verilmemiştir",
+    "engine": "Dizel — motor ve turbo kodu şasiyle teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 17023 000",
+    "shortDescription": "MAHLE 001 TC 17023 000 turboşarj. Mercedes-Benz OEM kodlu uygulama.",
+    "description": "Kaynak ürün kaydında MAHLE 001 TC 17023 000 turboşarj Mercedes-Benz uygulaması olarak listelenir. OEM referansları 9040967399, 9000960199, 9040960199, 900096019980, 9000960299, 9040965899, 9040966599, 904096739980, 9040968399, 9040968599 ve ilgili A900/A904 varyantlarıdır. Araç modeli ve motor kodu şasi/turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "001 TC 17023 000",
+      "9040967399",
+      "9000960199",
+      "9040960199",
+      "900096019980",
+      "9000960299",
+      "9040965899",
+      "9040966599",
+      "904096739980",
+      "9040968399",
+      "9040968599",
+      "A9000960199",
+      "A9000960299",
+      "A9040960199",
+      "A9040965899",
+      "A9040966599",
+      "A9040967399",
+      "A9040968399",
+      "A9040968599"
+    ],
+    "compatibility": [
+      "Mercedes-Benz — araç modeli ve motor kodu şasi/turbo numarasıyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-030-tc-11001-000-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda MAHLE 030 TC 11001 000 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Rapid, Octavia, Golf, Beetle, Leon, Fabia, A3, Yeti, Ibiza, Caddy, Polo, Touran, Toledo",
+    "engine": "Benzinli turbo — 12V, BMTS BM003001 spesifikasyonu",
+    "turboBrand": "MAHLE",
+    "turboCode": "030 TC 11001 000",
+    "shortDescription": "MAHLE 030 TC 11001 000 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Rapid, Octavia, Fabia ve Yeti; Volkswagen Golf, Beetle, Caddy, Polo ve Touran; Seat Leon, Ibiza ve Toledo; Audi A3 uyumlulukları listelenir. Teknik bilgilerde 12V, BMTS üretici kısıtlaması ve BM003001 turbo spesifikasyonu belirtilir. OEM referansları 04E145713Q, 04E145703Q, 04E145703QV ve 04E145703QX'tir.",
+    "keywords": [
+      "030 TC 11001 000",
+      "4E145713Q",
+      "04E145713Q",
+      "4E145703Q",
+      "04E145703Q",
+      "4E145703QV",
+      "04E145703QV",
+      "4E145703QX",
+      "04E145703QX",
+      "BM003001"
+    ],
+    "compatibility": [
+      "Skoda Rapid / Octavia / Fabia / Yeti",
+      "Volkswagen Golf / Beetle / Caddy / Polo / Touran",
+      "Seat Leon / Ibiza / Toledo",
+      "Audi A3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-061-tc-15074-000-vw-audi-skoda-hyundai",
+    "title": "Volkswagen Audi Skoda Hyundai MAHLE 061 TC 15074 000 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda / Hyundai / Smart",
+    "vehicleModel": "Superb I, Grand Santa Fe, Transporter T5, Santa Fe III, Passat B5/B5.5, Fortwo, A6 C5, A4 B5/B6/B7, Multivan T5",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 15074 000",
+    "shortDescription": "MAHLE 061 TC 15074 000 turboşarj. Volkswagen grubu ve Hyundai/Smart uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Superb I; Hyundai Grand Santa Fe ve Santa Fe III; Volkswagen Transporter/Multivan T5 ve Passat B3/B4/B5/B5.5; Audi A4 B5/B6/B7 ve A6 C5; Smart Fortwo uyumlulukları listelenir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "061 TC 15074 000"
+    ],
+    "compatibility": [
+      "Skoda Superb I",
+      "Hyundai Grand Santa Fe / Santa Fe III",
+      "Volkswagen Transporter T5 / Multivan T5 / Passat B3-B5.5",
+      "Audi A4 B5 / B6 / B7 / A6 C5",
+      "Smart Fortwo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-18867-000-mercedes",
+    "title": "Mercedes-Benz MAHLE 001 TC 18867 000 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Ağır vasıta/ticari araç — model listesi kaynakta belirtilmemiştir",
+    "engine": "Dizel — motor ve turbo kodu şasiyle teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 18867 000",
+    "shortDescription": "MAHLE 001 TC 18867 000 turboşarj. Mercedes-Benz OEM referanslı uygulama.",
+    "description": "Kaynak ürün kaydında MAHLE 001 TC 18867 000 turboşarj Mercedes-Benz uygulaması olarak listelenir. OEM referansları 9040969199, A9040969199, 904096919980 ve A904096919980'dir. Araç modeli ve motor kodu şasi/turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "001 TC 18867 000",
+      "9040969199",
+      "A9040969199",
+      "904096919980",
+      "A904096919980",
+      "001TA18867000"
+    ],
+    "compatibility": [
+      "Mercedes-Benz — araç modeli ve motor kodu şasi/turbo numarasıyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-008-tc-14065-000-iveco",
+    "title": "Iveco MAHLE 008 TC 14065 000 sıfır turboşarj",
+    "vehicleBrand": "Iveco",
+    "vehicleModel": "Ticari araç uygulaması — ürün sayfasında model listesi verilmemiştir",
+    "engine": "Dizel — motor ve turbo kodu şasiyle teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "008 TC 14065 000",
+    "shortDescription": "MAHLE 008 TC 14065 000 turboşarj. Iveco OEM referanslı uygulama.",
+    "description": "Kaynak ürün kaydında MAHLE 008 TC 14065 000 turboşarj olarak listelenir. OEM referansları 98408871, 99431084, 0000099431084, 098408871, 98414113 ve 98478058'dir. Araç modeli kaynak ürün özetinde belirtilmediğinden turbo/OEM numarası ve şasi ile teyit edilmelidir.",
+    "keywords": [
+      "008 TC 14065 000",
+      "98408871",
+      "99431084",
+      "0000099431084",
+      "098408871",
+      "98414113",
+      "98478058"
+    ],
+    "compatibility": [
+      "Iveco — araç modeli ve motor kodu şasi/turbo numarasıyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-061-tc-16011-000-scania",
+    "title": "Scania MAHLE 061 TC 16011 000 sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "Ağır vasıta ve otobüs — tedarikçi açıklamasına göre",
+    "engine": "Scania dizel — motor kodu şasiyle teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 16011 000",
+    "shortDescription": "MAHLE 061 TC 16011 000 turboşarj. Scania ağır vasıta uygulamaları için.",
+    "description": "Kaynak tedarikçi açıklamasında Scania turboşarj uygulaması belirtilir. OEM referansları 1538374, 3592199, 4031123H, 4038620, 10571547, 1409514, 538374, 570163 ve 571547'dir. Araç ve motor kodu şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "061 TC 16011 000",
+      "1538374",
+      "3592199",
+      "4031123H",
+      "4038620",
+      "10571547",
+      "1409514",
+      "538374",
+      "570163",
+      "571547"
+    ],
+    "compatibility": [
+      "Scania — ağır vasıta/otobüs; motor ve turbo numarası şasiyle teyit edilmeli"
+    ],
+    "visible": true
   }
 ]
