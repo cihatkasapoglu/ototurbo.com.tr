@@ -1356,5 +1356,165 @@
       "Fiat Ducato"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-54359980060-bmw",
+    "title": "BMW 1 2 3 4 5 X1 X5 BorgWarner 54359980060 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "1, 2, 3, 4, 5 Serisi, X1, X5",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54359980060",
+    "shortDescription": "BorgWarner 54359980060 turboşarj. BMW 1/2/3/4/5 Serisi ile X1 ve X5 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 3, 4, 5, 1 ve 2 Serileri ile X1 ve X5 uyumlulukları listelenir. OEM referansları 11657823256, 11654730580, 11654745220, 11657823255, 4730580, 4745220, 7823255 ve 7823256 olarak belirtilmiştir. Motor ve turbo kodu araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "54359980060",
+      "11657823256",
+      "11654730580",
+      "11654745220",
+      "11657823255",
+      "4730580",
+      "4745220",
+      "7823255",
+      "7823256"
+    ],
+    "compatibility": [
+      "BMW 1 / 2 / 3 / 4 / 5 Serisi",
+      "BMW X1 / X5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54399880089-bmw",
+    "title": "BMW 3 5 6 Serisi X3 X5 X6 BorgWarner 54399880089 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "3, 5, 6 Serisi, X3, X5, X6",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54399880089",
+    "shortDescription": "BorgWarner 54399880089 turboşarj. BMW 3/5/6 Serisi ve X3/X5/X6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 5, X3, 6, X5, 3 ve X6 Serisi uyumlulukları listelenir. OEM referansları 10009880013, 7802587 ve 11657811404 olarak belirtilmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "54399880089",
+      "10009880013",
+      "7802587",
+      "11657811404"
+    ],
+    "compatibility": [
+      "BMW 3 / 5 / 6 Serisi",
+      "BMW X3 / X5 / X6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54389880006-renault-nissan",
+    "title": "Renault Nissan Mercedes BorgWarner 54389880006 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Mercedes-Benz",
+    "vehicleModel": "Megane III, Kangoo, Scenic III, Juke, Qashqai II, NV200, Pulsar, GLA, CLA, A Serisi, B Serisi, Citan",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54389880006",
+    "shortDescription": "BorgWarner 54389880006 turboşarj. Renault, Nissan ve Mercedes-Benz uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane III, Kangoo, Scenic III; Nissan Juke, Qashqai II, Pulsar ve NV200; Mercedes-Benz GLA, CLA, A/B Serisi ve Citan uyumlulukları listelenir. Araç ve turbo numarası ile kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "54389880006"
+    ],
+    "compatibility": [
+      "Renault Megane III / Kangoo / Scenic III",
+      "Nissan Juke / Qashqai II / Pulsar / NV200",
+      "Mercedes-Benz GLA / CLA / A Serisi / B Serisi / Citan"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54399980127-renault-nissan-dacia",
+    "title": "Renault Nissan Dacia BorgWarner 54399980127 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia",
+    "vehicleModel": "Megane, Laguna, Qashqai, Fluence, Juke, Scenic, NV200, Duster, Logan, Lodgy, Cube, Clio, Kangoo",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54399980127",
+    "shortDescription": "BorgWarner 54399980127 turboşarj. Renault, Nissan ve Dacia dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane, Laguna, Fluence, Scenic, Clio ve Kangoo; Nissan Qashqai, Juke, NV200 ve Cube; Dacia Duster, Logan ve Lodgy uyumlulukları listelenir. OEM referansları 144112505R, 144112638R, 144113843R, 144115320R, 7701479077, 8660006057, 1441100Q1G, 8200808701, 8200889697, 144114256R, 144115524R ve 144116289R'dir. Motor ve turbo kodu teyit edilmelidir.",
+    "keywords": [
+      "54399980127",
+      "144112505R",
+      "144112638R",
+      "144113843R",
+      "144115320R",
+      "7701479077",
+      "8660006057",
+      "1441100Q1G",
+      "8200808701",
+      "8200889697",
+      "144114256R",
+      "144115524R",
+      "144116289R"
+    ],
+    "compatibility": [
+      "Renault Megane / Laguna / Fluence / Scenic / Clio / Kangoo",
+      "Nissan Qashqai / Juke / NV200 / Cube",
+      "Dacia Duster / Logan / Lodgy"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93158-fiat-ducato",
+    "title": "Fiat Ducato Nissens 93158 sıfır turboşarj",
+    "vehicleBrand": "Fiat",
+    "vehicleModel": "Ducato",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "NISSENS",
+    "turboCode": "93158",
+    "shortDescription": "NISSENS 93158 turboşarj. Fiat Ducato uygulaması için.",
+    "description": "Kaynak ürün kaydında Fiat Ducato uyumluluğu belirtilir. OEM referansları 504071260, 50407120, 504136785, 504136797, 504340182, 5802072376, 71724096, 71724410, 71724869, 71792013, 71792081, 71793636, 71793945, 71795687 ve 71795707 olarak listelenmiştir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "93158",
+      "504071260",
+      "50407120",
+      "504136785",
+      "504136797",
+      "504340182",
+      "5802072376",
+      "71724096",
+      "71724410",
+      "71724869",
+      "71792013",
+      "71792081",
+      "71793636",
+      "71793945",
+      "71795687",
+      "71795707"
+    ],
+    "compatibility": [
+      "Fiat Ducato"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93486-ford-transit",
+    "title": "Ford Transit Nissens 93486 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Transit",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "NISSENS",
+    "turboCode": "93486",
+    "shortDescription": "NISSENS 93486 turboşarj. Ford Transit uygulaması için OEM kodlu ürün.",
+    "description": "Kaynak ürün kaydında OEM referansları 2011904, 2023081, 2179947, 2323637, GK3Q6K682AA, GK3Q6K682AB, GK3Q6K682AC ve GK3Q6K682AD olarak listelenmiştir. Araç modeli ve motor bilgisi ürün sayfası özetinde ayrıca belirtilmediğinden turbo numarası ile teyit edilmelidir.",
+    "keywords": [
+      "93486",
+      "2011904",
+      "2023081",
+      "2179947",
+      "2323637",
+      "GK3Q6K682AA",
+      "GK3Q6K682AB",
+      "GK3Q6K682AC",
+      "GK3Q6K682AD"
+    ],
+    "compatibility": [
+      "Ford Transit uygulaması — turbo/OEM numarası ile teyit gerekli"
+    ],
+    "visible": true
   }
 ]
