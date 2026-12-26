@@ -23,5 +23,10 @@
 /* Respect the HTML hidden flag even when global img styles are applied. */
 img[hidden]{display:none!important}
 
-/* Homepage catalogue pagination */
-.load-more-products{display:block;margin:28px auto 0;padding:13px 24px;border:1px solid #d91f2b;border-radius:8px;background:#fff;color:#d91f2b;font:inherit;font-weight:800;cursor:pointer;transition:background .2s,color .2s}.load-more-products:hover{background:#d91f2b;color:#fff}.load-more-products[hidden]{display:none!important}
+/* Numbered homepage catalogue pagination */
+.catalog-pagination{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;margin:28px auto 0}
+.catalog-pagination button{min-width:40px;height:40px;padding:0 12px;border:1px solid #e1e5ec;border-radius:8px;background:#fff;color:#263247;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.catalog-pagination button:hover:not(:disabled),.catalog-pagination button.active{border-color:#d91f2b;background:#d91f2b;color:#fff}
+.catalog-pagination button:disabled{opacity:.35;cursor:not-allowed}
+.catalog-pagination[hidden]{display:none!important}
+@media(max-width:560px){.catalog-pagination{gap:5px;margin-top:21px}.catalog-pagination button{min-width:35px;height:36px;padding:0 9px;font-size:12px}}
