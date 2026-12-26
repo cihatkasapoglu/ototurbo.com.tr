@@ -2191,5 +2191,251 @@
       "Audi A3"
     ],
     "visible": true
+  },
+  {
+    "slug": "maher-31285-vw-seat-skoda-audi",
+    "title": "Volkswagen Seat Skoda Audi Maher 31285 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Seat / Skoda / Audi",
+    "vehicleModel": "Rapid, Fabia II, Toledo IV, A1, Ibiza IV, Polo V, Roomster",
+    "engine": "1.6 TDI CAYA / CAYB / CAYC — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "31285",
+    "shortDescription": "MAHER 31285 turboşarj. Volkswagen grubu 1.6 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Rapid, Fabia II ve Roomster; Seat Toledo IV ve Ibiza III/IV; Audi A1; Volkswagen Polo V uyumlulukları listelenir. Tedarikçi açıklamasında CAYA/CAYB/CAYC 1.6 TDI motorları belirtilir. OEM referansları 03L253016A, 03L253016H, 03L253016HX ve 03L253056D'dir.",
+    "keywords": [
+      "31285",
+      "3L253016A",
+      "03L253016A",
+      "3L253016H",
+      "03L253016H",
+      "3L253016HX",
+      "03L253016HX",
+      "03L253056D",
+      "CAYA",
+      "CAYB",
+      "CAYC"
+    ],
+    "compatibility": [
+      "Skoda Rapid / Fabia II / Roomster",
+      "Seat Toledo IV / Ibiza III / Ibiza IV",
+      "Audi A1",
+      "Volkswagen Polo V — 1.6 TDI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-35856-audi-vw",
+    "title": "Audi A4 A5 A6 Q5 Maher 35856 sıfır turboşarj",
+    "vehicleBrand": "Audi",
+    "vehicleModel": "A4, A5, A6, Q5",
+    "engine": "2.0 TDI CGLC / CMGB / CAHB / CGLD / CNHC — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "35856",
+    "shortDescription": "MAHER 35856 turboşarj. Audi 2.0 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Audi A4, A5, A6 ve Q5 uyumlulukları listelenir. Tedarikçi açıklamasında CGLC, CMGB, CAHB, CGLD ve CNHC motor kodlu 2.0 TDI uygulamaları belirtilir. OEM referansları 03L145721B, 03L145701K, 03L145701KV ve 03L145701KX'tir.",
+    "keywords": [
+      "35856",
+      "3L145721B",
+      "03L145721B",
+      "3L145701K",
+      "03L145701K",
+      "03L145701KV",
+      "03L145701KX",
+      "CGLC",
+      "CMGB",
+      "CAHB",
+      "CGLD",
+      "CNHC"
+    ],
+    "compatibility": [
+      "Audi A4 / A5 / A6 / Q5 — 2.0 TDI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-28232-renault-opel-nissan",
+    "title": "Renault Master Opel Movano Nissan NV400 Maher 28232 sıfır turboşarj",
+    "vehicleBrand": "Renault / Opel / Nissan",
+    "vehicleModel": "Master, Movano, NV400, Trafic, Vivaro",
+    "engine": "2.3 dCi — motor kodu teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "28232",
+    "shortDescription": "MAHER 28232 turboşarj. Renault Master, Opel Movano/Vivaro ve Nissan NV400 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Movano, Renault Master, Nissan NV400, Renault Trafic ve Opel Vivaro uyumlulukları listelenir. OEM referansları 8200994301B, 144101946R, 144109364R, 1441100Q1M, 1441100Q2H ve 1441100Q3K'dir. Motor ve turbo numarası araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "28232",
+      "8200994301B",
+      "144101946R",
+      "144109364R",
+      "1441100Q1M",
+      "1441100Q2H",
+      "1441100Q3K",
+      "8201054152"
+    ],
+    "compatibility": [
+      "Renault Master / Trafic",
+      "Opel Movano / Vivaro",
+      "Nissan NV400"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-39436-renault-nissan-dacia-mercedes",
+    "title": "Renault Nissan Dacia Mercedes-Benz Maher 39436 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia / Mercedes-Benz / Infiniti",
+    "vehicleModel": "Megane, B Serisi, Scenic, GLA, CLA, Q30, Juke, A Serisi, Duster, Qashqai, Kadjar, NV200, Kangoo, Talisman, Pulsar, Lodgy",
+    "engine": "1.5 dCi K9K 110 HP Euro 6 — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "39436",
+    "shortDescription": "MAHER 39436 turboşarj. Renault/Nissan/Dacia 1.5 dCi K9K 110 HP uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane, Scenic, Kadjar, Kangoo ve Talisman; Nissan Juke, Qashqai, NV200 ve Pulsar; Dacia Duster ve Lodgy; Mercedes-Benz A/B Serisi, GLA ve CLA; Infiniti Q30 uyumlulukları listelenir. Tedarikçi açıklamasında 1.5 dCi K9K 110 HP Euro 6 uygulaması belirtilir. OEM referansları 144110980R, 144114428R, 144116763R, 144118807R, 1441100Q3G ve 1441100Q4K'dir.",
+    "keywords": [
+      "39436",
+      "144110980R",
+      "144114428R",
+      "144116763R",
+      "144118807R",
+      "1441100Q3G",
+      "1441100Q4K",
+      "A6070900080",
+      "K9K"
+    ],
+    "compatibility": [
+      "Renault Megane / Scenic / Kadjar / Kangoo / Talisman",
+      "Nissan Juke / Qashqai / NV200 / Pulsar",
+      "Dacia Duster / Lodgy",
+      "Mercedes-Benz A / B Serisi / GLA / CLA",
+      "Infiniti Q30"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-28229-fiat-opel-alfa",
+    "title": "Fiat Opel Alfa Romeo Maher 28229 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo",
+    "vehicleModel": "Doblo, Bravo, Giulietta, Linea, Combo",
+    "engine": "1.6 dizel — motor kodu teyit edilmeli",
+    "turboBrand": "MAHER",
+    "turboCode": "28229",
+    "shortDescription": "MAHER 28229 turboşarj. Fiat, Opel ve Alfa Romeo uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Doblo, Bravo ve Linea; Alfa Romeo Giulietta; Opel Combo uyumlulukları listelenir. OEM referansları 55209152, 55220699, 55229855, 55230176, 55246404 ve 71724449'dur. Motor ve turbo numarasıyla kesin uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "28229",
+      "55209152",
+      "55220699",
+      "55229855",
+      "55230176",
+      "55246404",
+      "71724449"
+    ],
+    "compatibility": [
+      "Fiat Doblo / Bravo / Linea",
+      "Alfa Romeo Giulietta",
+      "Opel Combo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "maher-35791-hyundai-kia",
+    "title": "Hyundai Tucson Kia Sportage Maher 35791 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Tucson, Sportage",
+    "engine": "1.6 T-GDi G4FJ — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "35791",
+    "shortDescription": "MAHER 35791 turboşarj. Hyundai Tucson ve Kia Sportage 1.6 T-GDi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Hyundai Tucson ve Kia Sportage uyumlulukları listelenir. Tedarikçi açıklamasında 2015–2020 Tucson ve 2016–2020 Sportage 1.6 T-GDi G4FJ motor uygulaması belirtilir. OEM referansları 282312B760, 282312B810, 28231-2B810 ve 285002B760'tır. Teknik bilgi alanında üretici kısıtlaması BorgWarner ve B01G turbo spesifikasyonu yer alır.",
+    "keywords": [
+      "35791",
+      "282312B760",
+      "282312B810",
+      "28231-2B810",
+      "285002B760",
+      "G4FJ",
+      "B01G"
+    ],
+    "compatibility": [
+      "Hyundai Tucson — 1.6 T-GDi G4FJ",
+      "Kia Sportage — 1.6 T-GDi G4FJ"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8g17-300-032-vw-audi-skoda",
+    "title": "Volkswagen Audi Skoda JRONE 8G17-300-032 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda",
+    "vehicleModel": "Passat, Superb, A4, A6",
+    "engine": "1.9 TDI AVF — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8G17-300-032",
+    "shortDescription": "JRONE 8G17-300-032 turboşarj. Volkswagen Passat ve Audi/Skoda 1.9 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Skoda Superb ve Audi A4/A6 uyumlulukları listelenir. Tedarikçi açıklamasında 1.9 TDI AVF motor uygulaması belirtilir. OEM referansları 038145702E, 038145702G ve 038145702N'dir.",
+    "keywords": [
+      "8G17-300-032",
+      "38145702E",
+      "038145702E",
+      "38145702G",
+      "038145702G",
+      "38145702N",
+      "038145702N",
+      "AVF"
+    ],
+    "compatibility": [
+      "Volkswagen Passat — 1.9 TDI AVF",
+      "Skoda Superb",
+      "Audi A4 / A6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b38-30m-n94-fiat-jeep-alfa",
+    "title": "Fiat Jeep Alfa Romeo JRONE 8B38-30M-N94 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Jeep / Alfa Romeo",
+    "vehicleModel": "Egea, 500X, Renegade, Giulietta, Doblo, Compass",
+    "engine": "1.6 JTDm / 1.6 MultiJet Euro 6 120 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "JRONE",
+    "turboCode": "8B38-30M-N94",
+    "shortDescription": "JRONE 8B38-30M-N94 turboşarj. Fiat, Jeep ve Alfa Romeo 1.6 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Egea ve 500X, Jeep Renegade ve Alfa Romeo Giulietta uyumlulukları listelenir. Tedarikçi açıklamasında Giulietta 1.6 JTDm, Doblo/Egea/500X 1.6 MultiJet Euro 6 120 PS ve Renegade/Compass 1.6 uygulamaları belirtilir. OEM referansları 55266228, 55263023, 46339846, 71796386, 71796389 ve 71796858'dir.",
+    "keywords": [
+      "8B38-30M-N94",
+      "55266228",
+      "55263023",
+      "46339846",
+      "71796386",
+      "71796389",
+      "71796858"
+    ],
+    "compatibility": [
+      "Fiat Egea / 500X / Doblo — 1.6 MultiJet",
+      "Jeep Renegade / Compass — 1.6 dizel",
+      "Alfa Romeo Giulietta — 1.6 JTDm"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "jrone-8b38-300-c38-renault-nissan",
+    "title": "Renault Nissan JRONE 8B38-300-C38 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan",
+    "vehicleModel": "NV300, Qashqai, Megane, X-Trail, Talisman, Trafic, Scenic, Koleos, Espace, Fluence, Kadjar",
+    "engine": "1.6 dCi — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "JRONE",
+    "turboCode": "8B38-300-C38",
+    "shortDescription": "JRONE 8B38-300-C38 turboşarj. Renault ve Nissan 1.6 dCi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Nissan NV300, Qashqai ve X-Trail; Renault Megane, Talisman, Trafic, Scenic, Koleos, Espace, Fluence ve Kadjar uyumlulukları listelenir. OEM referansları 144114822R, 144110972R, 14411-0972R, 1441100Q2J, 1441100Q4H ve 144110219R'dir. Motor ve turbo kodu araç üzerinden teyit edilmelidir.",
+    "keywords": [
+      "8B38-300-C38",
+      "144114822R",
+      "144110972R",
+      "14411-0972R",
+      "1441100Q2J",
+      "1441100Q4H",
+      "144110219R"
+    ],
+    "compatibility": [
+      "Renault Megane / Talisman / Trafic / Scenic / Koleos / Espace / Fluence / Kadjar",
+      "Nissan NV300 / Qashqai / X-Trail"
+    ],
+    "visible": true
   }
 ]
