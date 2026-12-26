@@ -3342,5 +3342,203 @@
       "Seat Alhambra / Exeo / Ibiza / Cordoba"
     ],
     "visible": true
+  },
+  {
+    "slug": "gts-135980425-peugeot-opel-ds",
+    "title": "Peugeot Citroen Opel DS GTS TURBO 135980425 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Opel / DS",
+    "vehicleModel": "Grandland, 207, 308, 3008, 508, 5008, C4, C5, DS3, DS4, DS5",
+    "engine": "1.6 THP EP6CDT 16V — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980425",
+    "shortDescription": "GTS TURBO 135980425 turboşarj. Peugeot/Citroen/Opel/DS 1.6 THP uygulamaları için.",
+    "description": "Kaynak tedarikçi açıklamasında Opel Grandland; Peugeot 207, 308, 3008, 508 ve 5008; Citroen C4/C5; DS3, DS4 ve DS5 1.6 16V THP EP6CDT uygulamaları belirtilir. Kesin uyumluluk motor ve turbo numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "135980425",
+      "EP6CDT",
+      "1.6 THP"
+    ],
+    "compatibility": [
+      "Opel Grandland",
+      "Peugeot 207 / 308 / 3008 / 508 / 5008",
+      "Citroen C4 / C5",
+      "DS3 / DS4 / DS5 — 1.6 THP EP6CDT"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135986977-peugeot-citroen",
+    "title": "Peugeot Citroen GTS TURBO 135986977 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen",
+    "vehicleModel": "307, Xsara, Partner, Berlingo, 206, 406, C5",
+    "engine": "2.0 HDi 90 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135986977",
+    "shortDescription": "GTS TURBO 135986977 turboşarj. Peugeot/Citroen 2.0 HDi 90 HP uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 307, Partner, 206 ve 406; Citroen Xsara, Berlingo ve C5 uyumlulukları listelenir. Tedarikçi açıklamasında 90 BG 2.0 HDi uygulaması belirtilir. OEM referansları 53039880009, 375C8, 9622526980, 375E1, 375E3, 375F1 ve 9633382180'dir.",
+    "keywords": [
+      "135986977",
+      "53039880009",
+      "375C8",
+      "9622526980",
+      "0375C8",
+      "375E1",
+      "0375E1",
+      "375E3",
+      "0375E3",
+      "375F1",
+      "0375F1",
+      "9633382180"
+    ],
+    "compatibility": [
+      "Peugeot 307 / Partner / 206 / 406 — 2.0 HDi",
+      "Citroen Xsara / Berlingo / C5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135980127-renault-nissan-dacia",
+    "title": "Renault Nissan Dacia GTS TURBO 135980127 sıfır turboşarj",
+    "vehicleBrand": "Renault / Nissan / Dacia",
+    "vehicleModel": "Megane III, Duster, Kangoo, Lodgy, Juke, Clio III, Fluence, Grand Scenic III, Scenic III, NV200, Latitude, Laguna III, Cube, Qashqai, Logan",
+    "engine": "1.5 dCi K9K — motor koduyla teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980127",
+    "shortDescription": "GTS TURBO 135980127 turboşarj. Renault/Dacia/Nissan 1.5 dCi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Megane III, Kangoo, Clio III, Fluence, Grand Scenic III, Scenic III, Latitude, Laguna III; Dacia Duster ve Lodgy; Nissan Juke, NV200, Cube ve Qashqai uyumlulukları listelenir. OEM referansları 7701479077, 144113843R, 144114256R, 144112505R, 144115320R ve 144116289R'dir. Motor ve turbo numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "135980127",
+      "7701479077",
+      "144113843R",
+      "144114256R",
+      "144112505R",
+      "144115320R",
+      "144116289R"
+    ],
+    "compatibility": [
+      "Renault Megane III / Kangoo / Clio III / Fluence / Scenic III / Laguna III",
+      "Dacia Duster / Lodgy",
+      "Nissan Juke / NV200 / Cube / Qashqai"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135985246-fiat-opel-chevrolet",
+    "title": "Fiat Opel Chevrolet Ford Lancia GTS TURBO 135985246 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Chevrolet / Ford / Lancia / Peugeot / Citroen",
+    "vehicleModel": "Fiorino, 500C, Panda, Tempra, Punto, Qubo, Aveo, Corsa D, Punto Evo, Bipper, Nemo, Ka, Ypsilon, Grande Punto",
+    "engine": "1.3 dizel — motor kodu ile teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135985246",
+    "shortDescription": "GTS TURBO 135985246 turboşarj. Fiat/Opel 1.3 dizel ve ilişkili araçlar için.",
+    "description": "Kaynak ürün kaydında Fiat Fiorino, 500C, Panda, Tempra, Punto, Qubo ve Grande Punto; Chevrolet Aveo; Opel Corsa D; Peugeot Bipper; Citroen Nemo; Ford Ka; Lancia Ypsilon uyumlulukları listelenir. Motor ve turbo koduyla kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "135985246"
+    ],
+    "compatibility": [
+      "Fiat Fiorino / 500C / Panda / Tempra / Punto / Qubo / Grande Punto",
+      "Chevrolet Aveo",
+      "Opel Corsa D",
+      "Peugeot Bipper",
+      "Citroen Nemo",
+      "Ford Ka",
+      "Lancia Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135984930-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda GTS TURBO 135984930 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Octavia, Altea, Passat, Golf, A3, Touran, Toledo, Leon, Jetta",
+    "engine": "2.0 TDI 130/140 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135984930",
+    "shortDescription": "GTS TURBO 135984930 turboşarj. Volkswagen grubu 2.0 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Octavia; Seat Altea, Toledo ve Leon; Volkswagen Passat, Golf, Touran ve Jetta; Audi A3 uyumlulukları listelenir. Tedarikçi açıklamasında 2.0 TDI 130/140 HP uygulamaları belirtilir. OEM referansları 03G253014H, 03G253010J, 03G253010JX ve 03G253019A'dır.",
+    "keywords": [
+      "135984930",
+      "3G253014H",
+      "03G253014H",
+      "3G253010J",
+      "03G253010J",
+      "3G253010JX",
+      "03G253010JX",
+      "3G253019A",
+      "03G253019A"
+    ],
+    "compatibility": [
+      "Skoda Octavia",
+      "Seat Altea / Toledo / Leon",
+      "Volkswagen Passat / Golf / Touran / Jetta",
+      "Audi A3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135986037-ford-transit",
+    "title": "Ford Transit GTS TURBO 135986037 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Transit Panelvan, Minibüs/Otobüs, Platform Şasi",
+    "engine": "2.2 TDCi — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135986037",
+    "shortDescription": "GTS TURBO 135986037 turboşarj. Ford Transit uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Transit Panelvan, Minibüs/Otobüs ve Platform Şasi uyumlulukları belirtilir. OEM referansları 3C1Q6K682FB, 1096516, 1201183, 1219310, 1233374 ve 1233375'tir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "135986037",
+      "3C1Q6K682FB",
+      "1096516",
+      "1201183",
+      "1219310",
+      "1233374",
+      "1233375"
+    ],
+    "compatibility": [
+      "Ford Transit Panelvan / Minibüs-Otobüs / Platform Şasi"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135980611-hyundai-kia",
+    "title": "Hyundai Kia GTS TURBO 135980611 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "i30, Accent, Getz, Ceed, ProCeed, Rio",
+    "engine": "1.5/1.6 CRDi — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135980611",
+    "shortDescription": "GTS TURBO 135980611 turboşarj. Hyundai ve Kia dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Hyundai i30, Accent ve Getz; Kia Ceed, ProCeed ve Rio uyumlulukları listelenir. OEM referansları 282002A400, 282012A400 ve 282012A600'dür. Motor ve turbo numarasıyla kesin uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "135980611",
+      "282002A400",
+      "282012A400",
+      "282012A600"
+    ],
+    "compatibility": [
+      "Hyundai i30 / Accent / Getz",
+      "Kia Ceed / ProCeed / Rio"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "gts-135985843-hyundai-h1",
+    "title": "Hyundai H-1 GTS TURBO 135985843 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "H-1",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "GTS TURBO",
+    "turboCode": "135985843",
+    "shortDescription": "GTS TURBO 135985843 turboşarj. Hyundai H-1 uygulaması için.",
+    "description": "Kaynak ürün kaydında Hyundai H-1 uyumluluğu belirtilir. OEM referansları 2820042600 ve 28200-42600'dür. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "135985843",
+      "2820042600",
+      "28200-42600"
+    ],
+    "compatibility": [
+      "Hyundai H-1"
+    ],
+    "visible": true
   }
 ]
