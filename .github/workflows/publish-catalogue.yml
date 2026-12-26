@@ -1,4 +1,5 @@
 name: Publish approved OtoTurbo catalogue
+# Re-run after adding the representative turbo asset.
 on:
   push:
     branches: ["main"]
