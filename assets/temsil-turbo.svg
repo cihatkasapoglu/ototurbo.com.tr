@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset=".35" stop-color="#9aa4ae"/><stop offset=".62" stop-color="#e5e9ed"/><stop offset="1" stop-color="#68727d"/></linearGradient>
+ <linearGradient id="dark" x2="1" y2="1"><stop stop-color="#59636e"/><stop offset="1" stop-color="#171e27"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<ellipse cx="660" cy="650" rx="380" ry="48" fill="#263442" opacity=".17" filter="url(#shadow)"/>
+<g stroke="#4b5560" stroke-width="12" stroke-linejoin="round">
+ <path d="M570 235 790 160 925 240 900 515 760 625 540 550 470 405Z" fill="url(#dark)"/>
+ <path d="M690 245 865 190 1010 280 960 420 840 480 730 410Z" fill="url(#metal)"/>
+ <circle cx="900" cy="310" r="118" fill="url(#metal)"/>
+ <circle cx="900" cy="310" r="76" fill="url(#dark)"/>
+ <circle cx="900" cy="310" r="25" fill="#aeb7c0"/>
+ <path d="M820 310 Q900 220 980 310 Q900 400 820 310Z" fill="none" stroke="#cbd2d9" stroke-width="8"/>
+ <path d="M410 330 Q330 290 270 360 L230 500 Q245 590 355 615 L560 575 665 470 610 320Z" fill="url(#metal)"/>
+ <circle cx="435" cy="465" r="175" fill="url(#metal)"/>
+ <circle cx="435" cy="465" r="119" fill="#242c35"/>
+ <circle cx="435" cy="465" r="95" fill="url(#dark)"/>
+ <g fill="#aeb8c2" stroke="#59636e" stroke-width="5">
+  <path d="M435 465 Q390 390 420 375 Q455 365 450 465Z"/>
+  <path d="M435 465 Q510 420 525 450 Q535 480 435 480Z"/>
+  <path d="M435 465 Q485 535 455 550 Q425 560 420 465Z"/>
+  <path d="M435 465 Q360 510 345 480 Q335 450 435 450Z"/>
+  <path d="M435 465 Q390 430 400 405 Q425 385 445 465Z"/>
+  <path d="M435 465 Q480 485 475 520 Q450 540 430 465Z"/>
+ </g>
+ <circle cx="435" cy="465" r="22" fill="#dce2e8"/>
+ <path d="M545 555 700 620 790 570 760 675 620 710 510 650Z" fill="url(#metal)"/>
+ <path d="M290 330 215 260 160 280 195 390 280 410Z" fill="url(#metal)"/>
+</g>
+<path d="M70 70 H555 L620 145 555 220 H70Z" fill="#06284c"/>
+<path d="M70 220 H555 L535 240 H70Z" fill="#f4b000"/>
+<text x="105" y="145" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">TEMSİLİ</text>
+<text x="105" y="205" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">GÖRSELDİR</text>
+<text x="600" y="755" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#536170">OTOTURBO • SIFIR TURBO KATALOĞU</text>
+</svg>
