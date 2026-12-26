@@ -211,9 +211,13 @@ def parse_product(url):
             brand = brand_aliases.get(b, b.title())
             break
     probe = fold_text(brand_field + " " + vehicle + " " + title)
+    def has_brand_token(text, candidate):
+        # Match complete brand tokens only; avoid false positives such as MAN in MANIFOLDU.
+        pattern = r"(?<![A-Z0-9])" + re.escape(fold_text(candidate)) + r"(?![A-Z0-9])"
+        return bool(re.search(pattern, text))
     if not brand:
         for b in sorted(brand_names, key=len, reverse=True):
-            if fold_text(b) in probe:
+            if has_brand_token(probe, b):
                 brand = brand_aliases.get(b, b.title())
                 break
     if brand and vehicle:
@@ -224,6 +228,10 @@ def parse_product(url):
             if fold_text(vehicle).startswith(fold_text(prefix)):
                 vehicle = vehicle[len(prefix):].strip(" -–/,")
                 break
+    # Reject generic product-part labels accidentally parsed as vehicle applications.
+    generic_vehicle = {"EGZOZ", "EGZOZ SALYANGOZ", "SALYANGOZ", "MANIFOLD", "MANİFOLD", "TURBO", "KOMPLE TURBO", "CHRA", "KARTUS", "KARTUŞ", "WASTEGATE", "AKTUATOR", "ACTUATOR"}
+    if fold_text(vehicle).strip(" -–/,") in {fold_text(x) for x in generic_vehicle}:
+        vehicle = ""
     if not vehicle:
         vehicle = title
         if brand:
