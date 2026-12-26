@@ -19,9 +19,11 @@ let pagination=$("#catalogPagination");
 if(grid&&!pagination){pagination=document.createElement("nav");pagination.id="catalogPagination";pagination.className="catalog-pagination";pagination.setAttribute("aria-label","Ürün sayfaları");grid.insertAdjacentElement("afterend",pagination)}
 if(pagination){
 pagination.hidden=pageCount<=1;
-let buttons='<button type="button" data-page="'+Math.max(1,state.currentPage-1)+'" aria-label="Önceki sayfa" '+(state.currentPage===1?'disabled':'')+'>‹</button>';
-for(let page=1;page<=pageCount;page++)buttons+='<button type="button" data-page="'+page+'" '+(page===state.currentPage?'class="active" aria-current="page"':'')+'>'+page+'</button>';
-buttons+='<button type="button" data-page="'+Math.min(pageCount,state.currentPage+1)+'" aria-label="Sonraki sayfa" '+(state.currentPage===pageCount?'disabled':'')+'>›</button>';
+const firstPage=Math.max(1,Math.min(state.currentPage-1,pageCount-2));
+const lastPage=Math.min(pageCount,firstPage+2);
+let buttons='<button type="button" data-page="'+Math.max(1,state.currentPage-1)+'" aria-label="Önceki sayfa" '+(state.currentPage===1?'disabled':'')+'>⬅</button>';
+for(let page=firstPage;page<=lastPage;page++)buttons+='<button type="button" data-page="'+page+'" '+(page===state.currentPage?'class="active" aria-current="page"':'')+'>'+page+'</button>';
+buttons+='<button type="button" data-page="'+Math.min(pageCount,state.currentPage+1)+'" aria-label="Sonraki sayfa" '+(state.currentPage===pageCount?'disabled':'')+'>➡</button>';
 pagination.innerHTML=buttons;
 pagination.querySelectorAll("[data-page]").forEach(button=>button.addEventListener("click",()=>{const next=Number(button.dataset.page);if(next<1||next>pageCount||next===state.currentPage)return;state.currentPage=next;render();$("#katalog").scrollIntoView({behavior:"smooth",block:"start"})}));
 }
