@@ -2772,5 +2772,242 @@
       "Mercedes-Benz Axor 457 / 2635 / 2636 / 2640 / 2643 / 3236 / 3240 / 3243 / 3335 / 3340 / 4135 / 4140 / 4143 / 1840 / 1835"
     ],
     "visible": true
+  },
+  {
+    "slug": "supsan-u001-fiat-opel-lancia",
+    "title": "Fiat Opel Lancia SUPSAN U001 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Lancia",
+    "vehicleModel": "Corsa D, Idea, Albea, Doblo, Siena, Palio, Punto, Ypsilon, Musa",
+    "engine": "1.3 dizel Z13DTJ / 1.3 MultiJet 70 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U001",
+    "shortDescription": "SUPSAN U001 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında tedarikçi açıklaması Opel Corsa D Z13DTJ; Fiat Idea, Albea, Doblo, Siena, Palio ve Punto; Lancia Ypsilon ve Musa uygulamalarını belirtir. OEM referansları arasında 71794552 yer alır. Motor ve turbo numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "U001",
+      "71794552",
+      "Z13DTJ",
+      "1.3 MultiJet"
+    ],
+    "compatibility": [
+      "Opel Corsa D — Z13DTJ",
+      "Fiat Idea / Albea / Doblo / Siena / Palio / Punto",
+      "Lancia Ypsilon / Musa"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u500-mercedes-heavy",
+    "title": "Mercedes-Benz Atego Axor Actros SUPSAN U500 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "MB-Trac, Atego, Axor, Actros MP2/MP3/MP4/MP5, Econic, Unimog, Citaro, Travego, NG, Zetros, Antos, Arocs, Integro, Intouro, Tourismo, Conecto, Accelo",
+    "engine": "Ağır vasıta dizel — BorgWarner tipi, motor ve turbo koduyla teyit edilmeli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U500",
+    "shortDescription": "SUPSAN U500 turboşarj. Mercedes-Benz kamyon, otobüs ve ağır vasıta uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz MB-Trac, Atego, Axor, Actros, Econic, Unimog, Citaro, Travego, NG, Zetros, Antos, Arocs, Integro, Intouro, Tourismo, Conecto ve Accelo uygulamaları listelenir. Tedarikçi açıklamasında diyaframlı BorgWarner tipi turbo belirtilir. OEM referansları 9060964699, 9060969099, 9060960999 ve 9060962799'dur.",
+    "keywords": [
+      "U500",
+      "9060964699",
+      "9060969099",
+      "9060960999",
+      "9060962799"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Atego / Axor / Actros",
+      "Mercedes-Benz Econic / Unimog / MB-Trac",
+      "Mercedes-Benz Citaro / Travego / Tourismo / Integro / Intouro",
+      "Mercedes-Benz NG / Zetros / Antos / Arocs / Conecto / Accelo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u010-renault-opel-nissan-volvo",
+    "title": "Renault Opel Nissan Volvo Mitsubishi SUPSAN U010 sıfır turboşarj",
+    "vehicleBrand": "Renault / Opel / Nissan / Mitsubishi / Volvo",
+    "vehicleModel": "Laguna I/II, Megane I, Carisma, V40, S40, Trafic II, Kangoo, Scenic I, Clio II, Movano A, Vivaro A, Master II, Interstar, Primastar, Space Star",
+    "engine": "1.9 dTi / dCi F9Q 7 mm — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U010",
+    "shortDescription": "SUPSAN U010 turboşarj. Renault/Opel/Nissan 1.9 dizel ve ilgili Volvo/Mitsubishi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Laguna I/II, Megane I, Trafic II, Kangoo, Scenic I, Clio II ve Master II; Opel Movano A ve Vivaro A; Nissan Interstar ve Primastar; Mitsubishi Carisma ve Space Star; Volvo V40 ve S40 uyumlulukları listelenir. Tedarikçi açıklamasında 1.9 dTi/dCi F9Q 7 mm uygulaması belirtilir. OEM referansları 7701472228, 7701478022, 93184486, 1441100Q0A, 1441100Q0H, 1441100Q1D ve 36002418'dir.",
+    "keywords": [
+      "U010",
+      "7701472228",
+      "7701478022",
+      "93184486",
+      "1441100Q0A",
+      "1441100Q0H",
+      "1441100Q1D",
+      "36002418",
+      "F9Q"
+    ],
+    "compatibility": [
+      "Renault Laguna I/II / Megane I / Trafic II / Kangoo / Scenic I / Clio II / Master II",
+      "Opel Movano A / Vivaro A",
+      "Nissan Interstar / Primastar",
+      "Mitsubishi Carisma / Space Star",
+      "Volvo V40 / S40"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u002-fiat-opel-alfa",
+    "title": "Fiat Opel Alfa Romeo Lancia SUPSAN U002 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Lancia",
+    "vehicleModel": "Idea, Linea, Doblo, Mito, Corsa D, Musa, Punto Evo, Ypsilon, Strada, Grande Punto",
+    "engine": "1.3 JTD / MultiJet 85/90 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U002",
+    "shortDescription": "SUPSAN U002 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Idea, Linea, Doblo, Punto Evo, Strada ve Grande Punto; Alfa Romeo Mito; Opel Corsa D; Lancia Musa ve Ypsilon uyumlulukları listelenir. Tedarikçi açıklamasında Linea, Doblo, Grande Punto, Palio, Albea ve Corsa D 1.3 JTD/MultiJet 85/90 BG uygulaması belirtilir. OEM referansları 55198317, 5860020, 71723566, 71724104, 71724705, 71789039 ve 93189317'dir.",
+    "keywords": [
+      "U002",
+      "55198317",
+      "5860020",
+      "71723566",
+      "71724104",
+      "71724705",
+      "71789039",
+      "93189317"
+    ],
+    "compatibility": [
+      "Fiat Idea / Linea / Doblo / Punto Evo / Strada / Grande Punto",
+      "Alfa Romeo Mito",
+      "Opel Corsa D",
+      "Lancia Musa / Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u009-vw-audi-skoda",
+    "title": "Volkswagen Audi Skoda SUPSAN U009 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Skoda",
+    "vehicleModel": "Passat, Superb, A4, A6",
+    "engine": "1.9 TDI AVF / AWX 130 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U009",
+    "shortDescription": "SUPSAN U009 turboşarj. Volkswagen Passat ve Audi/Skoda 1.9 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat, Skoda Superb ve Audi A4/A6 uyumlulukları listelenir. Tedarikçi açıklamasında AVF/AWX motor kodlu 1.9 TDI 130 BG uygulaması belirtilir. OEM referansları 038145702, 038145702E ve 038145702G'dir.",
+    "keywords": [
+      "U009",
+      "38145702J",
+      "038145702",
+      "38145702E",
+      "038145702E",
+      "38145702G",
+      "038145702G",
+      "AVF",
+      "AWX"
+    ],
+    "compatibility": [
+      "Volkswagen Passat — 1.9 TDI AVF/AWX",
+      "Skoda Superb",
+      "Audi A4 / A6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u070-peugeot-ford-citroen",
+    "title": "Peugeot Ford Citroen SUPSAN U070 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Ford / Citroen",
+    "vehicleModel": "DV6 motor ailesi araçları — tam model listesi kaynak kaydında belirtilmemiştir",
+    "engine": "DV6 dizel — motor koduyla teyit edilmeli",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U070",
+    "shortDescription": "SUPSAN U070 turboşarj. Peugeot, Ford ve Citroen DV6 uygulamaları için.",
+    "description": "Kaynak tedarikçi açıklamasında Peugeot/Ford/Citroen DV6 13–21 turbo komple ürünü olarak tanımlanır. OEM referansları 9804119380, 1610580580, 1611139180, 9804945280, 1870257 ve 1873215'tir. Kaynak ürün özetinde tam araç listesi yer almadığından araç ve motor uyumluluğu turbo/OEM numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "U070",
+      "9804119380",
+      "1610580580",
+      "1611139180",
+      "9804945280",
+      "1870257",
+      "1873215",
+      "8600074",
+      "DV6"
+    ],
+    "compatibility": [
+      "Peugeot / Ford / Citroen DV6 uygulamaları — araç ve motor koduyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u505-man-tga",
+    "title": "MAN TGA SUPSAN U505 sıfır turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "TGA",
+    "engine": "D2066 LF ağır vasıta dizel — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U505",
+    "shortDescription": "SUPSAN U505 turboşarj. MAN TGA D2066 LF ağır vasıta motorları için.",
+    "description": "Kaynak tedarikçi açıklamasında MAN TGA D2066 LF motor ailesi belirtilir. OEM referansları 51091017025, 51091007761, 51091007925, 51091007629, 51.09100-7629 ve 51091009629'dur. Motor ve turbo kodu şasi üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "U505",
+      "51091017025",
+      "51091007761",
+      "51091007925",
+      "51091007629",
+      "51.09100-7629",
+      "51091009629",
+      "D2066LF"
+    ],
+    "compatibility": [
+      "MAN TGA — D2066 LF motor ailesi"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u031-fiat-opel",
+    "title": "Fiat Opel SUPSAN U031 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel",
+    "vehicleModel": "Doblo, 500L, Linea, Bravo, Combo",
+    "engine": "1.6 JTD / 1.6 CDTI — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U031",
+    "shortDescription": "SUPSAN U031 turboşarj. Fiat 1.6 JTD ve Opel Combo 1.6 CDTI uygulamaları için.",
+    "description": "Kaynak ürün kaydında tedarikçi açıklaması Fiat Doblo, 500L, Linea ve Bravo 1.6 JTD ile Opel Combo 1.6 CDTI 2012 sonrası uygulamalarını belirtir. OEM referansları 55209152, 55220699, 55230176, 55229855, 55246404 ve 71724449'dur.",
+    "keywords": [
+      "U031",
+      "55209152",
+      "55220699",
+      "55230176",
+      "55229855",
+      "55246404",
+      "71724449"
+    ],
+    "compatibility": [
+      "Fiat Doblo / 500L / Linea / Bravo — 1.6 JTD",
+      "Opel Combo — 1.6 CDTI 2012 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u603-komatsu",
+    "title": "Komatsu PC300 SUPSAN U603 sıfır turboşarj",
+    "vehicleBrand": "Komatsu",
+    "vehicleModel": "PC300 ekskavatör",
+    "engine": "S6D95L / SA6D108 — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U603",
+    "shortDescription": "SUPSAN U603 turboşarj. Komatsu PC300 iş makinesi uygulamaları için.",
+    "description": "Kaynak tedarikçi açıklamasında Komatsu PC300 ekskavatör, T04E08 turbo ve S6D95L/SA6D108 motor uygulamaları belirtilir. OEM referansları 6222818210, 375L3, 0375L3, 375N4, 0375N4 ve 375P1'dir.",
+    "keywords": [
+      "U603",
+      "6222818210",
+      "375L3",
+      "0375L3",
+      "375N4",
+      "0375N4",
+      "375P1",
+      "T04E08",
+      "S6D95L",
+      "SA6D108"
+    ],
+    "compatibility": [
+      "Komatsu PC300 — S6D95L / SA6D108"
+    ],
+    "visible": true
   }
 ]
