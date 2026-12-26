@@ -5167,5 +5167,353 @@
       "Alfa Romeo Mito"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-25-100-023-fiat-lancia",
+    "title": "Fiat Lancia BSG 25-100-023 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Lancia",
+    "vehicleModel": "Doblo, Idea, Musa, Stilo, Punto",
+    "engine": "Motor varyantı turbo ve şasi numarasıyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-023",
+    "shortDescription": "BSG 25-100-023 turboşarj. Fiat ve Lancia dizel uygulamaları için.",
+    "description": "BSG 25-100-023 egzoz turboşarjı. Kaynak ürün kaydında Fiat Doblo, Idea, Stilo ve Punto ile Lancia Musa uygulamaları belirtilir. OEM referansları 71783881, 55181245, 55192810, 55205488, 55210270, 55223446, 55223928, 71785096, 71793616 ve 7777690'dır. Motor ve turbo kodu sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-023",
+      "71783881",
+      "55181245",
+      "55192810",
+      "55205488",
+      "55210270",
+      "55223446",
+      "55223928",
+      "71785096",
+      "71793616",
+      "7777690"
+    ],
+    "compatibility": [
+      "Fiat Doblo",
+      "Fiat Idea",
+      "Fiat Stilo",
+      "Fiat Punto",
+      "Lancia Musa"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-020-alfa-fiat",
+    "title": "Alfa Romeo Fiat BSG 25-100-020 sıfır turboşarj",
+    "vehicleBrand": "Alfa Romeo / Fiat",
+    "vehicleModel": "147, 156, Stilo",
+    "engine": "Motor varyantı turbo ve şasi numarasıyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-020",
+    "shortDescription": "BSG 25-100-020 turboşarj. Alfa Romeo 147, 156 ve Fiat Stilo uygulamaları için.",
+    "description": "BSG 25-100-020 egzoz turboşarjı. Kaynak ürün kaydında Alfa Romeo 147, Alfa Romeo 156 ve Fiat Stilo uyumlulukları belirtilir. OEM referansları 71785259, 46793334, 55191934, 71783873, 71783874 ve 71783875'tir. Uygunluk motor ve turbo referansıyla teyit edilmelidir.",
+    "keywords": [
+      "25-100-020",
+      "71785259",
+      "46793334",
+      "55191934",
+      "71783873",
+      "71783874",
+      "71783875"
+    ],
+    "compatibility": [
+      "Alfa Romeo 147",
+      "Alfa Romeo 156",
+      "Fiat Stilo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-016-fiat-alfa-lancia",
+    "title": "Fiat Alfa Romeo Lancia BSG 25-100-016 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo / Lancia",
+    "vehicleModel": "Bravo, Delta, 500L, Linea, Punto, Egea, Mito, Giulietta",
+    "engine": "Motor varyantı turbo ve şasi numarasıyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-016",
+    "shortDescription": "BSG 25-100-016 turboşarj. Fiat, Alfa Romeo ve Lancia uygulamaları için.",
+    "description": "BSG 25-100-016 egzoz turboşarjı. Kaynak ürün kaydında Fiat Bravo, 500L, Linea, Punto ve Egea; Lancia Delta; Alfa Romeo Mito ve Giulietta uygulamaları listelenir. OEM referansları 55254739, 55212917, 55220546, 55222015, 55248310, 55248312, 71724559, 71793892, 71793894, 71795030, 71796220, 71795635, 861095, 860336, 860503, 861087, 95519827 ve 95521006'dır. Motor ve turbo kodu sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-016",
+      "55254739",
+      "55212917",
+      "55220546",
+      "55222015",
+      "55248310",
+      "55248312",
+      "71724559",
+      "71793892",
+      "71793894",
+      "71795030",
+      "71796220",
+      "71795635",
+      "861095",
+      "860336",
+      "860503",
+      "861087",
+      "95519827",
+      "95521006"
+    ],
+    "compatibility": [
+      "Fiat Bravo",
+      "Fiat 500L",
+      "Fiat Linea",
+      "Fiat Punto",
+      "Fiat Egea",
+      "Lancia Delta",
+      "Alfa Romeo Mito",
+      "Alfa Romeo Giulietta"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-008-fiat-peugeot-citroen-opel",
+    "title": "Fiat Peugeot Citroen Opel BSG 25-100-008 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Peugeot / Citroen / Opel / Chevrolet / Ford",
+    "vehicleModel": "Fiorino, Bipper, Panda, Punto, Nemo, Corsa, Aveo, Ka",
+    "engine": "1.3 dizel uygulamaları — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-008",
+    "shortDescription": "BSG 25-100-008 turboşarj. Çok markalı küçük dizel araç uygulamaları için.",
+    "description": "BSG 25-100-008 egzoz turboşarjı. Kaynak ürün kaydında Fiat Fiorino, Panda ve Punto; Peugeot Bipper; Citroen Nemo; Opel Corsa; Chevrolet Aveo ve Ford Ka uygulamaları belirtilir. OEM referansları 55237520, 55231037, 375S1, 0375S1, 1539469 ve 1607371380'dir. Motor ve turbo kodu sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-008",
+      "55237520",
+      "55231037",
+      "375S1",
+      "0375S1",
+      "1539469",
+      "1607371380"
+    ],
+    "compatibility": [
+      "Fiat Fiorino",
+      "Fiat Panda",
+      "Fiat Punto",
+      "Peugeot Bipper",
+      "Citroen Nemo",
+      "Opel Corsa",
+      "Chevrolet Aveo",
+      "Ford Ka"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-010-fiat-jeep-alfa",
+    "title": "Fiat Jeep Alfa Romeo BSG 25-100-010 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Jeep / Alfa Romeo / Lancia",
+    "vehicleModel": "500X, Renegade, Bravo, Punto, Mito, Delta",
+    "engine": "1.4 MultiAir Turbo 140 PS — uygulama yılı ve motor kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-010",
+    "shortDescription": "BSG 25-100-010 benzinli turboşarj. 1.4 MultiAir Turbo uygulamaları için.",
+    "description": "BSG 25-100-010 egzoz turboşarjı. Kaynak teknik kaydında benzinli, 1.4 litre, 140 PS ve Euro 6 bilgileri yer alır. Fiat 500X, Bravo ve Punto; Jeep Renegade; Alfa Romeo Mito; Lancia Delta uygulamaları listelenir. OEM referansları 55278505 ve 55265386'dır. Motor kodu ve üretim yılı sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "25-100-010",
+      "55278505",
+      "55265386",
+      "1.4 MultiAir Turbo",
+      "140 PS"
+    ],
+    "compatibility": [
+      "Fiat 500X",
+      "Jeep Renegade",
+      "Fiat Bravo",
+      "Fiat Punto",
+      "Alfa Romeo Mito",
+      "Lancia Delta"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-018-fiat-ducato",
+    "title": "Fiat Ducato BSG 25-100-018 sıfır turboşarj",
+    "vehicleBrand": "Fiat",
+    "vehicleModel": "Ducato",
+    "engine": "Motor varyantı ve turbo referansı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-018",
+    "shortDescription": "BSG 25-100-018 turboşarj. Fiat Ducato uygulamaları için.",
+    "description": "BSG 25-100-018 turboşarj. Kaynak ürün kaydında Fiat Ducato uyumluluğu ve Mitsubishi üretici kısıtlaması belirtilir. OEM referansları 5802122184, 5801846632, 71796705, 71796708, 4913500600 ve 4913500700'dür. Motor ve turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-018",
+      "5802122184",
+      "5801846632",
+      "71796705",
+      "71796708",
+      "4913500600",
+      "4913500700"
+    ],
+    "compatibility": [
+      "Fiat Ducato"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-021-fiat-jeep-alfa",
+    "title": "Fiat Jeep Alfa Romeo BSG 25-100-021 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Jeep / Alfa Romeo",
+    "vehicleModel": "Egea, Compass, Tonale",
+    "engine": "Euro 6 uygulaması — motor ve turbo kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-021",
+    "shortDescription": "BSG 25-100-021 turboşarj. Fiat Egea, Jeep Compass ve Alfa Romeo Tonale uygulamaları için.",
+    "description": "BSG 25-100-021 turboşarj. Kaynak ürün kaydında Fiat Egea, Jeep Compass ve Alfa Romeo Tonale uygulamaları listelenir. OEM referansları 46352758, 46349293, 46349345, 46351871, 46352671 ve 46353289'dur. Euro 6 uygulaması için araç motoru, turbo kodu ve üretim yılı sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-021",
+      "46352758",
+      "46349293",
+      "46349345",
+      "46351871",
+      "46352671",
+      "46353289"
+    ],
+    "compatibility": [
+      "Fiat Egea",
+      "Jeep Compass",
+      "Alfa Romeo Tonale"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-009-fiat-jeep",
+    "title": "Fiat Jeep BSG 25-100-009 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Jeep",
+    "vehicleModel": "Egea, 500X, Renegade",
+    "engine": "Euro 6 dizel uygulaması — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-009",
+    "shortDescription": "BSG 25-100-009 turboşarj. Fiat Egea, 500X ve Jeep Renegade uygulamaları için.",
+    "description": "BSG 25-100-009 egzoz turboşarjı. Kaynak ürün kaydında Fiat Egea, Fiat 500X ve Jeep Renegade uyumlulukları belirtilir. OEM referansları 46339846, 55263023, 55266228, 71796386, 71796389 ve 71796858'dir. Motor kodu ve turbo referansı sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-009",
+      "46339846",
+      "55263023",
+      "55266228",
+      "71796386",
+      "71796389",
+      "71796858"
+    ],
+    "compatibility": [
+      "Fiat Egea",
+      "Fiat 500X",
+      "Jeep Renegade"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-002-fiat-ducato",
+    "title": "Fiat Ducato BSG 25-100-002 sıfır turboşarj",
+    "vehicleBrand": "Fiat",
+    "vehicleModel": "Ducato",
+    "engine": "Euro 4 / Euro 5 — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-002",
+    "shortDescription": "BSG 25-100-002 turboşarj. Fiat Ducato Euro 4 ve Euro 5 uygulamaları için.",
+    "description": "BSG 25-100-002 egzoz turboşarjı. Kaynak ürün kaydında Fiat Ducato Euro 4 ve Euro 5 uygulaması belirtilir. OEM referansları 504071260, 50407120, 71793945, 71795707, 504136785 ve 504136797'dir. Motor kodu ve turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-002",
+      "504071260",
+      "50407120",
+      "71793945",
+      "71795707",
+      "504136785",
+      "504136797"
+    ],
+    "compatibility": [
+      "Fiat Ducato Euro 4",
+      "Fiat Ducato Euro 5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-004-fiat-opel-alfa",
+    "title": "Fiat Opel Alfa Romeo BSG 25-100-004 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Chevrolet / Lancia",
+    "vehicleModel": "Doblo, Egea, Fiorino, Astra, Punto, Linea, Corsa, Combo, Aveo, Meriva, Mito, Musa, Strada",
+    "engine": "1.3 dizel uygulamaları — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-004",
+    "shortDescription": "BSG 25-100-004 turboşarj. Fiat, Opel ve diğer 1.3 dizel uygulamaları için.",
+    "description": "BSG 25-100-004 egzoz turboşarjı. Kaynak ürün kaydında Fiat Doblo, Egea, Fiorino, Punto, Linea ve Strada; Opel Astra, Corsa, Combo ve Meriva; Lancia Musa; Alfa Romeo Mito ve Chevrolet Aveo uygulamaları belirtilir. OEM referansları 55225439, 55212341, 55216672, 55221160, 71724439 ve 71724441'dir. Motor ve turbo kodu sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "25-100-004",
+      "55225439",
+      "55212341",
+      "55216672",
+      "55221160",
+      "71724439",
+      "71724441"
+    ],
+    "compatibility": [
+      "Fiat Doblo",
+      "Fiat Egea",
+      "Fiat Fiorino",
+      "Fiat Punto",
+      "Fiat Linea",
+      "Fiat Strada",
+      "Opel Astra",
+      "Opel Corsa",
+      "Opel Combo",
+      "Opel Meriva",
+      "Lancia Musa",
+      "Alfa Romeo Mito",
+      "Chevrolet Aveo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-005-fiat-opel-alfa",
+    "title": "Fiat Opel Alfa Romeo BSG 25-100-005 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo",
+    "vehicleModel": "Doblo, Bravo, Giulietta, Linea, Combo",
+    "engine": "Motor varyantı turbo ve şasi numarasıyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-005",
+    "shortDescription": "BSG 25-100-005 turboşarj. Fiat, Opel ve Alfa Romeo uygulamaları için.",
+    "description": "BSG 25-100-005 egzoz turboşarjı. Kaynak ürün kaydında Fiat Doblo, Bravo ve Linea; Alfa Romeo Giulietta; Opel Combo uygulamaları belirtilir. OEM referansları 55246404, 55209152, 55220699, 55229855, 55230176 ve 71724449'dur. Araç motoru ve turbo kodu sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-005",
+      "55246404",
+      "55209152",
+      "55220699",
+      "55229855",
+      "55230176",
+      "71724449"
+    ],
+    "compatibility": [
+      "Fiat Doblo",
+      "Fiat Bravo",
+      "Fiat Linea",
+      "Alfa Romeo Giulietta",
+      "Opel Combo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-012-fiat-alfa",
+    "title": "Fiat Alfa Romeo BSG 25-100-012 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo",
+    "vehicleModel": "Punto, 500L, Mito",
+    "engine": "1.3 dizel 85 HP — motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-012",
+    "shortDescription": "BSG 25-100-012 turboşarj. Fiat Punto, 500L ve Alfa Romeo Mito uygulamaları için.",
+    "description": "BSG 25-100-012 egzoz turboşarjı. Kaynak ürün kaydında Fiat Punto, Fiat 500L ve Alfa Romeo Mito uygulamaları belirtilir. OEM referansları 55233062, 71724740, 71794956 ve 71794957'dir. Tedarikçi tanımında 85 HP bilgisi yer alır. Motor ve turbo kodu sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "25-100-012",
+      "55233062",
+      "71724740",
+      "71794956",
+      "71794957"
+    ],
+    "compatibility": [
+      "Fiat Punto",
+      "Fiat 500L",
+      "Alfa Romeo Mito"
+    ],
+    "visible": true
   }
 ]
