@@ -1715,5 +1715,76 @@
       "Lancia Musa"
     ],
     "visible": true
+  },
+  {
+    "slug": "motopower-opl-1000-fiat-opel",
+    "title": "Fiat Opel Ford MOTOPOWER OPL 1000 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Lancia / Ford / Opel",
+    "vehicleModel": "Fiorino, Punto, Doblo, Panda, Idea, Ypsilon, 500, Ka, Musa, Corsa D, Albea, Siena, Palio",
+    "engine": "1.3 dizel Z13DTJ — tedarikçi açıklamasına göre",
+    "turboBrand": "MOTOPOWER",
+    "turboCode": "OPL 1000",
+    "shortDescription": "MOTOPOWER OPL 1000 turboşarj. Fiat ve Lancia uygulamaları ile Ford Ka için.",
+    "description": "Kaynak ürün kaydında Fiat Fiorino, Punto, Doblo, Panda, Idea ve 500; Lancia Y ve Musa; Ford Ka uyumlulukları listelenir. Tedarikçi açıklamasında Opel Corsa D Z13DTJ ile Fiat Idea, Albea, Doblo, Siena, Palio, Punto ve Lancia Ypsilon/Musa uygulamaları belirtilir. OEM referansları 5860030, 93191993, 73501343, 05860030, 55202637, 71724166, 71724445, 71724447, 71724552, 71724701, 71724702, 71784113, 71784115, 71794552, 1539469, 9S516K682BA, 861072 ve 95519812'dir.",
+    "keywords": [
+      "OPL 1000",
+      "5860030",
+      "93191993",
+      "73501343",
+      "05860030",
+      "55202637",
+      "71724166",
+      "71724445",
+      "71724447",
+      "71724552",
+      "71724701",
+      "71724702",
+      "71784113",
+      "71784115",
+      "71794552",
+      "1539469",
+      "9S516K682BA",
+      "861072",
+      "95519812"
+    ],
+    "compatibility": [
+      "Fiat Fiorino / Punto / Doblo / Panda / Idea / 500 / Albea / Siena / Palio",
+      "Lancia Y / Musa / Ypsilon",
+      "Ford Ka",
+      "Opel Corsa D — Z13DTJ tedarikçi açıklamasına göre"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "motopower-es-1896mpw-ford-transit",
+    "title": "Ford Transit 2.4 TDCi MOTOPOWER ES 1896MPW sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Transit V347",
+    "engine": "2.4 TDCi 100/120 PS, 2006 sonrası — tedarikçi açıklamasına göre",
+    "turboBrand": "MOTOPOWER",
+    "turboCode": "ES 1896MPW",
+    "shortDescription": "MOTOPOWER ES 1896MPW turboşarj. Ford Transit 2.4 TDCi uygulaması için.",
+    "description": "Kaynak ürün kaydında Ford Transit uyumluluğu belirtilir. Tedarikçi açıklamasında 2006 sonrası Transit V347 2.4 TDCi 100/120 PS uygulaması yer alır. OEM referansları 6C1Q6K682DF, 1372799, 1406162, 1449608, 1567328, 2004574, 6170432, 6C1Q6K682DC, 6C1Q6K682DD ve 6C1Q6K682DE olarak listelenmiştir.",
+    "keywords": [
+      "ES 1896MPW",
+      "6C1Q6K682DF",
+      "1372799",
+      "1406162",
+      "1449608",
+      "1567328",
+      "2004574",
+      "6170432",
+      "6C1Q6K682DC",
+      "6C1Q6K682DD",
+      "6C1Q6K682DE",
+      "4913105400",
+      "4913105401",
+      "4913105402",
+      "4913105403"
+    ],
+    "compatibility": [
+      "Ford Transit V347 — 2.4 TDCi 100/120 PS, 2006 sonrası"
+    ],
+    "visible": true
   }
 ]
