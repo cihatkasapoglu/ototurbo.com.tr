@@ -27,9 +27,41 @@ jobs:
       - name: Crawl sitemap, categories, pagination and product pages
         run: python scripts/sifirturbo_crawler.py --workers 4
       - name: Save internal staging data and crawl report
+        env:
+          TARGET_BRANCH: catalog/sifirturbo-import
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/sifirturbo-import.json data/sifirturbo-crawl-report.json
-          git diff --cached --quiet || git commit -m "Add SifirTurbo crawl staging data"
-          git push
+
+          # Keep the freshly generated outputs outside the checkout while syncing
+          # to the latest remote branch tip before each push attempt.
+          backup_dir="$(mktemp -d)"
+          cp data/sifirturbo-import.json "$backup_dir/sifirturbo-import.json"
+          cp data/sifirturbo-crawl-report.json "$backup_dir/sifirturbo-crawl-report.json"
+
+          for attempt in 1 2 3 4 5; do
+            echo "Saving staging outputs (attempt $attempt/5)"
+            git fetch origin "$TARGET_BRANCH"
+            git reset --hard "origin/$TARGET_BRANCH"
+            cp "$backup_dir/sifirturbo-import.json" data/sifirturbo-import.json
+            cp "$backup_dir/sifirturbo-crawl-report.json" data/sifirturbo-crawl-report.json
+            git add data/sifirturbo-import.json data/sifirturbo-crawl-report.json
+
+            if git diff --cached --quiet; then
+              echo "Staging outputs are already up to date."
+              exit 0
+            fi
+
+            git commit -m "Add SifirTurbo crawl staging data"
+            if git push origin "HEAD:$TARGET_BRANCH"; then
+              echo "Staging outputs saved successfully."
+              exit 0
+            fi
+
+            echo "Push raced with another update; retrying from latest remote tip."
+            sleep $((attempt * 2))
+          done
+
+          echo "Could not save staging outputs after 5 attempts."
+          exit 1
