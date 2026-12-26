@@ -4659,5 +4659,171 @@
       "Audi A6 C5"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-30-100-026-ford-ranger",
+    "title": "Ford Ranger BSG 30-100-026 sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Ranger TKE",
+    "engine": "3.2 TDCI 4x4",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-026",
+    "shortDescription": "BSG 30-100-026 turboşarj. Ford Ranger 3.2 TDCI 4x4 uygulaması için.",
+    "description": "BSG ürün kodu 30-100-026. Kaynak ürün bilgilerinde Ford üreticisi, Garrett üretici kısıtlaması ve GTD2056VZK turbo spesifikasyonu belirtilmiştir. OEM referansları FB3Q6K682DD, 1886559, 1894011, 1945797, 2002583, 2213393 ve 2420479'dur. Araç uygulaması Ranger TKE 3.2 TDCI 4x4 olarak listelenmiştir. Sipariş öncesinde şasi ve turbo kodu teyit edilmelidir.",
+    "keywords": [
+      "30-100-026",
+      "FB3Q6K682DD",
+      "1886559",
+      "1894011",
+      "1945797",
+      "2002583",
+      "2213393",
+      "2420479"
+    ],
+    "compatibility": [
+      "Ford Ranger TKE 3.2 TDCI 4x4"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-60-100-001-mercedes-sprinter",
+    "title": "Mercedes-Benz Sprinter BSG 60-100-001 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter 212D, 312D, 412D",
+    "engine": "2.9 D OM602",
+    "turboBrand": "BSG",
+    "turboCode": "60-100-001",
+    "shortDescription": "BSG 60-100-001 turboşarj. Mercedes-Benz Sprinter 2.9 D OM602 uygulamaları için.",
+    "description": "BSG 60-100-001 turboşarj. Kaynak ürün ve çapraz referans kayıtlarında Mercedes-Benz Sprinter 212D, 312D ve 412D 2.9 D OM602 uygulamaları belirtilir. OEM referansları A6020960899, 6020900880, 6020901380, 6020960699 ve 6020960899'dur. Araç yılı, motor ve turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "60-100-001",
+      "A6020960899",
+      "6020900880",
+      "6020901380",
+      "6020960699",
+      "6020960899"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Sprinter 212D",
+      "Mercedes-Benz Sprinter 312D",
+      "Mercedes-Benz Sprinter 412D"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-44-100-007-hyundai-kona",
+    "title": "Hyundai Kona BSG 44-100-007 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "Kona",
+    "engine": "Motor varyantı şasi ve turbo koduyla teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "44-100-007",
+    "shortDescription": "BSG 44-100-007 turboşarj. Hyundai Kona uygulaması için.",
+    "description": "BSG 44-100-007 turboşarj. Kaynak ürün kaydında Hyundai Kona uyumluluğu, BorgWarner üretici kısıtlaması ve B01G turbo spesifikasyonu belirtilir. OEM referansı 282312B780'dir. Motor varyantı ve üretim yılı sipariş öncesinde şasi numarası üzerinden teyit edilmelidir.",
+    "keywords": [
+      "44-100-007",
+      "282312B780"
+    ],
+    "compatibility": [
+      "Hyundai Kona"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "zegen-ztc201-fiat-alfa-opel",
+    "title": "Fiat Alfa Romeo Opel ZEGEN ZTC201 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Alfa Romeo / Opel / Lancia",
+    "vehicleModel": "Idea, Linea, Doblo, Mito, Corsa D, Punto Evo, Grande Punto, Musa, Ypsilon, Strada",
+    "engine": "1.3 Multijet / 1.3 CDTI — araç varyantına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC201",
+    "shortDescription": "ZEGEN ZTC201 turboşarj. Fiat, Alfa Romeo, Opel ve Lancia 1.3 dizel uygulamaları için.",
+    "description": "ZEGEN ZTC201 egzoz turboşarjı. Kaynak kayıtta Fiat Idea, Linea, Doblo, Punto Evo, Grande Punto, Strada; Alfa Romeo Mito; Opel Corsa D; Lancia Musa ve Ypsilon uygulamaları listelenir. OEM referansları 55198317, 5860020, 71724104, 71789039, 860127, 93189317, 71723566, 71724705, 71789041, 71794040 ve 93169102'dir. 1.3 Multijet / 1.3 CDTI motor ve turbo kodu teyit edilmelidir.",
+    "keywords": [
+      "ZTC201",
+      "55198317",
+      "5860020",
+      "71724104",
+      "71789039",
+      "860127",
+      "93189317",
+      "71723566",
+      "71724705",
+      "71789041",
+      "71794040",
+      "93169102",
+      "R1630027"
+    ],
+    "compatibility": [
+      "Fiat Idea",
+      "Fiat Linea",
+      "Fiat Doblo",
+      "Fiat Punto Evo",
+      "Fiat Grande Punto",
+      "Fiat Strada",
+      "Alfa Romeo Mito",
+      "Opel Corsa D",
+      "Lancia Musa",
+      "Lancia Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-16399880016-hyundai-kia",
+    "title": "Hyundai Kia BORGWARNER 16399880016 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Tucson, Sportage",
+    "engine": "1.6 T-GDI G4FJ",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "16399880016",
+    "shortDescription": "BorgWarner 16399880016 turboşarj. Hyundai Tucson ve Kia Sportage 1.6 T-GDI uygulamaları için.",
+    "description": "BorgWarner 16399880016 turboşarj. Kaynak tedarikçi açıklamasında Hyundai Tucson 1.6L G4FJ T-GDI ve Kia Sportage 1.6L G4FJ T-GDI uygulamaları belirtilir. OEM referansları 282312B760 ve 28231-2B760'tır. Ürün varyantı ve turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "16399880016",
+      "282312B760",
+      "28231-2B760"
+    ],
+    "compatibility": [
+      "Hyundai Tucson 1.6 T-GDI G4FJ",
+      "Kia Sportage 1.6 T-GDI G4FJ"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-30-100-021-ford-mondeo-jaguar-x-type",
+    "title": "Ford Mondeo Jaguar X-Type BSG 30-100-021 sıfır turboşarj",
+    "vehicleBrand": "Ford / Jaguar",
+    "vehicleModel": "Mondeo III, X-Type I",
+    "engine": "2.0 TDCI",
+    "turboBrand": "BSG",
+    "turboCode": "30-100-021",
+    "shortDescription": "BSG 30-100-021 turboşarj. Ford Mondeo III ve Jaguar X-Type 2.0 dizel uygulamaları için.",
+    "description": "BSG 30-100-021 değişken geometrili, elektrik kontrollü turboşarj. Kaynak ürün teknik bilgilerinde Garrett üretici kısıtlaması ve Euro 4 standardı belirtilir. Ford Mondeo III 2.0 TDCI ve Jaguar X-Type I 2.0 D uygulamaları çapraz referans kayıtlarıyla doğrulanmıştır. OEM referansları 4S7Q6K682EJ, 1303893, 1314540, 1315729, 1319219, 1338614, 1348168, 1358490, 1415651, 1435151, 1578770 ve 1789082'dir. Motor gücü ve turbo kodu şasi üzerinden teyit edilmelidir.",
+    "keywords": [
+      "30-100-021",
+      "4S7Q6K682EJ",
+      "1303893",
+      "1314540",
+      "1315729",
+      "1319219",
+      "1338614",
+      "1348168",
+      "1358490",
+      "1415651",
+      "1435151",
+      "1578770",
+      "1789082",
+      "JDE11405",
+      "JDE4199",
+      "JDE4204",
+      "JDE4490",
+      "JDE4958",
+      "JDE9834"
+    ],
+    "compatibility": [
+      "Ford Mondeo III 2.0 TDCI",
+      "Jaguar X-Type I 2.0 D"
+    ],
+    "visible": true
   }
 ]
