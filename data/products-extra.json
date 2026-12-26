@@ -3809,5 +3809,164 @@
       "Nissan/Dacia varyantları motor/turbo koduyla teyit edilmeli"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-54409980046-bmw",
+    "title": "BMW 1 2 3 4 Serisi BorgWarner 54409980046 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "1 Serisi, 2 Coupe/Cabrio, 3 Serisi, 3 Gran Turismo, 3 Touring, 4 Coupe, 4 Gran Coupe",
+    "engine": "B47 dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54409980046",
+    "shortDescription": "BorgWarner 54409980046 turboşarj. BMW 1/2/3/4 Serisi uygulamaları için.",
+    "description": "Kaynak ürün kaydında BMW 1 Serisi, 2 Coupe/Cabrio, 3 Serisi, 3 Gran Turismo/Touring ve 4 Coupe/Gran Coupe uyumlulukları listelenir. OEM referansları 11658513641, 11658513640, 11658513640 ve 11658513641'in varyantlarıdır. Tedarikçi açıklamasında F20/F21/F22/F30/F31/F32/F34/F36 ve B47 motor ailesi belirtilir.",
+    "keywords": [
+      "54409980046",
+      "11658513641",
+      "11658513640",
+      "8513640",
+      "8513641",
+      "B47"
+    ],
+    "compatibility": [
+      "BMW 1 Serisi",
+      "BMW 2 Coupe / Cabrio",
+      "BMW 3 Serisi / Gran Turismo / Touring",
+      "BMW 4 Coupe / Gran Coupe"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-59007117001-opel",
+    "title": "Opel Zafira Insignia Astra BorgWarner 59007117001 sıfır turboşarj",
+    "vehicleBrand": "Opel",
+    "vehicleModel": "Zafira B, Insignia A, Astra H/J, GT",
+    "engine": "Dizel/benzinli varyantlar — motor kodu ile teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "59007117001",
+    "shortDescription": "BorgWarner 59007117001 turboşarj. Opel Zafira, Insignia ve Astra uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Zafira B, Insignia A Sedan/Sports Tourer/Country Tourer, Astra H/J GTC ve Opel GT uyumlulukları listelenir. OEM referansları 59145725J, 059145725J, 59198201A ve 059198201A'dır. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "59007117001",
+      "59145725J",
+      "059145725J",
+      "59198201A",
+      "059198201A"
+    ],
+    "compatibility": [
+      "Opel Zafira B",
+      "Opel Insignia A",
+      "Opel Astra H / J GTC",
+      "Opel GT"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-10009980164-volvo",
+    "title": "Volvo V40 V50 V60 V70 S40 S60 S80 XC60 XC70 BorgWarner 10009980164 sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "V70, V60, S80, XC70, S60, XC60, V40",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "10009980164",
+    "shortDescription": "BorgWarner 10009980164 turboşarj. Volvo binek ve SUV dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volvo V70, V60, S80, XC70, S60, XC60 ve V40 uyumlulukları listelenir. OEM referansları 36012552, 31293086, 31431130, 36002757, 50553097, 36011283, 36050237 ve 36050242'dir. Motor ve turbo numarasıyla kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "10009980164",
+      "36012552",
+      "31293086",
+      "31431130",
+      "36002757",
+      "50553097",
+      "36011283",
+      "36050237",
+      "36050242"
+    ],
+    "compatibility": [
+      "Volvo V70 / V60 / S80 / XC70 / S60 / XC60 / V40"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880190-audi",
+    "title": "Audi A4 A5 A6 Q5 BorgWarner 53039880190 sıfır turboşarj",
+    "vehicleBrand": "Audi",
+    "vehicleModel": "Q5, A5 Sportback, A5 Cabrio, A4 Allroad B8, A4 B8 Avant, A4 B8, A6 C6 Avant, A6 C6",
+    "engine": "2.0 TDI CJC / CAG — tedarikçi açıklamasına göre",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880190",
+    "shortDescription": "BorgWarner 53039880190 turboşarj. Audi 2.0 TDI CJC/CAG uygulamaları için.",
+    "description": "Kaynak ürün kaydında Audi Q5, A5 Sportback/Cabrio, A4 Allroad B8, A4 B8 Avant/B8 ve A6 C6 Avant/C6 uyumlulukları listelenir. OEM referansları 03L145701, 03L145701D, 03L145702A, 03L145702D ve 03L145702H varyantlarıdır. Tedarikçi açıklamasında CJC/CAG motor kodları belirtilir.",
+    "keywords": [
+      "53039880190",
+      "3L145701",
+      "03L145701",
+      "3L145701D",
+      "03L145701D",
+      "3L145702A",
+      "03L145702A",
+      "3L145702D",
+      "03L145702D",
+      "3L145702H",
+      "03L145702H",
+      "CJC",
+      "CAG"
+    ],
+    "compatibility": [
+      "Audi Q5 / A5 Sportback / A5 Cabrio",
+      "Audi A4 Allroad B8 / A4 B8 Avant / A4 B8",
+      "Audi A6 C6 Avant / A6 C6 — 2.0 TDI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54399880049-mercedes",
+    "title": "Mercedes-Benz BorgWarner 54399880049 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Araç modeli kaynak ürün özetinde açıkça belirtilmemiştir",
+    "engine": "OM646 ailesi olası uygulama — kesin motor kodu şasi/turbo numarasıyla teyit edilmeli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54399880049",
+    "shortDescription": "BorgWarner 54399880049 turboşarj. Mercedes-Benz OEM kodlu uygulama.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz turboşarj kodu 54399880049 ve OEM referansları 6460901880, 6460900280, 6460901180, A6460900280, A6460901180 ve A6460901880 olarak listelenir. Kaynak sayfa araç modelini net vermediğinden uyumluluk yalnızca OEM/turbo kodu ve şasi ile doğrulanmalıdır.",
+    "keywords": [
+      "54399880049",
+      "6460901880",
+      "6460900280",
+      "6460901180",
+      "A6460900280",
+      "A6460901180",
+      "A6460901880"
+    ],
+    "compatibility": [
+      "Mercedes-Benz — araç ve motor kodu OEM/turbo numarasıyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880830-peugeot-opel-ds",
+    "title": "Peugeot Citroen DS Opel BorgWarner 53039880830 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / DS / Opel",
+    "vehicleModel": "C5 X, DS7 Crossback, 308 III, DS4 II, 508, Grandland X, C5 Aircross, Grand C4 SpaceTourer, 3008, 5008, 308 II",
+    "engine": "1.6 PureTech / EP6FADTX Hybrid — tedarikçi açıklamasına göre",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880830",
+    "shortDescription": "BorgWarner 53039880830 turboşarj. Yeni nesil Peugeot/Citroen/DS/Opel 1.6 turbo uygulamaları için.",
+    "description": "Kaynak ürün kaydında Citroen C5 X, C5 Aircross ve Grand C4 SpaceTourer; DS7 Crossback ve DS4 II; Peugeot 308 III, 508, 3008, 5008, 308 II ve 308 SW II; Opel Grandland/Grandland X uyumlulukları listelenir. Tedarikçi açıklamasında 1.6 PureTech DGZ/EP6FADTX Hybrid uygulaması belirtilir. OEM referansları 9813852580, 39192914 ve 1647284680'dir.",
+    "keywords": [
+      "53039880830",
+      "9813852580",
+      "39192914",
+      "1647284680",
+      "EP6FADTX",
+      "DGZ"
+    ],
+    "compatibility": [
+      "Citroen C5 X / C5 Aircross / Grand C4 SpaceTourer",
+      "DS DS7 Crossback / DS4 II",
+      "Peugeot 308 III / 508 / 3008 / 5008 / 308 II / 308 SW II",
+      "Opel Grandland / Grandland X"
+    ],
+    "visible": true
   }
 ]
