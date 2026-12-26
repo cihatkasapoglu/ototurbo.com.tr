@@ -10,8 +10,8 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: github-pages
-  cancel-in-progress: true
+  group: catalogue-publish
+  cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
