@@ -1958,5 +1958,238 @@
       "Seat Leon — 1.5 TSI EA211 Evo"
     ],
     "visible": true
+  },
+  {
+    "slug": "zegen-ztc223-ford-psa",
+    "title": "Ford Peugeot Citroen Zegen ZTC223 sıfır turboşarj",
+    "vehicleBrand": "Ford / Peugeot / Citroen / Fiat",
+    "vehicleModel": "Focus, Berlingo, Partner, Expert, Scudo, Fiesta, C-Max, 308, Jumpy, C4, Xsara, C3, Fusion, 207",
+    "engine": "1.6 HDi / TDCi 90 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC223",
+    "shortDescription": "ZEGEN ZTC223 turboşarj. Ford ve PSA 1.6 dizel 90 HP uygulamaları için.",
+    "description": "Kaynak ürün kaydında Ford Focus, Fiesta, C-Max ve Fusion; Peugeot Partner, Expert, 308 ve 207; Citroen Berlingo, Jumpy, C4, Xsara ve C3; Fiat Scudo uyumlulukları listelenir. Tedarikçi açıklamasında 1.6 HDi/TDCi 90 HP uygulamaları belirtilir. OEM referansları 375J0, 375K5, 375N0, 375N5, 375Q2 ve 375Q3'tür.",
+    "keywords": [
+      "ZTC223",
+      "375J0",
+      "375K5",
+      "375N0",
+      "375N5",
+      "375Q2",
+      "375Q3",
+      "0375N5"
+    ],
+    "compatibility": [
+      "Ford Focus / Fiesta / C-Max / Fusion — 1.6 TDCi",
+      "Peugeot Partner / Expert / 308 / 207 — 1.6 HDi",
+      "Citroen Berlingo / Jumpy / C4 / Xsara / C3",
+      "Fiat Scudo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "zegen-ztc226-fiat-opel-alfa",
+    "title": "Fiat Opel Peugeot Alfa Romeo Zegen ZTC226 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Peugeot / Citroen / Chevrolet / Lancia / Alfa Romeo / Ford",
+    "vehicleModel": "Fiorino, Doblo, Bipper, Egea, Punto, Panda, Corsa, Astra, Linea, Aveo, Musa, Nemo, Strada, Mito, Ka, Combo, Meriva",
+    "engine": "1.3 MultiJet / 1.3 CDTI Euro 5 — tedarikçi açıklamasına göre",
+    "turboBrand": "ZEGEN",
+    "turboCode": "ZTC226",
+    "shortDescription": "ZEGEN ZTC226 turboşarj. Fiat/Opel 1.3 dizel Euro 5 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Fiorino, Doblo, Egea, Punto, Panda, Linea, Strada; Peugeot Bipper; Opel Corsa, Astra, Combo ve Meriva; Chevrolet Aveo; Lancia Musa; Citroen Nemo; Alfa Romeo Mito ve Ford Ka uyumlulukları listelenir. Tedarikçi açıklamasında Doblo, Egea, Fiorino, Punto Evo, Astra J, Corsa D ve Aveo 1.3 dizel Euro 5 uygulamaları belirtilir. Çok sayıda OEM referansı arasında 55212338, 55212341, 55216669, 55216672, 55221160, 55221180, 55225439, 55231037, 55253504, 71724439, 71724492, 71724956, 71794959, 860132, 860164, 860259, 860345, 860496, 860550, 860551 ve 95516200 bulunur.",
+    "keywords": [
+      "ZTC226",
+      "55212338",
+      "55212341",
+      "55216669",
+      "55216672",
+      "55221160",
+      "55221180",
+      "55225439",
+      "55231037",
+      "55253504",
+      "71724439",
+      "71724492",
+      "71724956",
+      "71794959",
+      "860132",
+      "860164",
+      "860259",
+      "860345",
+      "860496",
+      "860550",
+      "860551",
+      "95516200"
+    ],
+    "compatibility": [
+      "Fiat Fiorino / Doblo / Egea / Punto / Panda / Linea / Strada",
+      "Peugeot Bipper",
+      "Opel Corsa / Astra / Combo / Meriva",
+      "Chevrolet Aveo",
+      "Lancia Musa",
+      "Citroen Nemo",
+      "Alfa Romeo Mito",
+      "Ford Ka"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004201030-psa-ford",
+    "title": "Peugeot Citroen Ford Mini Magneti Marelli 359004201030 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Ford / Volvo / Mini",
+    "vehicleModel": "206, 207, 307, Partner, Berlingo, C3, C4, Scudo, Focus, C-Max, Mini",
+    "engine": "1.6 HDi 110 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004201030",
+    "shortDescription": "Magneti Marelli 359004201030 turboşarj. PSA ve Ford 1.6 HDi/TDCi 110 HP uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot 206, 207, 307 ve Partner; Citroen Berlingo, C3, C4 ve Scudo; Ford Focus ve C-Max; Mini uygulamaları belirtilir. Tedarikçi açıklamasında 1.6 HDi 110 PS komple turboşarj olarak tanımlanır. OEM referansları 3M5Q6K682AK, 11657804903, 7804903, 375J6, 0375.J6 ve 375J8'dir.",
+    "keywords": [
+      "359004201030",
+      "3M5Q6K682AK",
+      "11657804903",
+      "7804903",
+      "375J6",
+      "0375.J6",
+      "375J8",
+      "9654128780"
+    ],
+    "compatibility": [
+      "Peugeot 206 / 207 / 307 / Partner",
+      "Citroen Berlingo / C3 / C4 / Scudo",
+      "Ford Focus / C-Max",
+      "Mini — 1.6 HDi 110 PS uygulaması tedarikçi açıklamasına göre"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004200040-fiat-opel",
+    "title": "Fiat Opel Chevrolet Ford Lancia Magneti Marelli 359004200040 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Chevrolet / Ford / Lancia",
+    "vehicleModel": "Panda, Punto, Fiorino, Qubo, Aveo, Corsa D, Punto Evo, Ka, Ypsilon, Grande Punto",
+    "engine": "1.3 dizel — turbo kodu ve motor numarası ile teyit edilmeli",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004200040",
+    "shortDescription": "Magneti Marelli 359004200040 turboşarj. Fiat, Opel, Chevrolet ve Lancia uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Panda, Punto, Fiorino, Qubo ve Grande Punto; Chevrolet Aveo; Opel Corsa D; Ford Ka; Lancia Ypsilon uyumlulukları listelenir. OEM referansları 55237520, 55212338, 55216669, 55221180, 55231037 ve 55253504'tür. Motor ve turbo numarası ile kesin uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "359004200040",
+      "55237520",
+      "55212338",
+      "55216669",
+      "55221180",
+      "55231037",
+      "55253504"
+    ],
+    "compatibility": [
+      "Fiat Panda / Punto / Fiorino / Qubo / Grande Punto",
+      "Chevrolet Aveo",
+      "Opel Corsa D",
+      "Ford Ka",
+      "Lancia Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "magneti-marelli-359004200340-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo Lancia Magneti Marelli 359004200340 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo / Lancia",
+    "vehicleModel": "Linea, Doblo, Mito, Corsa D, Musa, Punto Evo, Idea, Ypsilon, Strada, Grande Punto",
+    "engine": "1.3 dizel 85 HP — tedarikçi açıklamasına göre",
+    "turboBrand": "MAGNETI MARELLI",
+    "turboCode": "359004200340",
+    "shortDescription": "Magneti Marelli 359004200340 turboşarj. Fiat ve Opel 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Linea, Doblo, Punto Evo, Idea, Strada ve Grande Punto; Alfa Romeo Mito; Opel Corsa D; Lancia Musa ve Ypsilon uyumlulukları listelenir. Tedarikçi açıklamasında 1.3 dizel 85 BG uygulaması belirtilir. OEM referansları 55198317, 71724104, 5860020, 860127, 93169102 ve 93189317'dir.",
+    "keywords": [
+      "359004200340",
+      "55198317",
+      "71724104",
+      "5860020",
+      "860127",
+      "93169102",
+      "93189317"
+    ],
+    "compatibility": [
+      "Fiat Linea / Doblo / Punto Evo / Idea / Strada / Grande Punto",
+      "Alfa Romeo Mito",
+      "Opel Corsa D",
+      "Lancia Musa / Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-11-100-004-audi-seat",
+    "title": "Audi Seat BSG 11-100-004 sıfır turboşarj",
+    "vehicleBrand": "Audi / Seat",
+    "vehicleModel": "A4, A5, A6, Q5, Exeo",
+    "engine": "2.0 TDI — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "11-100-004",
+    "shortDescription": "BSG 11-100-004 turboşarj. Audi A4/A5/A6/Q5 ve Seat Exeo uygulamaları için.",
+    "description": "Kaynak ürün kaydında Audi A4, A5, A6 ve Q5 ile Seat Exeo uyumlulukları listelenir. OEM referansları 03L145701E, 03L145701A, 03L145701AV ve 03L145701AX'tir. Kesin uyumluluk motor ve turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "11-100-004",
+      "03L145701E",
+      "03L145701A",
+      "03L145701AV",
+      "03L145701AX"
+    ],
+    "compatibility": [
+      "Audi A4 / A5 / A6 / Q5",
+      "Seat Exeo"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-002-vw-transporter",
+    "title": "Volkswagen Transporter BSG 90-100-002 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Transporter",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-002",
+    "shortDescription": "BSG 90-100-002 turboşarj. Volkswagen Transporter uygulaması için.",
+    "description": "Kaynak ürün kaydında Volkswagen Transporter uyumluluğu belirtilir. OEM referansları 70145701E, 070145701E, 70145701EV, 070145701EV, 70145701EX ve 070145701EX'tir. Motor ve turbo numarası araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "90-100-002",
+      "70145701E",
+      "070145701E",
+      "70145701EV",
+      "070145701EV",
+      "70145701EX",
+      "070145701EX"
+    ],
+    "compatibility": [
+      "Volkswagen Transporter"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-90-100-019-vw-audi-seat-skoda",
+    "title": "Volkswagen Audi Seat Skoda BSG 90-100-019 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Octavia, Altea, Passat, Golf, A3, Touran, Toledo, Leon, Jetta",
+    "engine": "Motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "90-100-019",
+    "shortDescription": "BSG 90-100-019 turboşarj. Volkswagen grubu araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Skoda Octavia; Seat Altea, Toledo ve Leon; Volkswagen Passat, Golf, Touran ve Jetta; Audi A3 uyumlulukları listelenir. OEM referansları 03G253014H, 03G253010J, 03G253010JX, 03G253019A ve ilişkili varyantlardır. Motor ve turbo numarası ile teyit edilmelidir.",
+    "keywords": [
+      "90-100-019",
+      "3G253014H",
+      "3G253010J",
+      "03G253010J",
+      "3G253010JX",
+      "03G253010JX",
+      "03G253014H",
+      "3G253019A",
+      "03G253019A"
+    ],
+    "compatibility": [
+      "Skoda Octavia",
+      "Seat Altea / Toledo / Leon",
+      "Volkswagen Passat / Golf / Touran / Jetta",
+      "Audi A3"
+    ],
+    "visible": true
   }
 ]
