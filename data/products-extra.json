@@ -1786,5 +1786,106 @@
       "Ford Transit V347 — 2.4 TDCi 100/120 PS, 2006 sonrası"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-822088-5008s-fiat-opel",
+    "title": "Fiat Opel Alfa Romeo Garrett 822088-5008S sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Alfa Romeo",
+    "vehicleModel": "Tipo, 500X, Fiorino, Panda, Combo, 500L, Punto, Mito, Qubo",
+    "engine": "1.3 MultiJet SDE, 97 PS Euro 6 — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "822088-5008S",
+    "shortDescription": "GARRETT 822088-5008S turboşarj. Fiat/Opel 1.3 dizel Euro 6 uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Tipo, 500X, Fiorino, Panda, 500L, Punto, Qubo; Opel Combo; Alfa Romeo Mito uyumlulukları listelenir. Teknik bilgilerde Fiat 1.3 MultiJet SDE, 97 PS, Euro 6 ve 2015 sonrası uygulaması belirtilir. OEM referansları 1631686580, 55270995, 55278596 ve 552785960'tır.",
+    "keywords": [
+      "822088-5008S",
+      "1631686580",
+      "55270995",
+      "55278596",
+      "552785960",
+      "1.3 MultiJet",
+      "SDE"
+    ],
+    "compatibility": [
+      "Fiat Tipo / 500X / Fiorino / Panda / 500L / Punto / Qubo — 1.3 MultiJet SDE",
+      "Opel Combo",
+      "Alfa Romeo Mito"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-822088-5009s-fiat-lancia",
+    "title": "Fiat Lancia Alfa Romeo Garrett 822088-5009S sıfır turboşarj",
+    "vehicleBrand": "Fiat / Lancia / Alfa Romeo",
+    "vehicleModel": "Tipo, Fiorino, Ypsilon, 500C, Panda, 500, Linea, Doblo, Punto, Mito, Qubo, Idea, Strada",
+    "engine": "1.3 JTD MultiJet 97 PS, 199 B1.000 — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "822088-5009S",
+    "shortDescription": "GARRETT 822088-5009S turboşarj. Fiat ve Lancia 1.3 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Fiat Tipo, Fiorino, 500C, Panda, 500, Linea, Doblo, Punto, Qubo, Idea ve Strada; Lancia Ypsilon; Alfa Romeo Mito uyumlulukları listelenir. Teknik bilgilerde 1.3 JTD MultiJet, 97 PS, 199 B1.000 motor kodu ve Euro 6 belirtilir. OEM referansı 55278598'dir.",
+    "keywords": [
+      "822088-5009S",
+      "55278598",
+      "199 B1.000",
+      "1.3 JTD",
+      "1.3 MultiJet"
+    ],
+    "compatibility": [
+      "Fiat Tipo / Fiorino / 500C / Panda / 500 / Linea / Doblo / Punto / Qubo / Idea / Strada",
+      "Lancia Ypsilon",
+      "Alfa Romeo Mito"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-775517-5002s-vw-seat-skoda-audi",
+    "title": "Volkswagen Audi Seat Skoda Garrett 775517-5002S sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Seat / Skoda",
+    "vehicleModel": "Touran, Rapid, Toledo IV, Jetta IV, Ibiza IV, Beetle, Golf VI, Polo V, Passat B6/B7, Altea, A3, Octavia II",
+    "engine": "1.6 TDI CAYC 105 PS Euro 5 — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "775517-5002S",
+    "shortDescription": "GARRETT 775517-5002S turboşarj. Volkswagen grubu 1.6 TDI CAYC uygulamaları için.",
+    "description": "Kaynak ürün kaydında VW Touran, Jetta, Beetle, Golf VI, Polo V, Passat B6/B7; Seat Toledo IV, Ibiza IV, Altea/Altea XL; Skoda Rapid ve Octavia II; Audi A3 uyumlulukları listelenir. Teknik bilgilerde 1.6 TDI CAYC, 105 PS, Euro 5 ve 2009 sonrası uygulaması belirtilir. OEM referansları 3L253016T, 03L253016T, 3L253016 ve 03L253016'dır.",
+    "keywords": [
+      "775517-5002S",
+      "3L253016T",
+      "03L253016T",
+      "3L253016",
+      "03L253016",
+      "CAYC",
+      "1.6 TDI"
+    ],
+    "compatibility": [
+      "Volkswagen Touran / Jetta / Beetle / Golf VI / Polo V / Passat B6-B7 — 1.6 TDI CAYC",
+      "Seat Toledo IV / Ibiza IV / Altea / Altea XL",
+      "Skoda Rapid / Octavia II",
+      "Audi A3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-716111-5001s-mercedes",
+    "title": "Mercedes-Benz C E Serisi Sprinter Vito Garrett 716111-5001S sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "C Serisi, E Serisi, Sprinter 2/3/4 ton, Vito, V Serisi",
+    "engine": "2.2 CDI OM611 125 PS — kaynak teknik bilgisine göre",
+    "turboBrand": "GARRETT",
+    "turboCode": "716111-5001S",
+    "shortDescription": "GARRETT 716111-5001S turboşarj. Mercedes-Benz OM611 2.2 CDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Mercedes-Benz C/E Serisi, Sprinter 2/3/4 ton, Vito ve V Serisi uyumlulukları listelenir. Teknik bilgilerde C Serisi W202, OM611 2.2 dizel 125 PS ve 2000 sonrası uygulaması belirtilir. OEM referansı A6110961099'dur. Kesin uyumluluk araç şasi ve turbo koduyla teyit edilmelidir.",
+    "keywords": [
+      "716111-5001S",
+      "A6110961099",
+      "OM611",
+      "2.2 CDI"
+    ],
+    "compatibility": [
+      "Mercedes-Benz C Serisi W202 — OM611 2.2 CDI 125 PS",
+      "Mercedes-Benz E Serisi",
+      "Mercedes-Benz Sprinter 2/3/4 ton",
+      "Mercedes-Benz Vito / V Serisi"
+    ],
+    "visible": true
   }
 ]
