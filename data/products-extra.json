@@ -3540,5 +3540,169 @@
       "Hyundai H-1"
     ],
     "visible": true
+  },
+  {
+    "slug": "psa-0375q9-turbo",
+    "title": "Peugeot Citroen Ford Fiat PSA ORJINAL 0375Q9 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / Ford / Fiat / Mercedes-Benz / Toyota / Volkswagen / Renault / Nissan / Mazda / Subaru",
+    "vehicleModel": "Expert, B-Max, C3 Aircross, Berlingo, Transit Connect, Ecosport, Grand C-Max, 208 II, Partner, Tourneo Connect, 3008, Rifter, C4 Cactus, C3 III, 5008 II, 308 II, C4 II, Transit Courier, Fiesta, C3 Picasso, C4 Picasso, Scudo, Jumpy, ProAce, 207, 206+, Mazda 3, A3, Jetta, XV, 350Z",
+    "engine": "Dizel ve farklı uygulamalar — araç/turbo koduyla teyit edilmeli",
+    "turboBrand": "PSA ORJINAL",
+    "turboCode": "0375Q9",
+    "shortDescription": "PSA ORJINAL 0375Q9 turboşarj. Çoklu Peugeot/Citroen/Ford ve diğer araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot Expert, 208 II, Partner, 3008, Rifter, 5008 II, 308 II, 2008 I, 207 ve 206+; Citroen C3 Aircross, Berlingo, SpaceTourer, C4 Cactus, C3 III, C-Elysee, C4 II, C3 Picasso, C4 Picasso, Jumpy ve Xsara; Ford B-Max, Transit Connect, Ecosport, Grand C-Max, Tourneo Connect, Transit Courier ve Fiesta; Fiat Scudo; Toyota ProAce; Mazda 3; Audi A3; VW Jetta; Subaru XV; Nissan 350Z ve diğer bazı modeller listelenir. Çok geniş araç listesi nedeniyle motor, yıl ve turbo kodu mutlaka doğrulanmalıdır.",
+    "keywords": [
+      "0375Q9"
+    ],
+    "compatibility": [
+      "Peugeot / Citroen / Ford geniş model uygulamaları",
+      "Fiat Scudo / Toyota ProAce",
+      "Mazda 3 / Audi A3 / Volkswagen Jetta",
+      "Subaru XV / Nissan 350Z — araç ve turbo koduyla teyit edilmeli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "psa-9813852580-peugeot-opel-ds",
+    "title": "Peugeot Citroen DS Opel PSA ORJINAL 9813852580 sıfır turboşarj",
+    "vehicleBrand": "Peugeot / Citroen / DS / Opel",
+    "vehicleModel": "C5 X, DS7 Crossback, 308 III, DS4 II, 508, Grandland X, C5 Aircross, Grand C4 SpaceTourer, 3008, 5008, 308 II",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "PSA ORJINAL",
+    "turboCode": "9813852580",
+    "shortDescription": "PSA ORJINAL 9813852580 turboşarj. Yeni nesil Peugeot, Citroen, DS ve Opel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Citroen C5 X, C5 Aircross ve Grand C4 SpaceTourer; DS7 Crossback ve DS4 II; Peugeot 308 III, 508, 3008, 5008, 308 II ve 308 SW II; Opel Grandland/Grandland X uyumlulukları listelenir. OEM referansları 9813852580 ve 1647284680'dir. Motor ve turbo kodu araç üzerinden doğrulanmalıdır.",
+    "keywords": [
+      "9813852580",
+      "1647284680"
+    ],
+    "compatibility": [
+      "Citroen C5 X / C5 Aircross / Grand C4 SpaceTourer",
+      "DS DS7 Crossback / DS4 II",
+      "Peugeot 308 III / 508 / 3008 / 5008 / 308 II / 308 SW II",
+      "Opel Grandland / Grandland X"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "psa-55583414-opel-saab",
+    "title": "Opel Saab PSA ORJINAL 55583414 sıfır turboşarj",
+    "vehicleBrand": "Opel / Saab",
+    "vehicleModel": "Astra, Insignia, Zafira, Corsa, Meriva, Saab 9-3",
+    "engine": "1.3 CDTI / dizel uygulaması — motor kodu teyit edilmeli",
+    "turboBrand": "PSA ORJINAL",
+    "turboCode": "55583414",
+    "shortDescription": "PSA ORJINAL 55583414 turboşarj. Opel ve Saab uygulamaları için OEM kodlu ürün.",
+    "description": "Kaynak ürün kaydında Opel Astra, Insignia, Zafira, Corsa ve Meriva uyumlulukları listelenir; OEM referansları 55583414, 860288, 0860288, 55355617, 5860016, 860552, 95516202 ve 95519825'tir. Kaynak görsel metninde Saab 9-3 de listelendiğinden kesin motor/turbo kodu ile teyit edilmelidir.",
+    "keywords": [
+      "55583414",
+      "860288",
+      "0860288",
+      "55355617",
+      "5860016",
+      "860552",
+      "95516202",
+      "95519825"
+    ],
+    "compatibility": [
+      "Opel Astra / Insignia / Zafira / Corsa / Meriva",
+      "Saab 9-3 — OEM/turbo koduyla teyit gerekli"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "motopower-dct-1000mpw-fiat-ducato-boxer-jumper",
+    "title": "Fiat Ducato Peugeot Boxer Citroen Jumper MOTOPOWER DCT 1000MPW sıfır turboşarj",
+    "vehicleBrand": "Fiat / Peugeot / Citroen / Ford",
+    "vehicleModel": "Ducato, Boxer, Jumper, Transit",
+    "engine": "2.2 JTD / HDi / TDCi 100 PS — tedarikçi açıklamasına göre",
+    "turboBrand": "MOTOPOWER",
+    "turboCode": "DCT 1000MPW",
+    "shortDescription": "MOTOPOWER DCT 1000MPW turboşarj. Ducato/Boxer/Jumper/Transit 2.2 dizel uygulamaları için.",
+    "description": "Kaynak ürün kaydında Peugeot Boxer, Citroen Jumper ve Fiat Ducato uyumlulukları listelenir. Tedarikçi açıklamasında 2006 sonrası Ford Transit dahil 2.2 JTD/HDi/TDCi 100 PS uygulaması belirtilir. OEM referansları 71789727, 9659765280, 375K7, 0375.K7, 1651753280, 71789729, 6U3Q6K682AC, 6U3Q6K682AE, 6U3Q6K682AF, 4913105210, 4913105212 ve 4913105252'dir.",
+    "keywords": [
+      "DCT 1000MPW",
+      "71789727",
+      "9659765280",
+      "375K7",
+      "0375.K7",
+      "1651753280",
+      "71789729",
+      "6U3Q6K682AC",
+      "6U3Q6K682AE",
+      "6U3Q6K682AF",
+      "4913105210",
+      "4913105212",
+      "4913105252"
+    ],
+    "compatibility": [
+      "Peugeot Boxer",
+      "Citroen Jumper",
+      "Fiat Ducato",
+      "Ford Transit — 2.2 dizel 100 PS tedarikçi açıklamasına göre"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "motopower-rn-1001-renault-opel",
+    "title": "Renault Master Opel Movano Vivaro MOTOPOWER RN 1001 sıfır turboşarj",
+    "vehicleBrand": "Renault / Opel / Nissan",
+    "vehicleModel": "Master, Movano, Vivaro",
+    "engine": "2.5 dCi 16V G9U — tedarikçi açıklamasına göre",
+    "turboBrand": "MOTOPOWER",
+    "turboCode": "RN 1001",
+    "shortDescription": "MOTOPOWER RN 1001 turboşarj. Renault Master ve Opel Movano/Vivaro 2.5 dCi uygulamaları için.",
+    "description": "Kaynak ürün kaydında Renault Master, Opel Movano ve Opel Vivaro uyumlulukları listelenir. OEM referansları 1441100QAD, 9112327, 09112327, 93161963, 14411-00QAD, 4404327, 7701473757, 7711134973, 8200036999, 8200715889, 860096, 93184465, R1630014, 4418707, 4432306, 4435315, 4451284, 93195618, 93198523 ve 93198703'tür.",
+    "keywords": [
+      "RN 1001",
+      "1441100QAD",
+      "9112327",
+      "09112327",
+      "93161963",
+      "14411-00QAD",
+      "4404327",
+      "7701473757",
+      "7711134973",
+      "8200036999",
+      "8200715889",
+      "860096",
+      "93184465",
+      "R1630014",
+      "4418707",
+      "4432306",
+      "4435315",
+      "4451284",
+      "93195618",
+      "93198523",
+      "93198703"
+    ],
+    "compatibility": [
+      "Renault Master — 2.5 dCi 16V G9U",
+      "Opel Movano",
+      "Opel Vivaro"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "motopower-hy-1000-hyundai-kia",
+    "title": "Hyundai Kia MOTOPOWER HY 1000 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "i30, Accent, Getz, Ceed, ProCeed, Rio",
+    "engine": "Dizel — motor kodu araç üzerinden teyit edilmeli",
+    "turboBrand": "MOTOPOWER",
+    "turboCode": "HY 1000",
+    "shortDescription": "MOTOPOWER HY 1000 turboşarj. Hyundai ve Kia dizel araç uygulamaları için.",
+    "description": "Kaynak ürün kaydında Hyundai i30, Accent ve Getz; Kia Ceed, ProCeed ve Rio uyumlulukları listelenir. OEM referansları 282012A400, 282112A510A ve 282012A600'dür. Motor ve turbo numarasıyla kesin uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "HY 1000",
+      "282012A400",
+      "282112A510A",
+      "282012A600"
+    ],
+    "compatibility": [
+      "Hyundai i30 / Accent / Getz",
+      "Kia Ceed / ProCeed / Rio"
+    ],
+    "visible": true
   }
 ]
