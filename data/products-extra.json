@@ -4498,5 +4498,63 @@
       "Scania — ağır vasıta/otobüs; motor ve turbo numarası şasiyle teyit edilmeli"
     ],
     "visible": true
+  },
+  {
+    "slug": "maher-39443-vw-skoda",
+    "title": "Volkswagen Passat Skoda Superb Maher 39443 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen / Skoda",
+    "vehicleModel": "Passat, Superb",
+    "engine": "1.6 TDI DCXA / DCZA — tedarikçi açıklamasına göre",
+    "turboBrand": "MAHER",
+    "turboCode": "39443",
+    "shortDescription": "MAHER 39443 turboşarj. Volkswagen Passat ve Skoda Superb 1.6 TDI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Volkswagen Passat ve Skoda Superb uyumlulukları belirtilir. Tedarikçi açıklamasında Golf 7, Audi A3, Passat ve Superb 1.6 TDI DCXA/DCZA motorları yer alır. OEM referansları 04L253020R, 04L253016F, 04L253016FV, 04L253016FV320, 04L253016FX, 04L253016T, 04L253016TV, 04L253016TX, 04L253020RV ve 04L253020RX'tir.",
+    "keywords": [
+      "39443",
+      "4L253020R",
+      "04L253020R",
+      "4L253016F",
+      "04L253016F",
+      "04L253016FV",
+      "04L253016FV320",
+      "04L253016FX",
+      "04L253016T",
+      "04L253016TV",
+      "04L253016TX",
+      "04L253020RV",
+      "04L253020RX",
+      "DCXA",
+      "DCZA"
+    ],
+    "compatibility": [
+      "Volkswagen Passat — 1.6 TDI DCXA/DCZA",
+      "Skoda Superb — 1.6 TDI DCXA/DCZA",
+      "Tedarikçi açıklamasında ayrıca Golf 7 / Audi A3 belirtilir"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "supsan-u012-opel-astra",
+    "title": "Opel Astra SUPSAN U012 sıfır turboşarj",
+    "vehicleBrand": "Opel",
+    "vehicleModel": "Astra H",
+    "engine": "1.3 CDTI — tedarikçi açıklamasına göre",
+    "turboBrand": "SUPSAN",
+    "turboCode": "U012",
+    "shortDescription": "SUPSAN U012 turboşarj. Opel Astra H 1.3 CDTI uygulamaları için.",
+    "description": "Kaynak ürün kaydında Opel Astra uyumluluğu belirtilir. Tedarikçi açıklamasında Astra H 1.3 CDTI uygulaması yer alır. OEM referansları 93169101, 93184183, 55197838, 860081, 860126 ve R1630026'dır.",
+    "keywords": [
+      "U012",
+      "93169101",
+      "93184183",
+      "55197838",
+      "860081",
+      "860126",
+      "R1630026"
+    ],
+    "compatibility": [
+      "Opel Astra H — 1.3 CDTI"
+    ],
+    "visible": true
   }
 ]
