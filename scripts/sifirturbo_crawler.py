@@ -139,6 +139,8 @@ def parse_product(url):
     full = "\n".join(lines)
     product_type = value_after(lines, r"Ürün tipi|Ürün Türü") or ""
     product_code = value_after(lines, r"Stok\s*/\s*ürün kodu|Stok\s*/\s*Kaynak Kodu|Stok kodu|Kaynak Ürün Kodu|Ürün kodu")
+    if product_code.upper().strip().startswith("PT"):
+        return {"_excluded": True}, {"url": url, "title": title, "productCode": product_code, "reason": "Pak Turbo PT-prefixed product code excluded"}
     vehicle = value_after(lines, r"Araç\s*/\s*Uygulama|Uyumlu Uygulama|Uyumlu araç|Araç uygulaması")
     # Motor field must contain technical engine data, never contact or sales text.
     engine = value_after(lines, r"Motor\s*/\s*Güç\s*Bilgisi|Motor bilgisi|Motor kodu|Motor")
@@ -295,7 +297,7 @@ def main():
     ap.add_argument("--workers", type=int, default=12)
     args = ap.parse_args()
     urls, listing_count, sitemap_count, listing_count_products = discover_urls()
-    products, errors = [], []
+    products, errors, excluded = [], [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,args.workers)) as ex:
         futures = {ex.submit(parse_product,u):u for u in urls}
         done = 0
@@ -304,8 +306,12 @@ def main():
             done += 1
             try:
                 p, log = fut.result()
-                products.append(p)
-                log["status"] = "ok"
+                if p.get("_excluded"):
+                    log["status"] = "excluded"
+                    excluded.append(log)
+                else:
+                    products.append(p)
+                    log["status"] = "ok"
             except Exception as e:
                 log = {"sourcePageId":hashlib.sha1(url.encode()).hexdigest()[:12], "status":"error", "error":str(e)[:350]}
                 errors.append(log)
@@ -342,7 +348,7 @@ def main():
         "listingProductUrls": listing_count_products, "uniqueProductUrls": len(urls),
         "detailPagesSucceeded": len(products), "detailPagesFailed": len(errors),
         "deduplicatedProducts": len(dedup), "duplicateRecordsSkipped": len(duplicates),
-        "missingOEMCount": len(missing_oem), "errors": errors, "missingOEM": missing_oem,
+        "missingOEMCount": len(missing_oem), "excludedPakTurboPTCount": len(excluded), "excludedPakTurboPT": excluded, "errors": errors, "missingOEM": missing_oem,
         "note": "Source photos, image URLs, prices, stock levels and sales text were not imported. Descriptions are generated from technical facts."
     }
     Path("data").mkdir(exist_ok=True)
