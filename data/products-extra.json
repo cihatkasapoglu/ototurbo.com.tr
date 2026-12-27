@@ -7192,5 +7192,74 @@
       "DAF 95 XF 380 / 430 — XF 280 M / XE 280 C / XF 315 M / XE 315 C, 01/1997–09/2002"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-213tc17132000-daf",
+    "title": "MAHLE 213 TC 17132 000 Turboşarj – DAF 95 XF / CF 85",
+    "vehicleBrand": "DAF",
+    "vehicleModel": "95 XF 380 / 430 / 480 / 530; CF 85 FAD 85.380",
+    "engine": "XE 280 C / XF 280 M / XE 315 C / XF 315 M / XE 355 C / XF 355 M / XE 390 C / VF 390 M",
+    "turboBrand": "MAHLE",
+    "turboCode": "213 TC 17132 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 213 TC 17132 000 yeni turboşarj referansı olarak listelenmiştir. Katalog uygulamaları: 95 XF 380/430/480/530; CF 85 380. Motor kodları ve varyantlar: XE 280 C / XF 280 M / XE 315 C / XF 315 M / XE 355 C / XF 355 M / XE 390 C / VF 390 M. Üretim dönemi: 1997–2007 ve katalogda devam eden varyantlar. Aynı araç ailesinde birden fazla turbo/alternatif ürün numarası bulunduğundan, sipariş öncesinde mevcut turbo etiketi, motor tipi ve şasi numarasıyla doğrulama yapılmalıdır.",
+    "keywords": [
+      "MAHLE",
+      "213 TC 17132 000",
+      "DAF",
+      "95 XF 380 / 430 / 480 / 530; CF 85 FAD 85.380",
+      "XE 280 C / XF 280 M / XE 315 C / XF 315 M / XE 355 C / XF 355 M / XE 390 C / VF 390 M",
+      "ağır vasıta turbo"
+    ],
+    "compatibility": [
+      "DAF 95 XF 380 / 430 / 480 / 530; CF 85 FAD 85.380 — XE 280 C / XF 280 M / XE 315 C / XF 315 M / XE 355 C / XF 355 M / XE 390 C / VF 390 M (1997–2007 ve katalogda devam eden varyantlar)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-213tc18582000-daf-bova",
+    "title": "MAHLE 213 TC 18582 000 Turboşarj – DAF CF 85 / BOVA MAGIQ",
+    "vehicleBrand": "DAF / BOVA",
+    "vehicleModel": "DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141",
+    "engine": "MX 300 / MX 340",
+    "turboBrand": "MAHLE",
+    "turboCode": "213 TC 18582 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 213 TC 18582 000 yeni turboşarj referansı olarak listelenmiştir. Katalog uygulamaları: DAF CF 85 410/460; BOVA MAGIQ MHD 122/131/139/148; SYNERGY SDD 130/141. Motor kodları ve varyantlar: MX 300 / MX 340. Üretim dönemi: 2006 sonrası katalog uygulamaları. Aynı araç ailesinde birden fazla turbo/alternatif ürün numarası bulunduğundan, sipariş öncesinde mevcut turbo etiketi, motor tipi ve şasi numarasıyla doğrulama yapılmalıdır.",
+    "keywords": [
+      "MAHLE",
+      "213 TC 18582 000",
+      "DAF / BOVA",
+      "DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141",
+      "MX 300 / MX 340",
+      "ağır vasıta turbo"
+    ],
+    "compatibility": [
+      "DAF / BOVA DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141 — MX 300 / MX 340 (2006 sonrası katalog uygulamaları)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-213tc19652000-daf-bova",
+    "title": "MAHLE 213 TC 19652 000 Turboşarj – DAF CF 85 / BOVA MAGIQ",
+    "vehicleBrand": "DAF / BOVA",
+    "vehicleModel": "DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141",
+    "engine": "MX 300 / MX 340",
+    "turboBrand": "MAHLE",
+    "turboCode": "213 TC 19652 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 213 TC 19652 000 yeni turboşarj referansı olarak listelenmiştir. Katalog uygulamaları: DAF CF 85 410/460; BOVA MAGIQ MHD 122/131/139/148; SYNERGY SDD 130/141. Motor kodları ve varyantlar: MX 300 / MX 340. Üretim dönemi: 2006 sonrası katalog uygulamaları. Aynı araç ailesinde birden fazla turbo/alternatif ürün numarası bulunduğundan, sipariş öncesinde mevcut turbo etiketi, motor tipi ve şasi numarasıyla doğrulama yapılmalıdır.",
+    "keywords": [
+      "MAHLE",
+      "213 TC 19652 000",
+      "DAF / BOVA",
+      "DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141",
+      "MX 300 / MX 340",
+      "ağır vasıta turbo"
+    ],
+    "compatibility": [
+      "DAF / BOVA DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141 — MX 300 / MX 340 (2006 sonrası katalog uygulamaları)"
+    ],
+    "visible": true
   }
 ]
