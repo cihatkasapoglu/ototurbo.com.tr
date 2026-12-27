@@ -9231,5 +9231,97 @@
       "Volkswagen Amarok 3.0L V6 dizel 2022+"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-53039881469-ford-f150-35-ecoboost-sol",
+    "title": "Ford F-150 3.5 EcoBoost BorgWarner 53039881469 sol turbo",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "F-150 3.5L EcoBoost",
+    "engine": "3.5L V6 EcoBoost turbo benzinli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039881469",
+    "shortDescription": "2013–2016 Ford F-150 3.5 EcoBoost için BorgWarner sol taraf performans turboşarjı.",
+    "description": "BorgWarner resmi Aftermarket performans kataloğunda 53039881469 sol (LHS) turbo referansı olarak listelenmiştir. 2013–2016 Ford F-150 3.5L EcoBoost uygulaması için stoktan 600 HP üzeri hedeflere uygun yükseltme ürünü olarak tanıtılır. Dövme frezelenmiş kompresör çarkı ve montaj conta kiti belirtilmiştir. Sol taraf turboşarjıdır; sağ taraf ayrı 53039881470 referansıdır. Performans/yol dışı kullanım kısıtları ve araç uyumluluğu sipariş öncesinde kontrol edilmelidir.",
+    "keywords": [
+      "53039881469",
+      "Ford F150",
+      "3.5 EcoBoost",
+      "LHS",
+      "sol turbo"
+    ],
+    "compatibility": [
+      "Ford F-150 3.5L EcoBoost 2013–2016 (sol taraf)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039881470-ford-f150-35-ecoboost-sag",
+    "title": "Ford F-150 3.5 EcoBoost BorgWarner 53039881470 sağ turbo",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "F-150 3.5L EcoBoost",
+    "engine": "3.5L V6 EcoBoost turbo benzinli",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039881470",
+    "shortDescription": "2013–2016 Ford F-150 3.5 EcoBoost için BorgWarner sağ taraf performans turboşarjı.",
+    "description": "BorgWarner resmi Aftermarket performans kataloğunda 53039881470 sağ (RHS) turbo referansı olarak listelenmiştir. 2013–2016 Ford F-150 3.5L EcoBoost uygulaması için stoktan 600 HP üzeri hedeflere uygun yükseltme ürünü olarak tanıtılır. Dövme frezelenmiş kompresör çarkı ve montaj conta kiti belirtilmiştir. Sağ taraf turboşarjıdır; sol taraf ayrı 53039881469 referansıdır. Performans/yol dışı kullanım kısıtları ve araç uyumluluğu sipariş öncesinde kontrol edilmelidir.",
+    "keywords": [
+      "53039881470",
+      "Ford F150",
+      "3.5 EcoBoost",
+      "RHS",
+      "sağ turbo"
+    ],
+    "compatibility": [
+      "Ford F-150 3.5L EcoBoost 2013–2016 (sağ taraf)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-12709772081-gm-duramax-l5p-2017-2019",
+    "title": "Chevrolet GMC 6.6 Duramax L5P BorgWarner 12709772081 sıfır turbo",
+    "vehicleBrand": "Chevrolet / GMC",
+    "vehicleModel": "Silverado HD; Sierra HD 6.6 Duramax L5P",
+    "engine": "6.6L Duramax L5P V8 turbo dizel",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "12709772081",
+    "shortDescription": "2017–2019 GM 6.6L Duramax L5P için BorgWarner SX-R komple performans turboşarjı.",
+    "description": "BorgWarner resmi Aftermarket performans sayfasında 12709772081, 2017–2019 GM 6.6L Duramax L5P uygulaması için listelenmiştir. Ürün yeni turboşarj, elektronik wastegate aktüatörü ve conta kitiyle sunulan SX-R yükseltmesidir. Uygun destekleyici modifikasyonlarla 600 HP üzeri hedeflere yönelik tanıtılır. Bu referans 2017–2019 model yılları içindir; 2020–2023 araçlarda 12709882080 ayrı referansı kullanılır. Araç ve motor koduyla doğrulama gereklidir.",
+    "keywords": [
+      "12709772081",
+      "GM Duramax L5P",
+      "6.6 Duramax",
+      "Silverado HD",
+      "Sierra HD",
+      "2017 2018 2019"
+    ],
+    "compatibility": [
+      "Chevrolet Silverado HD 6.6L Duramax L5P 2017–2019",
+      "GMC Sierra HD 6.6L Duramax L5P 2017–2019"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-12709882080-gm-duramax-l5p-2020-2023",
+    "title": "Chevrolet GMC 6.6 Duramax L5P BorgWarner 12709882080 sıfır turbo",
+    "vehicleBrand": "Chevrolet / GMC",
+    "vehicleModel": "Silverado HD; Sierra HD 6.6 Duramax L5P",
+    "engine": "6.6L Duramax L5P V8 turbo dizel",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "12709882080",
+    "shortDescription": "2020–2023 GM 6.6L Duramax L5P için BorgWarner SX-R komple performans turboşarjı.",
+    "description": "BorgWarner resmi Aftermarket performans sayfasında 12709882080, 2020–2023 GM 6.6L Duramax L5P uygulaması için listelenmiştir. Ürün yeni turboşarj, elektronik wastegate aktüatörü ve conta kitiyle sunulan SX-R yükseltmesidir. Uygun destekleyici modifikasyonlarla 600 HP üzeri hedeflere yönelik tanıtılır. Bu referans 2020–2023 model yılları içindir; 2017–2019 araçlarda 12709772081 ayrı referansı kullanılır. Araç ve motor koduyla doğrulama gereklidir.",
+    "keywords": [
+      "12709882080",
+      "GM Duramax L5P",
+      "6.6 Duramax",
+      "Silverado HD",
+      "Sierra HD",
+      "2020 2021 2022 2023"
+    ],
+    "compatibility": [
+      "Chevrolet Silverado HD 6.6L Duramax L5P 2020–2023",
+      "GMC Sierra HD 6.6L Duramax L5P 2020–2023"
+    ],
+    "visible": true
   }
 ]
