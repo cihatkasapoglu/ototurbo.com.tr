@@ -5807,5 +5807,293 @@
       "Toyota C-HR NGX-50 1.2L 2017–2023"
     ],
     "visible": true
+  },
+  {
+    "slug": "j-rone-tuc060-audi-a4-a5-a6-q5",
+    "title": "Audi A4 A5 A6 Q5 JRONE TUC060 sıfır turboşarj",
+    "vehicleBrand": "Audi",
+    "vehicleModel": "A4, A5, A6, Q5",
+    "engine": "CNDB / CNDC",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC060",
+    "shortDescription": "JRONE TUC060 turboşarj. Audi A4, A5, A6 ve Q5 uygulamaları için.",
+    "description": "JRONE TUC060 komple turboşarj. Ürün bülteninde Audi A4, A5, A6 ve Q5 modellerinin 2008–2015 aralığındaki CNDB/CNDC motor uygulamaları için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo üzerindeki referans numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC060",
+      "JRONE",
+      "Audi A4 turbo",
+      "Audi A5 turbo",
+      "Audi A6 turbo",
+      "Audi Q5 turbo",
+      "CNDB",
+      "CNDC"
+    ],
+    "compatibility": [
+      "Audi A4 — CNDB/CNDC, 2008–2015",
+      "Audi A5 — CNDB/CNDC, 2008–2015",
+      "Audi A6 — CNDB/CNDC, 2008–2015",
+      "Audi Q5 — CNDB/CNDC, 2008–2015"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc070-mercedes-gla-a-cla",
+    "title": "Mercedes GLA250 A250 CLA250 JRONE TUC070 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "GLA250 X156, A250 W176, CLA250 C117",
+    "engine": "",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC070",
+    "shortDescription": "JRONE TUC070 turboşarj. Mercedes GLA250, A250 ve CLA250 uygulamaları için.",
+    "description": "JRONE TUC070 komple turboşarj. Ürün bülteninde Mercedes-Benz GLA250 X156, A250 W176 ve CLA250 C117 uygulamaları için listelenir. Motor kodu ve mevcut turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "TUC070",
+      "JRONE",
+      "Mercedes GLA250 turbo",
+      "Mercedes A250 turbo",
+      "Mercedes CLA250 turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz GLA250 X156 — araç ve turbo referansı doğrulanarak",
+      "Mercedes-Benz A250 W176 — araç ve turbo referansı doğrulanarak",
+      "Mercedes-Benz CLA250 C117 — araç ve turbo referansı doğrulanarak"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc071-mercedes-sprinter-w906",
+    "title": "Mercedes Sprinter W906 JRONE TUC071 sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter W906 316CDI, Sprinter W906 313CDI",
+    "engine": "",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC071",
+    "shortDescription": "JRONE TUC071 turboşarj. Mercedes Sprinter W906 316CDI ve 313CDI uygulamaları için.",
+    "description": "JRONE TUC071 komple turboşarj. Ürün bülteninde Mercedes Sprinter W906 316CDI (2009–2018) ve W906 313CDI (2010–2018) uygulamaları için listelenir. Motor kodu ve mevcut turbo referansı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC071",
+      "JRONE",
+      "Mercedes Sprinter W906 turbo",
+      "316CDI turbo",
+      "313CDI turbo"
+    ],
+    "compatibility": [
+      "Mercedes Sprinter W906 316CDI — 2009–2018",
+      "Mercedes Sprinter W906 313CDI — 2010–2018"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc085-honda-crv-civic",
+    "title": "Honda CR-V Civic 1.5 JRONE TUC085 sıfır turboşarj",
+    "vehicleBrand": "Honda",
+    "vehicleModel": "CR-V RW, Civic FC/FK",
+    "engine": "1.5L",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC085",
+    "shortDescription": "JRONE TUC085 turboşarj. Honda CR-V ve Civic 1.5L uygulamaları için.",
+    "description": "JRONE TUC085 komple turboşarj. Ürün bülteninde Honda CR-V RW 1.5L (2017–2023) ve Civic FC/FK 1.5L (2017–2021) uygulamaları için listelenir. Araç yılı, motor kodu ve mevcut turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "TUC085",
+      "JRONE",
+      "Honda CR-V turbo",
+      "Honda Civic turbo",
+      "1.5L"
+    ],
+    "compatibility": [
+      "Honda CR-V RW 1.5L — 2017–2023",
+      "Honda Civic FC/FK 1.5L — 2017–2021"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc081-vw-19-td",
+    "title": "Volkswagen Golf Caddy Jetta Passat 1.9 TDI JRONE TUC081 sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Golf, Caddy, Jetta, Passat",
+    "engine": "1.9L TD",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC081",
+    "shortDescription": "JRONE TUC081 turboşarj. Volkswagen 1.9L turbo dizel uygulamaları için.",
+    "description": "JRONE TUC081 komple turboşarj. Ürün bülteninde Volkswagen Golf, Caddy, Jetta ve Passat 1.9L turbo dizel uygulamaları (2005–2010) için listelenir. Motor kodu ve mevcut turbo üzerindeki referans numarası sipariş öncesinde kontrol edilmelidir.",
+    "keywords": [
+      "TUC081",
+      "JRONE",
+      "Volkswagen Golf turbo",
+      "VW Caddy turbo",
+      "VW Jetta turbo",
+      "VW Passat turbo",
+      "1.9 TDI"
+    ],
+    "compatibility": [
+      "Volkswagen Golf 1.9L TD — 2005–2010",
+      "Volkswagen Caddy 1.9L TD — 2005–2010",
+      "Volkswagen Jetta 1.9L TD — 2005–2010",
+      "Volkswagen Passat 1.9L TD — 2005–2010"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc094-hyundai-veloster-kia-proceed",
+    "title": "Hyundai Veloster Kia ProCeed JRONE TUC094 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Veloster, ProCeed JD",
+    "engine": "1.6L",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC094",
+    "shortDescription": "JRONE TUC094 turboşarj. Hyundai Veloster ve Kia ProCeed JD 1.6L uygulamaları için.",
+    "description": "JRONE TUC094 komple turboşarj. Ürün bülteninde Hyundai Veloster 1.6L (2012–2019) ve Kia ProCeed JD 1.6L (2014–2016) uygulamaları için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "TUC094",
+      "JRONE",
+      "Hyundai Veloster turbo",
+      "Kia ProCeed turbo",
+      "1.6L"
+    ],
+    "compatibility": [
+      "Hyundai Veloster 1.6L — 2012–2019",
+      "Kia ProCeed JD 1.6L — 2014–2016"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc063-kia-sorento-hyundai-santa-fe",
+    "title": "Kia Sorento Hyundai Santa Fe 2.2 CRDi JRONE TUC063 sıfır turboşarj",
+    "vehicleBrand": "Kia / Hyundai",
+    "vehicleModel": "Sorento XM, Santa Fe DM / CM",
+    "engine": "2.2L D4HB",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC063",
+    "shortDescription": "JRONE TUC063 turboşarj. Kia Sorento ve Hyundai Santa Fe 2.2 CRDi uygulamaları için.",
+    "description": "JRONE TUC063 komple turboşarj. Ürün kataloğunda Kia Sorento XM 2.2L ve Hyundai Santa Fe DM/CM 2.2L D4HB motor uygulamaları (2009–2015) için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo referansı karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC063",
+      "JRONE",
+      "Kia Sorento turbo",
+      "Hyundai Santa Fe turbo",
+      "D4HB"
+    ],
+    "compatibility": [
+      "Kia Sorento XM 2.2L D4HB — 2009–2015",
+      "Hyundai Santa Fe DM 2.2L D4HB — 2009–2015",
+      "Hyundai Santa Fe CM 2.2L D4HB — 2009–2015"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc066-toyota-hilux-24",
+    "title": "Toyota Hilux 2.4 D-4D JRONE TUC066 sıfır turboşarj",
+    "vehicleBrand": "Toyota",
+    "vehicleModel": "Hilux GUN122, GUN125, GUN135",
+    "engine": "2.4L 2GD-FTV",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC066",
+    "shortDescription": "JRONE TUC066 turboşarj. Toyota Hilux 2.4L uygulamaları için.",
+    "description": "JRONE TUC066 komple turboşarj. Ürün bülteninde Toyota Hilux GUN122/GUN125/GUN135 2.4L 2GD-FTV motor uygulamaları (2015 ve sonrası) için listelenir. Araç şasi kodu, motor kodu ve mevcut turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "TUC066",
+      "JRONE",
+      "Toyota Hilux turbo",
+      "2GD-FTV",
+      "GUN122",
+      "GUN125",
+      "GUN135"
+    ],
+    "compatibility": [
+      "Toyota Hilux GUN122 2.4L 2GD-FTV — 2015 ve sonrası",
+      "Toyota Hilux GUN125 2.4L 2GD-FTV — 2015 ve sonrası",
+      "Toyota Hilux GUN135 2.4L 2GD-FTV — 2015 ve sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc061-hyundai-i30-fd",
+    "title": "Hyundai i30 FD 1.6 CRDi JRONE TUC061 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "i30 FD",
+    "engine": "1.6L D4FB",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC061",
+    "shortDescription": "JRONE TUC061 turboşarj. Hyundai i30 FD 1.6 CRDi uygulaması için.",
+    "description": "JRONE TUC061 komple turboşarj. Ürün kataloğunda Hyundai i30 FD 1.6L D4FB motor uygulaması (2007–2013) için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo referans numarası kontrol edilmelidir.",
+    "keywords": [
+      "TUC061",
+      "JRONE",
+      "Hyundai i30 turbo",
+      "D4FB",
+      "1.6 CRDi"
+    ],
+    "compatibility": [
+      "Hyundai i30 FD 1.6L D4FB — 2007–2013"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc062-hyundai-ix35-kia-sportage",
+    "title": "Hyundai ix35 Kia Sportage 2.0 CRDi JRONE TUC062 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "ix35, Sportage",
+    "engine": "2.0L D4HA",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC062",
+    "shortDescription": "JRONE TUC062 turboşarj. Hyundai ix35 ve Kia Sportage 2.0L uygulamaları için.",
+    "description": "JRONE TUC062 komple turboşarj. Ürün kataloğunda Hyundai ix35 2.0L D4HA (2010–2015) ve Kia Sportage 2.0L D4HA (2010–2016) uygulamaları için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo üzerindeki numara teyit edilmelidir.",
+    "keywords": [
+      "TUC062",
+      "JRONE",
+      "Hyundai ix35 turbo",
+      "Kia Sportage turbo",
+      "D4HA"
+    ],
+    "compatibility": [
+      "Hyundai ix35 2.0L D4HA — 2010–2015",
+      "Kia Sportage 2.0L D4HA — 2010–2016"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc059-isuzu-dmax-mux-30",
+    "title": "Isuzu D-Max MU-X 3.0 JRONE TUC059 sıfır turboşarj",
+    "vehicleBrand": "Isuzu",
+    "vehicleModel": "D-Max, MU-X",
+    "engine": "3.0L",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC059",
+    "shortDescription": "JRONE TUC059 turboşarj. Isuzu D-Max ve MU-X 3.0L uygulamaları için.",
+    "description": "JRONE TUC059 komple turboşarj. Ürün kataloğunda Isuzu D-Max 3.0L ve MU-X 3.0L uygulamaları (2016–2020) için listelenir. Motor kodu ve mevcut turbo referansı katalog bilgisiyle ayrıca karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC059",
+      "JRONE",
+      "Isuzu D-Max turbo",
+      "Isuzu MU-X turbo",
+      "3.0L"
+    ],
+    "compatibility": [
+      "Isuzu D-Max 3.0L — 2016–2020",
+      "Isuzu MU-X 3.0L — 2016–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc065-subaru-forester-sj",
+    "title": "Subaru Forester SJ 2.0 JRONE TUC065 sıfır turboşarj",
+    "vehicleBrand": "Subaru",
+    "vehicleModel": "Forester SJ",
+    "engine": "2.0L FA20",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC065",
+    "shortDescription": "JRONE TUC065 turboşarj. Subaru Forester SJ 2.0L uygulaması için.",
+    "description": "JRONE TUC065 komple turboşarj. Ürün kataloğunda Subaru Forester SJ 2.0L FA20 motor uygulaması (2012–2018) için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo numarası mutlaka karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC065",
+      "JRONE",
+      "Subaru Forester turbo",
+      "FA20",
+      "2.0L"
+    ],
+    "compatibility": [
+      "Subaru Forester SJ 2.0L FA20 — 2012–2018"
+    ],
+    "visible": true
   }
 ]
