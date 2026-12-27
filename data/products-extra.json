@@ -5545,5 +5545,135 @@
       "Renault Master II"
     ],
     "visible": true
+  },
+  {
+    "slug": "bsg-25-100-003-fiat-opel-lancia",
+    "title": "Fiat Opel Lancia BSG 25-100-003 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel / Lancia",
+    "vehicleModel": "Palio, 500, Punto, Fiorino, Qubo, Panda, Doblo, Corsa D, Idea, Siena, Musa, Ypsilon",
+    "engine": "1.3 Multijet / 1.3 CDTI — DPF durumu ve motor kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-003",
+    "shortDescription": "BSG 25-100-003 turboşarj. Fiat, Opel ve Lancia 1.3 dizel uygulamaları için.",
+    "description": "BSG 25-100-003 tek kademeli turboşarj. Kaynak kayıtlarda Fiat Palio, 500, Punto, Fiorino, Qubo, Panda, Doblo, Idea, Siena ve Grande Punto; Opel Corsa D; Lancia Musa ve Ypsilon uygulamaları belirtilir. OEM referansları 73501343, 71724166, 1539469, 9S516K682BA, 5860030 ve 93191993'tür. Kaynak teknik açıklamasında DPF'siz araç kısıtı yer alır. Sipariş öncesinde turbo numarası, motor ve DPF donanımı teyit edilmelidir.",
+    "keywords": [
+      "25-100-003",
+      "73501343",
+      "71724166",
+      "1539469",
+      "9S516K682BA",
+      "5860030",
+      "93191993"
+    ],
+    "compatibility": [
+      "Fiat Palio",
+      "Fiat 500",
+      "Fiat Punto",
+      "Fiat Fiorino",
+      "Fiat Qubo",
+      "Fiat Panda",
+      "Fiat Doblo",
+      "Fiat Idea",
+      "Fiat Siena",
+      "Opel Corsa D",
+      "Lancia Musa",
+      "Lancia Ypsilon"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-007-citroen-peugeot-ford",
+    "title": "Citroen Peugeot Ford BSG 25-100-007 sıfır turboşarj",
+    "vehicleBrand": "Citroen / Peugeot / Ford",
+    "vehicleModel": "Jumper, Boxer, Transit",
+    "engine": "2.2 HDi / TDCi — Euro 5, motor varyantı teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-007",
+    "shortDescription": "BSG 25-100-007 elektronik turboşarj. Citroen Jumper ve Peugeot Boxer uygulamaları için.",
+    "description": "BSG 25-100-007 elektronik egzoz turboşarjı. Kaynak kayıtlarda Citroen Jumper ve Peugeot Boxer 2.2 HDi; bazı katalog kayıtlarında Ford Transit 2.2 TDCi Euro 5 uygulamaları listelenir. OEM referansları 9802446680, 9676934380, CU3Q6K682AB, CU3Q6K682BA, CU3Q6K682BB ve CU3Q6K682BC'dir. Elektronik aktüatör ve motor varyantı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-007",
+      "9802446680",
+      "9676934380",
+      "CU3Q6K682AB",
+      "CU3Q6K682BA",
+      "CU3Q6K682BB",
+      "CU3Q6K682BC"
+    ],
+    "compatibility": [
+      "Citroen Jumper 2.2 HDi",
+      "Peugeot Boxer 2.2 HDi",
+      "Ford Transit 2.2 TDCi"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-015-fiat-abarth",
+    "title": "Fiat Abarth BSG 25-100-015 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Abarth",
+    "vehicleModel": "500, Grande Punto, Bravo II",
+    "engine": "1.4 benzinli — 2008 ve sonrası uygulamalar, motor kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-015",
+    "shortDescription": "BSG 25-100-015 turboşarj. Fiat 500, Grande Punto ve Bravo II 1.4 uygulamaları için.",
+    "description": "BSG 25-100-015 benzinli turboşarj. Kaynak ürün kayıtlarında Fiat 500, Grande Punto ve Bravo II 1.4 uygulamaları belirtilir. OEM referansı 46340107'dir. Abarth Grande Punto uygulaması da katalogda listelenmektedir. Motor kodu, güç ve turbo numarası sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-015",
+      "46340107"
+    ],
+    "compatibility": [
+      "Fiat 500 1.4",
+      "Fiat Grande Punto 1.4",
+      "Fiat Bravo II 1.4",
+      "Abarth Grande Punto"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-017-fiat-twinair",
+    "title": "Fiat BSG 25-100-017 sıfır turboşarj",
+    "vehicleBrand": "Fiat",
+    "vehicleModel": "500, Panda, Punto",
+    "engine": "0.9 TwinAir benzinli — 2009 ve sonrası, motor kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-017",
+    "shortDescription": "BSG 25-100-017 turboşarj. Fiat 500, Panda ve Punto 0.9 TwinAir uygulamaları için.",
+    "description": "BSG 25-100-017 benzinli egzoz turboşarjı. Kaynak ürün kayıtlarında Fiat 500, Panda ve Punto 0.9 TwinAir uygulamaları belirtilir. OEM referansları 55240093 ve 55243431'dir. Araç motor kodu, turbo referansı ve üretim yılı sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "25-100-017",
+      "55240093",
+      "55243431"
+    ],
+    "compatibility": [
+      "Fiat 500 0.9 TwinAir",
+      "Fiat Panda 0.9 TwinAir",
+      "Fiat Punto 0.9 TwinAir"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "bsg-25-100-019-fiat-opel",
+    "title": "Fiat Opel BSG 25-100-019 sıfır turboşarj",
+    "vehicleBrand": "Fiat / Opel",
+    "vehicleModel": "Ducato, Doblo II, Sedici, Combo D",
+    "engine": "2.0 Multijet / 2.0 CDTI — 116–135 HP varyantları, motor kodu teyit edilmeli",
+    "turboBrand": "BSG",
+    "turboCode": "25-100-019",
+    "shortDescription": "BSG 25-100-019 değişken geometrili turboşarj. Fiat Ducato, Doblo ve Opel Combo uygulamaları için.",
+    "description": "BSG 25-100-019 değişken geometrili (VTG) egzoz turboşarjı. Kaynak kataloglarda Fiat Ducato 250, Doblo II ve Sedici; Opel Combo D uygulamaları belirtilir. 2.0 Multijet / 2.0 CDTI motorlarda 116–135 HP aralığı listelenir. OEM referansları 55225012, 55229865, 860326 ve 860495'tir. Motor kodu, aktüatör ve turbo numarası sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "25-100-019",
+      "55225012",
+      "55229865",
+      "860326",
+      "860495"
+    ],
+    "compatibility": [
+      "Fiat Ducato 250 2.0 Multijet",
+      "Fiat Doblo II 2.0 Multijet",
+      "Fiat Sedici 2.0 D",
+      "Opel Combo D 2.0 CDTI"
+    ],
+    "visible": true
   }
 ]
