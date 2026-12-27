@@ -6095,5 +6095,180 @@
       "Subaru Forester SJ 2.0L FA20 — 2012–2018"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-18619-000-mercedes-benz-om",
+    "title": "Mercedes-Benz OM 902 OM 906 OM 909 OM 926 MAHLE 001 TC 18619 000 turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "OM 902, OM 906, OM 909, OM 926",
+    "engine": "Ağır vasıta dizel motorları",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 18619 000",
+    "shortDescription": "MAHLE 001 TC 18619 000 sıfır turboşarj. Mercedes-Benz OM 902, OM 906, OM 909 ve OM 926 motorları için.",
+    "description": "MAHLE 001 TC 18619 000 turboşarj. MAHLE'nin 2026 ürün bilgisinde 001 TC 15055 000 ve 001 TC 18031 000 modellerinin yerine geçen yeni ürün olarak açıklanır. Mercedes-Benz OM 902, OM 906, OM 909 ve OM 926 uygulamalarına uyumludur. OE karşılaştırma numaraları A9060964699, A9060969399 ve A9060969899 olarak belirtilmiştir. Sipariş öncesinde mevcut turbo referansı ve motor uygulaması teyit edilmelidir.",
+    "keywords": [
+      "MAHLE 001 TC 18619 000",
+      "Mercedes OM 902 turbo",
+      "OM 906 turbo",
+      "OM 909 turbo",
+      "OM 926 turbo",
+      "A9060964699",
+      "A9060969399",
+      "A9060969899"
+    ],
+    "compatibility": [
+      "Mercedes-Benz OM 902 — araç/turbo referansı doğrulanarak",
+      "Mercedes-Benz OM 906 — araç/turbo referansı doğrulanarak",
+      "Mercedes-Benz OM 909 — araç/turbo referansı doğrulanarak",
+      "Mercedes-Benz OM 926 — araç/turbo referansı doğrulanarak"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-19861-000-mercedes-actros-mp4-mp5",
+    "title": "Mercedes-Benz Actros MP4 MP5 MAHLE 001 TC 19861 000 turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Actros MP4, Actros MP5",
+    "engine": "Ağır vasıta dizel",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 19861 000",
+    "shortDescription": "MAHLE 001 TC 19861 000 turboşarj. Mercedes-Benz yeni Actros MP4/MP5 uygulamaları için.",
+    "description": "MAHLE 001 TC 19861 000 turboşarj. MAHLE'nin Mercedes-Benz Actros MP4/MP5 Euro 6 ürün karşılaştırma dokümanında listelenmiştir. Belirtilen OE karşılaştırma numaraları A4710962999, A4710963899, A4710964799, A4710965599 ve A4710967199'dur. Turboşarj üretici karşılaştırma numarası BorgWarner 13879980101 olarak verilir. Sipariş öncesinde şasi, motor ve mevcut turbo numarası kontrol edilmelidir.",
+    "keywords": [
+      "MAHLE 001 TC 19861 000",
+      "Mercedes Actros MP4 turbo",
+      "Actros MP5 turbo",
+      "A4710962999",
+      "A4710963899",
+      "13879980101"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Actros MP4 — Euro 6, OE referansı karşılaştırılarak",
+      "Mercedes-Benz Actros MP5 — Euro 6, OE referansı karşılaştırılarak"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-19983-000-mercedes-actros-mp4-mp5",
+    "title": "Mercedes-Benz Actros MP4 MP5 MAHLE 001 TC 19983 000 turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Actros MP4, Actros MP5",
+    "engine": "Ağır vasıta dizel",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 19983 000",
+    "shortDescription": "MAHLE 001 TC 19983 000 turboşarj. Mercedes-Benz Actros MP4/MP5 uygulamaları için.",
+    "description": "MAHLE 001 TC 19983 000 turboşarj. MAHLE'nin Mercedes-Benz Actros MP4/MP5 Euro 6 ürün karşılaştırma dokümanında listelenmiştir. Belirtilen OE karşılaştırma numaraları A4700960899, A4700961599 ve A4700961899'dur. Turboşarj üretici karşılaştırma numarası BorgWarner 13839980040 olarak verilir. Sipariş öncesinde şasi, motor ve mevcut turbo numarası kontrol edilmelidir.",
+    "keywords": [
+      "MAHLE 001 TC 19983 000",
+      "Mercedes Actros MP4 turbo",
+      "Actros MP5 turbo",
+      "A4700960899",
+      "A4700961599",
+      "13839980040"
+    ],
+    "compatibility": [
+      "Mercedes-Benz Actros MP4 — Euro 6, OE referansı karşılaştırılarak",
+      "Mercedes-Benz Actros MP5 — Euro 6, OE referansı karşılaştırılarak"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-001-tc-18275-000-kamaz-om457",
+    "title": "KAMAZ 65209 65208 65207 65206 5490 MAHLE 001 TC 18275 000 turboşarj",
+    "vehicleBrand": "KAMAZ",
+    "vehicleModel": "65209, 65208, 65207, 65206, 5490",
+    "engine": "OM 457 — 295 kW / 401 HP, 315 kW / 428 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "001 TC 18275 000",
+    "shortDescription": "MAHLE 001 TC 18275 000 turboşarj. KAMAZ OM 457 ağır vasıta motorları için.",
+    "description": "MAHLE 001 TC 18275 000 turboşarj. MAHLE turboşarj kataloğunda KAMAZ 65209, 65208, 65207, 65206 ve 5490 araçları; OM 457 motor ve 295 kW/401 HP ile 315 kW/428 HP güç seçenekleri için listelenir. Sipariş öncesinde araç tipi, motor ve mevcut turbo referansı teyit edilmelidir.",
+    "keywords": [
+      "MAHLE 001 TC 18275 000",
+      "KAMAZ OM 457 turbo",
+      "KAMAZ 65209 turbo",
+      "KAMAZ 65208 turbo",
+      "KAMAZ 65207 turbo",
+      "KAMAZ 65206 turbo",
+      "KAMAZ 5490 turbo"
+    ],
+    "compatibility": [
+      "KAMAZ 65209 — OM 457",
+      "KAMAZ 65208 — OM 457",
+      "KAMAZ 65207 — OM 457",
+      "KAMAZ 65206 — OM 457",
+      "KAMAZ 5490 — OM 457"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-008-tc-17392-000-iveco-trakker",
+    "title": "Iveco Trakker AD AT 380T38 420 MAHLE 008 TC 17392 000 turboşarj",
+    "vehicleBrand": "Iveco",
+    "vehicleModel": "Trakker I AD 380T38, AT 380T38, AT 720T42 T",
+    "engine": "F3BE0681G, F3BE0681V",
+    "turboBrand": "MAHLE",
+    "turboCode": "008 TC 17392 000",
+    "shortDescription": "MAHLE 008 TC 17392 000 turboşarj. Iveco Trakker ağır vasıta uygulamaları için.",
+    "description": "MAHLE 008 TC 17392 000 turboşarj. MAHLE turboşarj kataloğunda Iveco Trakker I AD 380T38/AT 380T38 ve AT 720T42 T modelleri, F3BE0681G/F3BE0681V motor kodları için listelenir. Katalogda belirtilen üretim dönemleri ilgili modele göre 09/2004–12/2012 ve 04/2006–12/2012 aralığındadır. Sipariş öncesinde motor kodu ve mevcut turbo numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "MAHLE 008 TC 17392 000",
+      "Iveco Trakker turbo",
+      "F3BE0681G",
+      "F3BE0681V",
+      "AD 380T38",
+      "AT 720T42"
+    ],
+    "compatibility": [
+      "Iveco Trakker I AD 380T38 — F3BE0681G, 09/2004–12/2012",
+      "Iveco Trakker I AT 380T38 — F3BE0681G, 09/2004–12/2012",
+      "Iveco Trakker I AT 720T42 T — F3BE0681V, 04/2006–12/2012"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228-tc-14853-000-man-l2000-el-em-hocl",
+    "title": "MAN L2000 EL EM HOCL MAHLE 228 TC 14853 000 turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "L2000, EL, EM, HOCL",
+    "engine": "D 0826 LFL03, D 0826 LUH03/LUH05/LUH12, D 0826 LOH15",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 14853 000",
+    "shortDescription": "MAHLE 228 TC 14853 000 turboşarj. MAN otobüs ve kamyon uygulamaları için.",
+    "description": "MAHLE 228 TC 14853 000 turboşarj. MAHLE kataloğunda MAN L2000 8.220/10.220, EL 202/222, EM 222/223 ve HOCL 12.220/13.220/14.220/18.220 araç uygulamaları için listelenir. Katalogda D 0826 LFL03, LUH03, LUH04, LUH05, LUH12, LOH15 ve LOH17 motor tanımları yer alır. Sipariş öncesinde araç ve motor kodu mevcut turbo numarasıyla karşılaştırılmalıdır.",
+    "keywords": [
+      "MAHLE 228 TC 14853 000",
+      "MAN L2000 turbo",
+      "MAN EL turbo",
+      "MAN EM turbo",
+      "MAN HOCL turbo",
+      "D0826 turbo"
+    ],
+    "compatibility": [
+      "MAN L2000 8.220 / 10.220 — D 0826 LFL03",
+      "MAN EL 202/222 — D 0826 LUH03/LUH05/LUH12",
+      "MAN EM 222/223 — D 0826 LOH15/LUH12",
+      "MAN HOCL 12.220 / 13.220 / 14.220 / 18.220 — D 0826 serisi"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228-tc-19273-000-man-hocl-14290",
+    "title": "MAN HOCL 14.290 MAHLE 228 TC 19273 000 turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "HOCL 14.290",
+    "engine": "D 0836 LFL 61",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 19273 000",
+    "shortDescription": "MAHLE 228 TC 19273 000 turboşarj. MAN HOCL 14.290 uygulaması için.",
+    "description": "MAHLE 228 TC 19273 000 turboşarj. MAHLE turboşarj kataloğunda MAN HOCL 14.290 modeli, D 0836 LFL 61 motor ve 05/2007 sonrası uygulama dönemi için listelenir. Sipariş öncesinde motor kodu ve mevcut turbo referansı teyit edilmelidir.",
+    "keywords": [
+      "MAHLE 228 TC 19273 000",
+      "MAN HOCL 14.290 turbo",
+      "D0836 LFL61 turbo"
+    ],
+    "compatibility": [
+      "MAN HOCL 14.290 — D 0836 LFL 61, 05/2007 ve sonrası"
+    ],
+    "visible": true
   }
 ]
