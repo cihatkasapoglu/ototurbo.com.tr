@@ -8871,5 +8871,140 @@
       "D13 Euro 6"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-g25-585-934076-5001s",
+    "title": "Garrett G25-585 934076-5001S G-Series II performans turboşarj",
+    "vehicleBrand": "Universal / Performans",
+    "vehicleModel": "G25-585",
+    "engine": "1.4–3.0 L motor hacmi; 300–585 HP",
+    "turboBrand": "GARRETT",
+    "turboCode": "934076-5001S",
+    "shortDescription": "Garrett G25-585 G-Series II. 300–585 HP; 1.4–3.0 L. Standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj.",
+    "description": "Garrett G-Series II G25-585 standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj. 300–585 HP güç aralığı ve 1.4–3.0 L motor hacmi için tasarlanmıştır. Kompresör 48 mm indüser, türbin çıkışı 49 mm. Evrensel performans ürünüdür; doğrudan araç uyumluluğu değildir. Montaj, manifold/türbin gövdesi eşleşmesi ve ECU kalibrasyonu uygulamaya göre yapılmalıdır. Teknik referans: 48 mm kompresör indüseri / 49 mm türbin çıkışı. Garrett G-Series II ürün kılavuzundaki ürün kodu ve teknik özelliklere göre kaydedilmiştir. Reverse rotation, farklı A/R gövde ve aktüatör konfigürasyonları ayrı ürün kodlarına sahiptir; bu kayıt yalnızca belirtilen standart dönüş varyantıdır.",
+    "keywords": [
+      "934076-5001S",
+      "G25-585",
+      "Garrett",
+      "G-Series II",
+      "performans turbo",
+      "universal turbo",
+      "300–585 HP",
+      "1.4–3.0 L"
+    ],
+    "compatibility": [
+      "Universal performans uygulaması",
+      "G25-585",
+      "1.4–3.0 L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-g25-700-934076-5004s",
+    "title": "Garrett G25-700 934076-5004S G-Series II performans turboşarj",
+    "vehicleBrand": "Universal / Performans",
+    "vehicleModel": "G25-700",
+    "engine": "1.4–3.0 L motor hacmi; 350–700 HP",
+    "turboBrand": "GARRETT",
+    "turboCode": "934076-5004S",
+    "shortDescription": "Garrett G25-700 G-Series II. 350–700 HP; 1.4–3.0 L. Standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj.",
+    "description": "Garrett G-Series II G25-700 standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj. 350–700 HP güç aralığı ve 1.4–3.0 L motor hacmi için tasarlanmıştır. Kompresör indüser 54 mm, türbin çıkışı 49 mm. Evrensel performans ürünüdür; araca özel bolt-on uyumluluk iddiası yoktur. Montaj ve ECU kalibrasyonu projeye göre gereklidir. Teknik referans: 54 mm kompresör indüseri / 49 mm türbin çıkışı. Garrett G-Series II ürün kılavuzundaki ürün kodu ve teknik özelliklere göre kaydedilmiştir. Reverse rotation, farklı A/R gövde ve aktüatör konfigürasyonları ayrı ürün kodlarına sahiptir; bu kayıt yalnızca belirtilen standart dönüş varyantıdır.",
+    "keywords": [
+      "934076-5004S",
+      "G25-700",
+      "Garrett",
+      "G-Series II",
+      "performans turbo",
+      "universal turbo",
+      "350–700 HP",
+      "1.4–3.0 L"
+    ],
+    "compatibility": [
+      "Universal performans uygulaması",
+      "G25-700",
+      "1.4–3.0 L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-g30-725-934118-5001s",
+    "title": "Garrett G30-725 934118-5001S G-Series II performans turboşarj",
+    "vehicleBrand": "Universal / Performans",
+    "vehicleModel": "G30-725",
+    "engine": "2.0–3.5 L motor hacmi; 350–725 HP",
+    "turboBrand": "GARRETT",
+    "turboCode": "934118-5001S",
+    "shortDescription": "Garrett G30-725 G-Series II. 350–725 HP; 2.0–3.5 L. Standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj.",
+    "description": "Garrett G-Series II G30-725 standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj. 350–725 HP güç aralığı ve 2.0–3.5 L motor hacmi için tasarlanmıştır. Kompresör indüser 54 mm, türbin çıkışı 55 mm. Evrensel performans ürünüdür; doğrudan araç uyumluluğu değildir. Montaj, bağlantı ve ECU kalibrasyonu uygulamaya göre yapılmalıdır. Teknik referans: 54 mm kompresör indüseri / 55 mm türbin çıkışı. Garrett G-Series II ürün kılavuzundaki ürün kodu ve teknik özelliklere göre kaydedilmiştir. Reverse rotation, farklı A/R gövde ve aktüatör konfigürasyonları ayrı ürün kodlarına sahiptir; bu kayıt yalnızca belirtilen standart dönüş varyantıdır.",
+    "keywords": [
+      "934118-5001S",
+      "G30-725",
+      "Garrett",
+      "G-Series II",
+      "performans turbo",
+      "universal turbo",
+      "350–725 HP",
+      "2.0–3.5 L"
+    ],
+    "compatibility": [
+      "Universal performans uygulaması",
+      "G30-725",
+      "2.0–3.5 L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-g30-825-934118-5003s",
+    "title": "Garrett G30-825 934118-5003S G-Series II performans turboşarj",
+    "vehicleBrand": "Universal / Performans",
+    "vehicleModel": "G30-825",
+    "engine": "2.0–3.5 L motor hacmi; 475–825 HP",
+    "turboBrand": "GARRETT",
+    "turboCode": "934118-5003S",
+    "shortDescription": "Garrett G30-825 G-Series II. 475–825 HP; 2.0–3.5 L. Standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj.",
+    "description": "Garrett G-Series II G30-825 standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj. 475–825 HP güç aralığı ve 2.0–3.5 L motor hacmi için tasarlanmıştır. Kompresör indüser 58 mm, türbin çıkışı 55 mm. Evrensel performans ürünüdür; doğrudan araç uyumluluğu değildir. Montaj, bağlantı ve ECU kalibrasyonu uygulamaya göre yapılmalıdır. Teknik referans: 58 mm kompresör indüseri / 55 mm türbin çıkışı. Garrett G-Series II ürün kılavuzundaki ürün kodu ve teknik özelliklere göre kaydedilmiştir. Reverse rotation, farklı A/R gövde ve aktüatör konfigürasyonları ayrı ürün kodlarına sahiptir; bu kayıt yalnızca belirtilen standart dönüş varyantıdır.",
+    "keywords": [
+      "934118-5003S",
+      "G30-825",
+      "Garrett",
+      "G-Series II",
+      "performans turbo",
+      "universal turbo",
+      "475–825 HP",
+      "2.0–3.5 L"
+    ],
+    "compatibility": [
+      "Universal performans uygulaması",
+      "G30-825",
+      "2.0–3.5 L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-g35-990-934124-5001s",
+    "title": "Garrett G35-990 934124-5001S G-Series II performans turboşarj",
+    "vehicleBrand": "Universal / Performans",
+    "vehicleModel": "G35-990",
+    "engine": "2.0–5.5 L motor hacmi; 550–990 HP",
+    "turboBrand": "GARRETT",
+    "turboCode": "934124-5001S",
+    "shortDescription": "Garrett G35-990 G-Series II. 550–990 HP; 2.0–5.5 L. Standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj.",
+    "description": "Garrett G-Series II G35-990 standart dönüş, monte edilmiş ve kalibre edilmiş turboşarj. 550–990 HP güç aralığı ve 2.0–5.5 L motor hacmi için tasarlanmıştır. Kompresör indüser 62 mm, türbin çıkışı 62 mm. Evrensel performans ürünüdür; doğrudan araç uyumluluğu değildir. Montaj, bağlantı ve ECU kalibrasyonu uygulamaya göre yapılmalıdır. Teknik referans: 62 mm kompresör indüseri / 62 mm türbin çıkışı. Garrett G-Series II ürün kılavuzundaki ürün kodu ve teknik özelliklere göre kaydedilmiştir. Reverse rotation, farklı A/R gövde ve aktüatör konfigürasyonları ayrı ürün kodlarına sahiptir; bu kayıt yalnızca belirtilen standart dönüş varyantıdır.",
+    "keywords": [
+      "934124-5001S",
+      "G35-990",
+      "Garrett",
+      "G-Series II",
+      "performans turbo",
+      "universal turbo",
+      "550–990 HP",
+      "2.0–5.5 L"
+    ],
+    "compatibility": [
+      "Universal performans uygulaması",
+      "G35-990",
+      "2.0–5.5 L"
+    ],
+    "visible": true
   }
 ]
