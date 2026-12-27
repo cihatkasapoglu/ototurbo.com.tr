@@ -9006,5 +9006,48 @@
       "2.0–5.5 L"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-powermax-954358-5001s-bmw-mini-b48",
+    "title": "BMW MINI 2.0 B48 Garrett PowerMax 954358-5001S sıfır turbo",
+    "vehicleBrand": "BMW / MINI",
+    "vehicleModel": "BMW 1 Serisi F40, 2 Serisi Active Tourer F45, 2 Serisi Gran Tourer F46, X1 F48, X2 F39; MINI F54, F55, F56, F57, F60",
+    "engine": "2.0L B48 / B48TU turbo benzinli",
+    "turboBrand": "GARRETT",
+    "turboCode": "954358-5001S",
+    "shortDescription": "Garrett PowerMax MGT2056 doğrudan montaj performans turboşarjı. BMW ve MINI 2.0L B48 uygulamaları.",
+    "description": "Garrett PowerMax ürün dokümanında 954358-5001S kit parça numarası, MGT2056 turbo modeli ve 400 BHP güç kapasitesiyle listelenmiştir. Uygulamalar arasında BMW 1 Serisi F40 120i, 2 Serisi Active Tourer F45 220i, 2 Serisi Gran Tourer F46 220i, X1 F48 sDrive20i/xDrive20i, X2 F39 sDrive20i/xDrive20i ve MINI F54/F55/F56/F57/F60 2.0L Cooper S ailesi yer alır. Bazı araç yılları ve motor varyantları pazara göre değişebilir. Sipariş öncesinde mevcut turbo kodu, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "954358-5001S",
+      "MGT2056",
+      "BMW B48",
+      "BMW B48TU",
+      "BMW 120i",
+      "BMW 220i",
+      "BMW X1 20i",
+      "BMW X2 20i",
+      "MINI Cooper S",
+      "8631901-05",
+      "8631901-08",
+      "8631901-09",
+      "9845811-01",
+      "9845811-02",
+      "9845811-03",
+      "9845811-04",
+      "9845811-06",
+      "9845811-07"
+    ],
+    "compatibility": [
+      "BMW 1 Serisi F40 120i 2.0 B48",
+      "BMW 2 Serisi Active Tourer F45 220i 2.0 B48",
+      "BMW 2 Serisi Gran Tourer F46 220i 2.0 B48",
+      "BMW X1 F48 sDrive20i / xDrive20i 2.0 B48",
+      "BMW X2 F39 sDrive20i / xDrive20i 2.0 B48",
+      "MINI Clubman F54 Cooper S 2.0 B48",
+      "MINI Hardtop F55/F56 Cooper S 2.0 B48",
+      "MINI Convertible F57 Cooper S 2.0 B48",
+      "MINI Countryman F60 Cooper S / Cooper S ALL4 2.0 B48"
+    ],
+    "visible": true
   }
 ]
