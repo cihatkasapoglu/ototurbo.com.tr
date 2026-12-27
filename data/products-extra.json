@@ -9536,5 +9536,31 @@
       "Iveco Eurocargo 150E.25 (2013 uygulaması)"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93283-citroen-c3-aircross-12-puretech",
+    "title": "Citroën C3 Aircross 1.2 PureTech Nissens 93283 sıfır turbo",
+    "vehicleBrand": "Citroën",
+    "vehicleModel": "C3 Aircross II",
+    "engine": "1.2 PureTech 110 / 130 benzin (HNZ, HNV, HNP, HNY, HNS uygulamaları)",
+    "turboBrand": "NISSENS",
+    "turboCode": "93283",
+    "shortDescription": "Nissens 93283 komple fabrika yeni turboşarj; 1.2 PureTech motor uygulaması.",
+    "description": "Nissens 93283 komple turboşarj, fabrika yeni (First Fit) ürün olarak listelenir. Citroën C3 Aircross II 1.2 PureTech 110 ve 130 hp uygulamaları için katalog eşleşmeleri bulunmaktadır. OE karşılıkları arasında 1637834580, 9808492680, 9810681380, 9812723880 ve 9818479380 yer alır. Motor kodu ve OE referansları araç varyantına göre değişebileceğinden sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "93283",
+      "5707286463912",
+      "1637834580",
+      "9808492680",
+      "9810681380",
+      "Citroën C3 Aircross",
+      "1.2 PureTech",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Citroën C3 Aircross II 1.2 PureTech 110 (HNZ / HNV / HNP uygulamaları)",
+      "Citroën C3 Aircross II 1.2 PureTech 130 (HNY / HNS uygulamaları)"
+    ],
+    "visible": true
   }
 ]
