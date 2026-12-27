@@ -9136,5 +9136,100 @@
       "Infiniti Q60 3.0L V6 VR30DDTT 2016+"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-powermax-953292-5001s-subaru-wrx-fa20",
+    "title": "Subaru WRX 2.0 FA20 Garrett PowerMax 953292-5001S sıfır turbo",
+    "vehicleBrand": "Subaru",
+    "vehicleModel": "WRX; FA20 DIT motorlu uyumlu varyantlar",
+    "engine": "2.0L FA20F / FA20E DIT turbo benzinli",
+    "turboBrand": "GARRETT",
+    "turboCode": "953292-5001S",
+    "shortDescription": "Garrett PowerMax MGT2260 komple doğrudan montaj turboşarjı; 480 BHP'ye kadar kapasite.",
+    "description": "Garrett resmi ürün sayfası 953292-5001S numarasını Subaru 2.0L FA20F/FA20E DIT için komple PowerMax doğrudan montaj turboşarjı olarak listeler. 2012–2021 FA20 platformuna yönelik olup kalibre aktüatör içerir ve 480 BHP'ye kadar turbo kapasitesiyle tanıtılır. Bazı pazarlarda WRX, Forester XT ve Levorg varyantları bulunabilir; her kasa için uyumluluk ayrıca doğrulanmalıdır. Garrett bu performans kitini belirli yarış araçları ve kamuya açık yollarda kullanılmayan araçlar için tanımlamaktadır. Sipariş öncesinde turbo referansı, motor kodu ve şasi numarası teyit edilmelidir.",
+    "keywords": [
+      "953292-5001S",
+      "MGT2260",
+      "Subaru FA20F",
+      "Subaru FA20E",
+      "WRX",
+      "Forester XT",
+      "Levorg",
+      "14411AA880",
+      "14411AA881"
+    ],
+    "compatibility": [
+      "Subaru 2.0L FA20F/FA20E DIT platformu 2012–2021",
+      "Subaru WRX 2.0 FA20 DIT (uyumlu pazar/kasa varyantı teyit edilmeli)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-powermax-953907-5001s-toyota-hilux-1kd",
+    "title": "Toyota Hilux 3.0 D-4D 1KD Garrett PowerMax 953907-5001S sıfır turbo",
+    "vehicleBrand": "Toyota",
+    "vehicleModel": "Hilux 3.0 D-4D 1KD-FTV",
+    "engine": "3.0L 1KD-FTV turbo dizel",
+    "turboBrand": "GARRETT",
+    "turboCode": "953907-5001S",
+    "shortDescription": "Toyota Hilux 1KD için Garrett PowerMax komple turboşarj; kalibre elektrikli aktüatörlü.",
+    "description": "Garrett resmi kataloğunda 953907-5001S, 2005–2015 Toyota Hilux 3.0L 1KD dizel uygulaması için komple PowerMax turboşarj olarak listelenir. Ürün kalibre elektrikli aktüatör içerir ve 265 BHP'ye kadar performans kapasitesiyle tanıtılır. Garrett performans kitini belirli yarış araçları için tanımlar; kamuya açık yolda kullanım uygunluğu ayrıca değerlendirilmelidir. Sipariş öncesinde araç şasi numarası, motor kodu ve mevcut turbo referansı karşılaştırılmalıdır.",
+    "keywords": [
+      "953907-5001S",
+      "Toyota Hilux",
+      "1KD-FTV",
+      "3.0 D-4D",
+      "KUN16",
+      "KUN26"
+    ],
+    "compatibility": [
+      "Toyota Hilux 3.0L 1KD-FTV 2005–2015 (uyumlu kasa ve pazar teyidi gerekir)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-powermax-953907-5002s-toyota-land-cruiser-prado-1kd",
+    "title": "Toyota Land Cruiser Prado 120 3.0 1KD Garrett PowerMax 953907-5002S sıfır turbo",
+    "vehicleBrand": "Toyota",
+    "vehicleModel": "Land Cruiser Prado 120 3.0 D-4D",
+    "engine": "3.0L 1KD-FTV turbo dizel",
+    "turboBrand": "GARRETT",
+    "turboCode": "953907-5002S",
+    "shortDescription": "Prado 120 1KD için ayrı Garrett PowerMax komple turboşarj referansı.",
+    "description": "Garrett resmi ürün kataloğu 953907-5002S numarasını 2006–2009 Toyota Land Cruiser Prado 120 3.0L 1KD dizel uygulaması için ayrı kit referansı olarak listeler. Hilux için kullanılan 953907-5001S ile aynı ürün değildir; kasa ve araç uygulaması farklıdır. Komple turboşarj ve kalibre elektrikli aktüatör içerir. Garrett performans kitini belirli yarış araçları için tanımlar; kamuya açık yolda kullanım uygunluğu ayrıca değerlendirilmelidir. Sipariş öncesinde şasi numarası, motor kodu ve mevcut turbo referansı teyit edilmelidir.",
+    "keywords": [
+      "953907-5002S",
+      "Toyota Prado 120",
+      "Land Cruiser Prado",
+      "1KD-FTV",
+      "3.0 D-4D"
+    ],
+    "compatibility": [
+      "Toyota Land Cruiser Prado 120 3.0L 1KD-FTV 2006–2009"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-powermax-930592-5001s-ford-ranger-vw-amarok-v6",
+    "title": "Ford Ranger VW Amarok 3.0 V6 Garrett PowerMax 930592-5001S sıfır turbo",
+    "vehicleBrand": "Ford / Volkswagen",
+    "vehicleModel": "Ford Ranger 3.0 V6; Volkswagen Amarok 3.0 V6",
+    "engine": "3.0L V6 turbo dizel",
+    "turboBrand": "GARRETT",
+    "turboCode": "930592-5001S",
+    "shortDescription": "Ford Ranger ve VW Amarok 3.0 V6 dizel için Garrett PowerMax komple turboşarj.",
+    "description": "Garrett resmi ürün sayfasında 930592-5001S, 2022+ Ford Ranger ve Volkswagen Amarok 3.0L V6 dizel için doğrudan montaj PowerMax komple turboşarjı olarak listelenmiştir. Kalibre elektrikli aktüatörlü komple montajdır ve OEM referansı MB3Q-6K682-AB olarak belirtilir. Sayfada OEM'e kıyasla yüzde 27 daha fazla kompresör akışı ve düşük devirde tork/güç artışı bildirilir. Araç donanımı ve pazara göre varyantlar olabileceğinden sipariş öncesinde motor kodu, şasi numarası ve mevcut turbo kodu karşılaştırılmalıdır.",
+    "keywords": [
+      "930592-5001S",
+      "Ford Ranger 3.0 V6",
+      "VW Amarok 3.0 V6",
+      "MB3Q-6K682-AB",
+      "Garrett PowerMax"
+    ],
+    "compatibility": [
+      "Ford Ranger 3.0L V6 dizel 2022+",
+      "Volkswagen Amarok 3.0L V6 dizel 2022+"
+    ],
+    "visible": true
   }
 ]
