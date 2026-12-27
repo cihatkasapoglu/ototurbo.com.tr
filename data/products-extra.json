@@ -6672,5 +6672,271 @@
       "Peugeot 308 1.6 THP/THP GT EP6FDTX — 2014–2018"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-10009980331-volvo-d5-r2s",
+    "title": "Volvo D5 2.0 BorgWarner 10009980331 çift kademeli turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "S60, V60, XC60, S90, V90, XC90",
+    "engine": "2.0L D4204T11 / D4204T23 — 165–177 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "10009980331",
+    "shortDescription": "BorgWarner 10009980331 R2S çift kademeli turboşarj. Volvo D5 2.0 uygulamaları için.",
+    "description": "BorgWarner 10009980331 R2S B01V+B03 çift kademeli turbo sistemi. Üretici Haziran 2020 uygulama listesinde Volvo S60, V60, XC60, S90, V90 ve XC90 D5 2.0L D4204T11/D4204T23 motorları için listelenir. OE referansları 50689818, 31293653, 31431983, 31441451, 31459963 ve 31492976. Sistem komple ve araç uyumu sipariş öncesinde mevcut turbo numarasıyla doğrulanmalıdır.",
+    "keywords": [
+      "10009980331",
+      "BorgWarner",
+      "Volvo D5 turbo",
+      "D4204T11",
+      "D4204T23",
+      "R2S"
+    ],
+    "compatibility": [
+      "Volvo S60/V60/XC60/S90/V90/XC90 D5 2.0 — D4204T11/D4204T23, 2015 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880068-mahindra-xuv500",
+    "title": "Mahindra XUV500 2.2 mHawk BorgWarner 53039880068 turboşarj",
+    "vehicleBrand": "Mahindra",
+    "vehicleModel": "XUV500",
+    "engine": "2.2L mHawk — 103 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880068",
+    "shortDescription": "BorgWarner 53039880068 BV43 turboşarj. Mahindra XUV500 2.2 mHawk için.",
+    "description": "BorgWarner 53039880068 BV43 turboşarj. Üretici Haziran 2020 ürün uygulama listesinde 2011 model yılı başlangıçlı Mahindra XUV500 2.2L mHawk motor, 103 kW uygulaması için listelenir. Üretici listesinde OE referansı 0302DAM00380N olarak belirtilir. Sipariş öncesinde mevcut turbo üzerindeki numara karşılaştırılmalıdır.",
+    "keywords": [
+      "53039880068",
+      "BorgWarner",
+      "Mahindra XUV500 turbo",
+      "mHawk",
+      "0302DAM00380N"
+    ],
+    "compatibility": [
+      "Mahindra XUV500 2.2 mHawk — 103 kW, 2011 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880383-psa-16-thp",
+    "title": "Citroen Peugeot DS 1.6 THP BorgWarner 53039880383 turboşarj",
+    "vehicleBrand": "Citroën / DS / Peugeot",
+    "vehicleModel": "DS3, C4, DS4, DS5; 208, 308, 3008, 508, 5008",
+    "engine": "1.6L EP6CDT / EP6FDT — 110–121 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880383",
+    "shortDescription": "BorgWarner 53039880383 K03 turboşarj. PSA 1.6 THP/e-THP motor uygulamaları için.",
+    "description": "BorgWarner 53039880383 K03 turboşarj. Üretici Haziran 2020 uygulama listesinde Citroën/DS DS3, C4, DS4, DS5 ve Peugeot 208, 308, 3008, 508, 5008 modellerinin 1.6 THP/e-THP EP6CDT ve EP6FDT motorları için listelenir. OE referansları 9801580780 ve 9807149780. Model, motor kodu ve turbo varyantı teyit edilmelidir.",
+    "keywords": [
+      "53039880383",
+      "BorgWarner",
+      "Peugeot 1.6 THP turbo",
+      "Citroen THP",
+      "DS turbo",
+      "9801580780",
+      "9807149780"
+    ],
+    "compatibility": [
+      "Citroën/DS DS3/C4/DS4/DS5 1.6 THP — EP6CDT/EP6FDT, 2013 sonrası",
+      "Peugeot 208/308/3008/508/5008 1.6 THP/e-THP — EP6CDT/EP6FDT, 2013 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880417-renault-master-nissan-nv400",
+    "title": "Renault Master Nissan NV400 Opel Movano 2.3 dCi BorgWarner 53039880417",
+    "vehicleBrand": "Renault / Nissan / Opel",
+    "vehicleModel": "Master; NV400; Movano",
+    "engine": "2.3L M9T704 / M9T705 / M9T706 — 81–96 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880417",
+    "shortDescription": "BorgWarner 53039880417 turboşarj. 2.3 dCi/CDTi ticari araç uygulamaları için.",
+    "description": "BorgWarner 53039880417 turboşarj. Üretici Haziran 2020 uygulama listesinde Renault Master 2.3 dCi M9T704, Nissan NV400 2.3 dCi M9T705 ve Opel/Vauxhall Movano 2.3 CDTi M9T706 motorları için listelenir. OE referansları arasında Renault 144109726R ve Opel 95523204/95523206 bulunur. Uygulama turbo modeline göre BV40/BV41/BV42 varyantları içerebilir; sipariş öncesinde turbo kodu mutlaka karşılaştırılmalıdır.",
+    "keywords": [
+      "53039880417",
+      "BorgWarner",
+      "Renault Master turbo",
+      "Nissan NV400 turbo",
+      "Opel Movano turbo",
+      "144109726R"
+    ],
+    "compatibility": [
+      "Renault Master 2.3 dCi — M9T704, 2015 sonrası",
+      "Nissan NV400 2.3 dCi — M9T705, 2016 sonrası",
+      "Opel/Vauxhall Movano 2.3 CDTi — M9T706, 2015 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880521-citroen-jumper-peugeot-boxer",
+    "title": "Citroen Jumper Peugeot Boxer 2.0 BlueHDi BorgWarner 53039880521",
+    "vehicleBrand": "Citroën / Peugeot",
+    "vehicleModel": "Jumper/Relay; Boxer",
+    "engine": "2.0L BlueHDi DW10FUC / DW10FUD / DW10FUE — 81–120 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880521",
+    "shortDescription": "BorgWarner 53039880521 BV43/BV44 turboşarj. 2.0 BlueHDi ticari araçlar için.",
+    "description": "BorgWarner 53039880521 turboşarj. Üretici Haziran 2020 uygulama listesinde Citroën Jumper/Relay ve Peugeot Boxer 2.0 BlueHDi DW10FUC, DW10FUD ve DW10FUE motorları için listelenir. OE referansı 9812386080. Üretici listesinde araç ve güç varyantına göre BV43/BV44 turbo modeli belirtilir. Sipariş öncesinde mevcut turbo numarası ve bağlantı yapısı doğrulanmalıdır.",
+    "keywords": [
+      "53039880521",
+      "BorgWarner",
+      "Citroen Jumper turbo",
+      "Peugeot Boxer turbo",
+      "2.0 BlueHDi",
+      "9812386080"
+    ],
+    "compatibility": [
+      "Citroën Jumper/Relay 2.0 BlueHDi — DW10FUC/DW10FUD/DW10FUE, 2015 sonrası",
+      "Peugeot Boxer 2.0 BlueHDi — DW10FUC/DW10FUD/DW10FUE, 2015 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880621-vag-20-tdi",
+    "title": "Audi VW Seat Skoda 2.0 TDI BorgWarner 53039880621 turboşarj",
+    "vehicleBrand": "Audi / SEAT / Škoda / Volkswagen",
+    "vehicleModel": "Audi Q2/Q3; SEAT Ateca/Tarraco; Škoda Karoq/Kodiaq/Superb; VW T-Roc/Tiguan/Touran/Passat/Arteon",
+    "engine": "2.0L DDAA / DFCA / DFHA — 140 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880621",
+    "shortDescription": "BorgWarner 53039880621 BV43 turboşarj. VAG 2.0 TDI uygulamaları için.",
+    "description": "BorgWarner 53039880621 BV43 turboşarj. Üretici Haziran 2020 uygulama listesinde Audi Q2/Q3, SEAT Ateca/Tarraco, Škoda Karoq/Kodiaq/Superb ve Volkswagen T-Roc/Tiguan/Touran/Passat/Arteon 2.0 TDI DDAA, DFCA ve DFHA motorları için listelenir. OE referansları 04L253056G/J/M ve 04L253124A olarak verilir. Araç yılı, motor kodu ve mevcut turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "53039880621",
+      "BorgWarner",
+      "Audi 2.0 TDI turbo",
+      "VW 2.0 TDI turbo",
+      "Skoda TDI turbo",
+      "04L253056G"
+    ],
+    "compatibility": [
+      "Audi Q2/Q3 2.0 TDI — DDAA/DFCA/DFHA, 2016 sonrası",
+      "SEAT Ateca/Tarraco 2.0 TDI — DDAA/DFCA/DFHA, 2016 sonrası",
+      "Škoda Karoq/Kodiaq/Superb 2.0 TDI — DDAA/DFCA/DFHA, 2015 sonrası",
+      "Volkswagen T-Roc/Tiguan/Touran/Passat/Arteon 2.0 TDI — DDAA/DFCA/DFHA, 2014 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53049880162-volvo-t5-25",
+    "title": "Volvo T5 2.5 BorgWarner 53049880162 turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "V40, S60, V60 Cross Country, XC60, XC70, S80",
+    "engine": "2.5L B5254T5 / B5254T12 / B5254T14 — 183–187 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53049880162",
+    "shortDescription": "BorgWarner 53049880162 K04 turboşarj. Volvo T5 2.5 uygulamaları için.",
+    "description": "BorgWarner 53049880162 K04 turboşarj. Üretici Haziran 2020 uygulama listesinde Volvo V40, S60, V60 Cross Country, XC60, XC70 ve S80 T5 2.5L B5254T5/B5254T12/B5254T14 motorları için 2010–2016 aralığında listelenir. OE referansları 31319315, 31397862, 36001511 ve 36010092. Üretici notuna göre 53049980033 ile kompresör gövdesindeki bağlantı dişi ve hortum düzeni farklıdır; kod eşleştirmesi önemlidir.",
+    "keywords": [
+      "53049880162",
+      "BorgWarner",
+      "Volvo T5 turbo",
+      "B5254T5",
+      "B5254T12",
+      "B5254T14"
+    ],
+    "compatibility": [
+      "Volvo V40/S60/V60 CC/XC60/XC70/S80 T5 2.5 — B5254T5/B5254T12/B5254T14, 2010–2016"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53049880189-peugeot-308-rcz",
+    "title": "Peugeot 308 RCZ 1.6 THP GTi BorgWarner 53049880189 turboşarj",
+    "vehicleBrand": "Peugeot",
+    "vehicleModel": "308; RCZ",
+    "engine": "1.6L EP6CDTR / EP6FDTR — 193–200 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53049880189",
+    "shortDescription": "BorgWarner 53049880189 K04 turboşarj. Peugeot 1.6 THP GTi uygulamaları için.",
+    "description": "BorgWarner 53049880189 K04 turboşarj. Üretici Haziran 2020 uygulama listesinde Peugeot 308 ve RCZ GTi/THP 1.6L EP6CDTR/EP6FDTR motorları için 2013–2019 aralığında listelenir. OE referansı 9805985280. Sipariş öncesinde motor kodu ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "53049880189",
+      "BorgWarner",
+      "Peugeot 308 GTi turbo",
+      "Peugeot RCZ turbo",
+      "EP6CDTR",
+      "9805985280"
+    ],
+    "compatibility": [
+      "Peugeot 308 GTi/THP 1.6 — EP6CDTR/EP6FDTR, 2013–2019",
+      "Peugeot RCZ GTi/THP 1.6 — EP6CDTR/EP6FDTR, 2013–2019"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54389880026-fiat-alfa-jeep-opel-suzuki",
+    "title": "Fiat Alfa Romeo Jeep Opel Suzuki 1.6 dizel BorgWarner 54389880026",
+    "vehicleBrand": "Alfa Romeo / Fiat / Jeep / Opel / Suzuki",
+    "vehicleModel": "Giulietta; 500L/500X/Doblo/Egea/Tipo; Compass/Renegade; Combo; SX4 S-Cross/Vitara",
+    "engine": "1.6 JTDM / Multijet / CDTI / DDiS — 66–88 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54389880026",
+    "shortDescription": "BorgWarner 54389880026 BV38 turboşarj. Çeşitli 1.6 dizel uygulamaları için.",
+    "description": "BorgWarner 54389880026 BV38 turboşarj. Üretici Kasım 2020 uygulama listesinde Alfa Romeo Giulietta 1.6 JTDM; Fiat 500L/500X/Doblo/Egea/Tipo 1.6 Multijet; Jeep Compass/Renegade 1.6 Multijet; Opel Combo 1.6 CDTI ve Suzuki SX4 S-Cross/Vitara 1.6 DDiS uygulamaları için listelenir. OE referansları araç markasına göre değişir; listede 46339846, 55263023, 55266228, 71796386, 71796389, 71796858, 95521388 ve Suzuki 13900 serisi numaralar bulunur. Araç-motor varyantı ve turbo kodu teyit edilmelidir.",
+    "keywords": [
+      "54389880026",
+      "BorgWarner",
+      "Fiat Egea turbo",
+      "Alfa Romeo Giulietta turbo",
+      "Jeep Renegade turbo",
+      "Opel Combo turbo",
+      "Suzuki Vitara turbo"
+    ],
+    "compatibility": [
+      "Alfa Romeo Giulietta 1.6 JTDM — 2015–2019",
+      "Fiat 500L/500X/Doblo/Egea/Tipo 1.6 Multijet — 2014–2019",
+      "Jeep Compass/Renegade 1.6 Multijet — 2014–2019",
+      "Opel/Vauxhall Combo 1.6 CDTI — 2014–2019",
+      "Suzuki SX4 S-Cross/Vitara 1.6 DDiS — 2014–2019"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-10009880062-opel-20-cdti",
+    "title": "Opel Insignia Astra Zafira 2.0 CDTI BorgWarner 10009880062 çift turbo",
+    "vehicleBrand": "Opel / Vauxhall",
+    "vehicleModel": "Astra, Cascada, Insignia, Zafira",
+    "engine": "2.0L CDTI — 140–143 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "10009880062",
+    "shortDescription": "BorgWarner 10009880062 R2S KP35+K04 çift turbo sistemi. Opel 2.0 CDTI için.",
+    "description": "BorgWarner 10009880062 R2S KP35+K04 çift turbo sistemi. Üretici Kasım 2020 uygulama listesinde Opel/Vauxhall Astra, Cascada, Insignia ve Zafira 2.0 CDTI 140/143 kW uygulamaları için 2012–2016 döneminde listelenir. OE referansları 55577924, 849272, 861073 ve 95519813. Bu ürün çift kademeli sistemdir; sipariş öncesinde komple set kapsamı ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "10009880062",
+      "BorgWarner",
+      "Opel Insignia 2.0 CDTI turbo",
+      "Astra CDTI turbo",
+      "Zafira CDTI turbo",
+      "R2S KP35 K04"
+    ],
+    "compatibility": [
+      "Opel/Vauxhall Astra/Cascada/Insignia/Zafira 2.0 CDTI — 140/143 kW, 2012–2016"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-16359880040-vw-skoda-16-tdi",
+    "title": "Volkswagen Passat Skoda Superb 1.6 TDI BorgWarner 16359880040",
+    "vehicleBrand": "Volkswagen / Škoda",
+    "vehicleModel": "Passat; Superb",
+    "engine": "1.6L TDI — 88 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "16359880040",
+    "shortDescription": "BorgWarner 16359880040 B01V turboşarj. Passat ve Superb 1.6 TDI için.",
+    "description": "BorgWarner 16359880040 B01V turboşarj. Üretici Kasım 2020 uygulama listesinde Škoda Superb ve Volkswagen Passat 1.6 TDI 88 kW motorları için 2014–2020 döneminde listelenir. OE referansları 04L253016F, 04L253016T ve 04L253020R. Sipariş öncesinde motor kodu ve mevcut turbo numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "16359880040",
+      "BorgWarner",
+      "VW Passat 1.6 TDI turbo",
+      "Skoda Superb 1.6 TDI turbo",
+      "04L253016F"
+    ],
+    "compatibility": [
+      "Škoda Superb 1.6 TDI 88 kW — 2014–2020",
+      "Volkswagen Passat 1.6 TDI 88 kW — 2014–2020"
+    ],
+    "visible": true
   }
 ]
