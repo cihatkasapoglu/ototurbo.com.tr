@@ -9358,5 +9358,93 @@
       "Volkswagen Passat 2.5 TDI 2000–2008"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93816-dacia-duster-15-dci",
+    "title": "Dacia Duster 1.5 dCi Nissens 93816 sıfır turbo",
+    "vehicleBrand": "Dacia",
+    "vehicleModel": "Duster 1.5 dCi",
+    "engine": "1.5 dCi 115",
+    "turboBrand": "NISSENS",
+    "turboCode": "93816",
+    "shortDescription": "Nissens 93816 komple sıfır turboşarj; Dacia Duster 1.5 dCi 115 uygulaması.",
+    "description": "Nissens News Nisan 2025 ürün duyurusunda 93816, Dacia Duster 1.5 dCi 115 uygulaması ve OE referansı 6080960200 ile listelenmiştir. Komple yeni turboşarj olarak kataloglanmıştır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "93816",
+      "6080960200",
+      "Dacia Duster",
+      "1.5 dCi",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Dacia Duster 1.5 dCi 115"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93431-land-rover-freelander-22-td4",
+    "title": "Land Rover Freelander 2.2 TD4 Nissens 93431 sıfır turbo",
+    "vehicleBrand": "Land Rover",
+    "vehicleModel": "Freelander 2",
+    "engine": "2.2 TD4 dizel",
+    "turboBrand": "NISSENS",
+    "turboCode": "93431",
+    "shortDescription": "Nissens 93431 komple sıfır turboşarj; Land Rover Freelander 2 2.2 TD4 uygulaması.",
+    "description": "Nissens News Nisan 2025 ürün duyurusunda 93431, Land Rover Freelander 2 2.2 TD4 uygulaması ve OE referansı LR003578 ile listelenmiştir. Komple yeni turboşarj olarak kataloglanmıştır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "93431",
+      "LR003578",
+      "Land Rover Freelander",
+      "2.2 TD4",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Land Rover Freelander 2 2.2 TD4"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93317-volvo-fh16-540",
+    "title": "Volvo FH16 540 Nissens 93317 sıfır turbo",
+    "vehicleBrand": "Volvo Trucks",
+    "vehicleModel": "FH16 540",
+    "engine": "FH16 540 ağır vasıta dizel",
+    "turboBrand": "NISSENS",
+    "turboCode": "93317",
+    "shortDescription": "Nissens 93317 komple sıfır turboşarj; Volvo FH16 540 uygulaması.",
+    "description": "Nissens News Nisan 2025 ürün duyurusunda 93317, Volvo FH16 540 uygulaması ve OE referansı 20738574 ile listelenmiştir. Komple yeni turboşarj olarak kataloglanmıştır. Sipariş öncesinde mevcut turbo etiketi, motor motor numarası ve şasi numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "93317",
+      "20738574",
+      "Volvo FH16",
+      "FH16 540",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Volvo FH16 540"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93616-vw-polo-10-tsi",
+    "title": "Volkswagen Polo 1.0 TSI Nissens 93616 sıfır turbo",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Polo 1.0 TSI",
+    "engine": "1.0 TSI benzinli",
+    "turboBrand": "NISSENS",
+    "turboCode": "93616",
+    "shortDescription": "Nissens 93616 komple sıfır turboşarj; Volkswagen Polo 1.0 TSI uygulaması.",
+    "description": "Nissens News Nisan 2025 ürün duyurusunda 93616, Volkswagen Polo 1.0 TSI uygulaması ve OE referansı 04C145701K ile listelenmiştir. Komple yeni turboşarj olarak kataloglanmıştır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "93616",
+      "04C145701K",
+      "Volkswagen Polo",
+      "1.0 TSI",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Volkswagen Polo 1.0 TSI"
+    ],
+    "visible": true
   }
 ]
