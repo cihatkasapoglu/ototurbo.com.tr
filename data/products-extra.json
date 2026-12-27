@@ -7426,5 +7426,99 @@
       "Scania G II / L / P II / R II / S serisi Euro 6"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-038-tc-14901-000-volvo-n10-f10-fl10",
+    "title": "Volvo N10 F10 FL10 MAHLE 038 TC 14901 000 sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "N 10, F 10, FL 10",
+    "engine": "Ağır ticari motor uygulaması; motor varyantı şasiye göre teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "038 TC 14901 000",
+    "shortDescription": "MAHLE 038 TC 14901 000. Volvo N10, F10 ve FL10 uygulamaları için turbo referansıdır.",
+    "description": "MAHLE 038 TC 14901 000 egzoz turboşarjı; Volvo N10, F10 ve FL10 ağır ticari araç uygulamalarıyla listelenmektedir. MAHLE ürün kodu 038 TA 14901 000 montajlı/bağlantılı ürün ailesiyle ilişkilidir. Araç yılı, motor tipi ve mevcut turbo etiketi sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "038TC14901000",
+      "038TA14901000",
+      "038TM14901000"
+    ],
+    "compatibility": [
+      "Volvo N10",
+      "Volvo F10",
+      "Volvo FL10"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-061-tc-14811-000-scania-3-serisi",
+    "title": "Scania 3 Serisi MAHLE 061 TC 14811 000 sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "3 Serisi, 3 Serisi Otobüs",
+    "engine": "Motor varyantı ve OE numarası araç üzerinden teyit edilmeli",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 14811 000",
+    "shortDescription": "MAHLE 061 TC 14811 000. Scania 3 Serisi ve 3 Serisi otobüs uygulamaları için turboşarj.",
+    "description": "MAHLE 061 TC 14811 000 egzoz turboşarjı; Scania 3 Serisi ve 3 Serisi otobüs uygulamaları için listelenmektedir. Ürün ailesinde 061 TA 14811 000 ve 061 TM 14811 000 ticari referansları da görülür. Motor tipi, turbo üzerindeki numara ve şasi bilgisiyle uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "061TC14811000",
+      "061TA14811000",
+      "061TM14811000"
+    ],
+    "compatibility": [
+      "Scania 3 Serisi",
+      "Scania 3 Serisi Otobüs"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-183-tc-17589-000-cummins-6bta",
+    "title": "Cummins 6BTA MAHLE 183 TC 17589 000 sıfır turboşarj",
+    "vehicleBrand": "Cummins / DAF / ERF / TATA",
+    "vehicleModel": "DAF SB 120, ERF E Serisi 6-18, AMW Series 2500, TATA LPT, TATA SE",
+    "engine": "Cummins 6 BTA-5.9, 6 BTA-180, 6 BTAA",
+    "turboBrand": "MAHLE",
+    "turboCode": "183 TC 17589 000",
+    "shortDescription": "MAHLE 183 TC 17589 000. Cummins 5.9 litre motor ailesi için sıfır turboşarj.",
+    "description": "MAHLE 183 TC 17589 000 egzoz turboşarjı; Cummins 6 BTA-5.9, 6 BTA-180 ve 6 BTAA motor uygulamalarıyla listelenmektedir. Uygulamalar arasında DAF SB 120, ERF E Serisi 6-18, AMW Series 2500 ve TATA LPT/SE modelleri bulunur. OE karşılaştırma numaraları 3802819, 3800988 ve CBU1975 olarak verilmektedir. Sipariş öncesi mevcut turbo kodu ve motor/şasi bilgisi kontrol edilmelidir.",
+    "keywords": [
+      "183TC17589000",
+      "183TA17589000",
+      "3802819",
+      "3800988",
+      "CBU1975"
+    ],
+    "compatibility": [
+      "DAF SB 120",
+      "ERF E Serisi 6-18",
+      "AMW Series 2500",
+      "TATA LPT",
+      "TATA SE"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-183-tc-17812-000-daf-cf65-lf45-lf55",
+    "title": "DAF CF 65 LF 45 LF 55 MAHLE 183 TC 17812 000 sıfır turboşarj",
+    "vehicleBrand": "DAF / TATA / Cummins",
+    "vehicleModel": "CF 65, LF 45, LF 55, SB, TATA LPS, TATA LPT",
+    "engine": "Cummins 5.9 litre 6BT/6BTA ailesi; varyant teyidi gerekir",
+    "turboBrand": "MAHLE",
+    "turboCode": "183 TC 17812 000",
+    "shortDescription": "MAHLE 183 TC 17812 000. DAF CF65, LF45, LF55 ve ilgili ağır ticari uygulamalar.",
+    "description": "MAHLE 183 TC 17812 000 egzoz turboşarjı; DAF CF 65, LF 45, LF 55 ve SB serilerinde, ayrıca bazı TATA LPS/LPT ve endüstriyel uygulamalarda listelenmektedir. İlgili OE karşılaştırma numaraları DAF 1404960 ve Cummins 4025154 olarak verilir. Motor tipi ve mevcut turbo etiketi sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "183TC17812000",
+      "1404960",
+      "4025154"
+    ],
+    "compatibility": [
+      "DAF CF 65",
+      "DAF LF 45",
+      "DAF LF 55",
+      "DAF SB",
+      "TATA LPS",
+      "TATA LPT"
+    ],
+    "visible": true
   }
 ]
