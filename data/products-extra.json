@@ -8554,5 +8554,322 @@
       "Cummins ISL 8.9L Euro 5 330 HP"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-tc0480385-mercedes-benz-atego-kamyon-end-striyel",
+    "title": "Mercedes-Benz TC0480385 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Atego / kamyon / endüstriyel",
+    "engine": "OM904LA Meksika / OM904LA E2-392L 4DTI",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480385",
+    "shortDescription": "Mercedes-Benz OM904LA motorlu Atego, kamyon ve endüstriyel uygulamalar için MAHLE turboşarj.",
+    "description": "MAHLE 2017/2020 uygulama kataloğunda OM904LA Meksika ve OM904LA E2-392L 4DTI motorları için listelenmiştir. Katalogda valfli turbo olarak belirtilir. Sipariş öncesi motor varyantı ve turbo kodu teyit edilmelidir. Katalogdaki çapraz referanslar: 802770-01. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480385",
+      "802770-01",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Atego / kamyon / endüstriyel",
+      "OM904LA Meksika / OM904LA E2-392L 4DTI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480386-mercedes-benz-atego-kamyon-end-striyel",
+    "title": "Mercedes-Benz TC0480386 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Atego / kamyon / endüstriyel",
+    "engine": "OM904LA Meksika / OM904LA E2",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480386",
+    "shortDescription": "Mercedes-Benz OM904LA motorlu yeni model Atego, kamyon ve endüstriyel uygulamalar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda OM904LA Meksika ve OM904LA E2 yeni model uygulaması olarak listelenmiştir. Valfli turbo. 9000961099 ve 9040967199 OE numaraları katalogda yer alır; sipariş öncesi eşleştirme gerekir. Katalogdaki çapraz referanslar: 802940, 9000961099, 9040967199. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480386",
+      "802940",
+      "9000961099",
+      "9040967199",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Atego / kamyon / endüstriyel",
+      "OM904LA Meksika / OM904LA E2"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480388-mercedes-benz-mtu-otob-s-denizcilik-end-striyel",
+    "title": "Mercedes-Benz / MTU TC0480388 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz / MTU",
+    "vehicleModel": "Otobüs / denizcilik / endüstriyel",
+    "engine": "OM444LA / OM424A/LA / OM447LA / MTU 12V183TE92 / 6R183TE92",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480388",
+    "shortDescription": "Mercedes-Benz OM444LA, OM424, OM447 ve MTU motorlu denizcilik/endüstriyel uygulamalar için MAHLE turboşarj.",
+    "description": "MAHLE kataloğunda OM444LA, OM424A/LA, OM447LA ve MTU 12V183TE92/6R183TE92 uygulamaları listelenmiştir. Soğutmalı türbin gövdesi seçeneği bulunur; denizcilik ve endüstriyel kullanım ayrımı doğrulanmalıdır. Katalogdaki çapraz referanslar: 804042, 0020960799, 0020960899, 0020962299, 0020962399. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480388",
+      "804042",
+      "0020960799",
+      "0020960899",
+      "0020962299",
+      "0020962399",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz / MTU",
+      "Otobüs / denizcilik / endüstriyel",
+      "OM444LA / OM424A/LA / OM447LA / MTU 12V183TE92 / 6R183TE92"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480410-mercedes-benz-otob-s-kamyon",
+    "title": "Mercedes-Benz TC0480410 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Otobüs / kamyon",
+    "engine": "OM442LA V8 / OM422A/LA / OM402",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480410",
+    "shortDescription": "Mercedes-Benz OM442LA V8, OM422 ve OM402 motorlu otobüs ve kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda OM442LA V8, OM422A/LA ve OM402 otobüs/kamyon uygulamaları için listelenmiştir. Katalogdaki turboşarj çapraz numaraları ürün kodunun OEM numarası olduğu anlamına gelmez. Katalogdaki çapraz referanslar: 808069, 0050969399, 0050969499, 0060963199, 0060963299. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480410",
+      "808069",
+      "0050969399",
+      "0050969499",
+      "0060963199",
+      "0060963299",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Otobüs / kamyon",
+      "OM442LA V8 / OM422A/LA / OM402"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480414-mercedes-benz-actros",
+    "title": "Mercedes-Benz TC0480414 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Actros",
+    "engine": "OM502LA Euro 2 / Euro 3 570 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480414",
+    "shortDescription": "Mercedes-Benz Actros OM502LA Euro 2/Euro 3 570 HP motor için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda Actros OM502LA 570 HP uygulamasıyla listelenmiştir. Motor emisyon seviyesi ve turbo donanımı sipariş öncesi doğrulanmalıdır. Katalogdaki çapraz referanslar: 808289, 80961699, 80961799, 90961799, 90961899. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480414",
+      "808289",
+      "80961699",
+      "80961799",
+      "90961799",
+      "90961899",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Actros",
+      "OM502LA Euro 2 / Euro 3 570 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480419-mercedes-benz-mtu-l1519-l1932-l1933-l1934-mtu-denizcilik",
+    "title": "Mercedes-Benz / MTU TC0480419 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz / MTU",
+    "vehicleModel": "L1519 / L1932 / L1933 / L1934; MTU denizcilik",
+    "engine": "OM355/5A / OM355/6LA / OM424LA",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480419",
+    "shortDescription": "Mercedes-Benz OM355 motorlu L1519, L1932, L1933, L1934 kamyonlar ve MTU OM424LA denizcilik uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda belirtilen kamyon ve MTU denizcilik motorları için listelenmiştir. Farklı uygulamalar aynı katalog kodu altında yer aldığından araç/motor etiketinden teyit şarttır. Katalogdaki çapraz referanslar: 802634, 0000201300, 0020962099, 0020967199. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0480419",
+      "802634",
+      "0000201300",
+      "0020962099",
+      "0020967199",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz / MTU",
+      "L1519 / L1932 / L1933 / L1934; MTU denizcilik",
+      "OM355/5A / OM355/6LA / OM424LA"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0130045-volvo-vm210-kamyon",
+    "title": "Volvo TC0130045 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "VM210 kamyon",
+    "engine": "6.10TCA",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0130045",
+    "shortDescription": "Volvo VM210 kamyon, 6.10TCA motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE 2019/2020 turbo uygulama kataloğunda valfsiz 6.10TCA VM210 uygulamasıyla listelenmiştir. Garrett çapraz numarası 702154-5013 olarak belirtilir; turbo etiketiyle teyit edilmelidir. Katalogdaki çapraz referanslar: 702154-5013, 808085, 803085. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0130045",
+      "702154-5013",
+      "808085",
+      "803085",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "VM210 kamyon",
+      "6.10TCA"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0130074-volvo-vm240-kamyon",
+    "title": "Volvo TC0130074 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "VM240 kamyon",
+    "engine": "6.10TCA",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0130074",
+    "shortDescription": "Volvo VM240 kamyon, 6.10TCA motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE 2019/2020 turbo uygulama kataloğunda valfli 6.10TCA VM240 uygulamasıyla listelenmiştir. Garrett çapraz numarası 735598-5001 olarak belirtilir. Katalogdaki çapraz referanslar: 735598-5001, 808286, 802286. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0130074",
+      "735598-5001",
+      "808286",
+      "802286",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "VM240 kamyon",
+      "6.10TCA"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0130088-volvo-volkswagen-volvo-vm310-vm260-b270f-volkswagen",
+    "title": "Volvo / Volkswagen TC0130088 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo / Volkswagen",
+    "vehicleModel": "Volvo VM310 / VM260 / B270F; Volkswagen",
+    "engine": "6.12TCE Euro 3",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0130088",
+    "shortDescription": "Volvo VM310, VM260, B270F ve katalogda belirtilen Volkswagen uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda valfli 6.12TCE Euro 3 VM310, VM260 ve B270F uygulamaları listelenmiştir. Garrett çapraz numarası 735598-5003 olarak verilir; model yılı ve motor varyantı teyit edilmelidir. Katalogdaki çapraz referanslar: 735598-5003, 808095, 803095, 9.0529.20.1.0069, 9.0529.20.1.009502, 9.0529.20.1.0103. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0130088",
+      "735598-5003",
+      "808095",
+      "803095",
+      "9.0529.20.1.0069",
+      "9.0529.20.1.009502",
+      "9.0529.20.1.0103",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo / Volkswagen",
+      "Volvo VM310 / VM260 / B270F; Volkswagen",
+      "6.12TCE Euro 3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0710535-volvo-b11r-otob-s",
+    "title": "Volvo TC0710535 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "B11R otobüs",
+    "engine": "Euro 3 430 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0710535",
+    "shortDescription": "Volvo B11R Euro 3 430 HP otobüsler için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 2006–2011 Volvo B11R Euro 3 430 HP otobüs uygulaması için listelenmiştir. Üretim yılı ve turbo kodu teyit edilmelidir.  Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0710535",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "B11R otobüs",
+      "Euro 3 430 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0710650-00000120-volvo-i-n-aat-makineleri-kamyon",
+    "title": "Volvo TC0710650-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "İnşaat makineleri / kamyon",
+    "engine": "MD9 Diesel",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0710650-00000120",
+    "shortDescription": "Volvo MD9 dizel motorlu inşaat ve kamyon uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE'nin 8 Kasım 2022 tarihli ürün duyurusunda Volvo construction/truck MD9 Diesel uygulamasıyla listelenmiştir. Holset çapraz referansları 4030874, 4034101, 4043806, 4043808; OE 11129541 ve VOE11129601 olarak belirtilmiştir. Katalogdaki çapraz referanslar: 4030874, 4034101, 4043806, 4043808, 11129541, VOE11129601. Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0710650-00000120",
+      "4030874",
+      "4034101",
+      "4043806",
+      "4043808",
+      "11129541",
+      "VOE11129601",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "İnşaat makineleri / kamyon",
+      "MD9 Diesel"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0440674-volvo-kamyon-otob-s",
+    "title": "Volvo TC0440674 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "Kamyon / otobüs",
+    "engine": "D13 Euro 6",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0440674",
+    "shortDescription": "Volvo D13 Euro 6 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE'nin 2022 ürün lansman kataloğunda TC0440674 turbo kodu olarak listelenmiştir. Araç/motor alt varyantı teyidi olmadan belirli modele bağlanmamalıdır.  Çapraz referanslar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0440674",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "Kamyon / otobüs",
+      "D13 Euro 6"
+    ],
+    "visible": true
   }
 ]
