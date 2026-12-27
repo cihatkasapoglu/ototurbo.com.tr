@@ -7261,5 +7261,126 @@
       "DAF / BOVA DAF CF 85 410/460; BOVA MHD 122 / MHD 131/139/148 MAGNUM; SDD 130/141 — MX 300 / MX 340 (2006 sonrası katalog uygulamaları)"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-228tc19381000-man-turbo",
+    "title": "MAHLE 228 TC 19381 000 Turboşarj – MAN TGA / TGS / TGX",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "MAN TGA 41.480 / 41.540; TGS 24.480 / 35.430; TGX II 26.510 / 28.430",
+    "engine": "D 2676 LF 01/02/05/12/13/14/25/78/80/81/83/84/AB/AE (uygulama varyantına göre)",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 19381 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 228 TC 19381 000 koduyla yeni turboşarj referansı olarak listelenmiştir. Katalogdaki araç uygulamaları: MAN TGA 41.480 / 41.540; TGS 24.480 / 35.430; TGX II 26.510 / 28.430. Motor bilgileri: D 2676 LF 01/02/05/12/13/14/25/78/80/81/83/84/AB/AE (uygulama varyantına göre). Uygulama dönemi: 2006 sonrası katalogda listelenen uygulamalar. Aynı MAN motor ailesinde farklı turbo referansları bulunduğundan, sipariş öncesinde mevcut turbo üzerindeki numara ve şasi/motor bilgisiyle uyumluluk doğrulanmalıdır. MAHLE katalog açıklamasına göre TC ürün kodu turboşarjı, TA kodu ise montaj takımını belirtir.",
+    "keywords": [
+      "MAHLE",
+      "228 TC 19381 000",
+      "MAN TGA turbo",
+      "MAN TGS turbo",
+      "MAN TGX turbo",
+      "D 2676 LF 01/02/05/12/13/14/25/78/80/81/83/84/AB/AE (uygulama varyantına göre)"
+    ],
+    "compatibility": [
+      "MAN TGA 41.480 — D 2676 LF 02 / LF 05, 07/2006 sonrası",
+      "MAN TGA 41.540 — D 2676 LF 13, 11/2006 sonrası",
+      "MAN TGS 24.480 — D 2676 LF 05 / LF 07 / LF 14 / LF 25, 10/2007–09/2021",
+      "MAN TGS II 35.430 — D 2676 LF 80 / LF 83 / LF 86, 02/2020 sonrası",
+      "MAN TGX II 26.510 / 28.430 — D 2676 LF 78 / 80 / 81 / 83 / 84 / AB / AE, 02/2020 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228tc17919000-man-turbo",
+    "title": "MAHLE 228 TC 17919 000 Turboşarj – MAN TGA 41.530",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "MAN TGA 41.530",
+    "engine": "D 2876 LF 13",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 17919 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 228 TC 17919 000 koduyla yeni turboşarj referansı olarak listelenmiştir. Katalogdaki araç uygulamaları: MAN TGA 41.530. Motor bilgileri: D 2876 LF 13. Uygulama dönemi: 09/2002 sonrası. Aynı MAN motor ailesinde farklı turbo referansları bulunduğundan, sipariş öncesinde mevcut turbo üzerindeki numara ve şasi/motor bilgisiyle uyumluluk doğrulanmalıdır. MAHLE katalog açıklamasına göre TC ürün kodu turboşarjı, TA kodu ise montaj takımını belirtir.",
+    "keywords": [
+      "MAHLE",
+      "228 TC 17919 000",
+      "MAN TGA turbo",
+      "MAN TGS turbo",
+      "MAN TGX turbo",
+      "D 2876 LF 13"
+    ],
+    "compatibility": [
+      "MAN TGA 41.530 — D 2876 LF 13, 09/2002 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228tc17918000-man-turbo",
+    "title": "MAHLE 228 TC 17918 000 Turboşarj – MAN TGA 41.480 / 41.540",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "MAN TGA 41.480 / 41.540",
+    "engine": "D 2676 LF 02 / LF 05 / LF 12 / LF 13",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 17918 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 228 TC 17918 000 koduyla yeni turboşarj referansı olarak listelenmiştir. Katalogdaki araç uygulamaları: MAN TGA 41.480 / 41.540. Motor bilgileri: D 2676 LF 02 / LF 05 / LF 12 / LF 13. Uygulama dönemi: 07/2006 sonrası katalog uygulamaları. Aynı MAN motor ailesinde farklı turbo referansları bulunduğundan, sipariş öncesinde mevcut turbo üzerindeki numara ve şasi/motor bilgisiyle uyumluluk doğrulanmalıdır. MAHLE katalog açıklamasına göre TC ürün kodu turboşarjı, TA kodu ise montaj takımını belirtir.",
+    "keywords": [
+      "MAHLE",
+      "228 TC 17918 000",
+      "MAN TGA turbo",
+      "MAN TGS turbo",
+      "MAN TGX turbo",
+      "D 2676 LF 02 / LF 05 / LF 12 / LF 13"
+    ],
+    "compatibility": [
+      "MAN TGA 41.480 — D 2676 LF 02 / LF 05, 07/2006 sonrası",
+      "MAN TGA 41.540 — D 2676 LF 13, 11/2006 sonrası"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228tc17916000-man-turbo",
+    "title": "MAHLE 228 TC 17916 000 Turboşarj – MAN TGA 50.480",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "MAN TGA 50.480",
+    "engine": "D 2676 LF 01 / LF 05 / LF 12",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 17916 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 228 TC 17916 000 koduyla yeni turboşarj referansı olarak listelenmiştir. Katalogdaki araç uygulamaları: MAN TGA 50.480. Motor bilgileri: D 2676 LF 01 / LF 05 / LF 12. Uygulama dönemi: 03/2006–09/2008. Aynı MAN motor ailesinde farklı turbo referansları bulunduğundan, sipariş öncesinde mevcut turbo üzerindeki numara ve şasi/motor bilgisiyle uyumluluk doğrulanmalıdır. MAHLE katalog açıklamasına göre TC ürün kodu turboşarjı, TA kodu ise montaj takımını belirtir.",
+    "keywords": [
+      "MAHLE",
+      "228 TC 17916 000",
+      "MAN TGA turbo",
+      "MAN TGS turbo",
+      "MAN TGX turbo",
+      "D 2676 LF 01 / LF 05 / LF 12"
+    ],
+    "compatibility": [
+      "MAN TGA 50.480 — D 2676 LF 01 / LF 05 / LF 12, 03/2006–09/2008"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-228tc16773000-man-turbo",
+    "title": "MAHLE 228 TC 16773 000 Turboşarj – MAN TGA 41.480 / 50.480",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "MAN TGA 41.480 / 50.480",
+    "engine": "D 2676 LF 01 / LF 02 / LF 05 / LF 12",
+    "turboBrand": "MAHLE",
+    "turboCode": "228 TC 16773 000",
+    "shortDescription": "MAHLE yeni ağır vasıta turboşarjı.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 228 TC 16773 000 koduyla yeni turboşarj referansı olarak listelenmiştir. Katalogdaki araç uygulamaları: MAN TGA 41.480 / 50.480. Motor bilgileri: D 2676 LF 01 / LF 02 / LF 05 / LF 12. Uygulama dönemi: 03/2006 sonrası katalog uygulamaları. Aynı MAN motor ailesinde farklı turbo referansları bulunduğundan, sipariş öncesinde mevcut turbo üzerindeki numara ve şasi/motor bilgisiyle uyumluluk doğrulanmalıdır. MAHLE katalog açıklamasına göre TC ürün kodu turboşarjı, TA kodu ise montaj takımını belirtir.",
+    "keywords": [
+      "MAHLE",
+      "228 TC 16773 000",
+      "MAN TGA turbo",
+      "MAN TGS turbo",
+      "MAN TGX turbo",
+      "D 2676 LF 01 / LF 02 / LF 05 / LF 12"
+    ],
+    "compatibility": [
+      "MAN TGA 41.480 — D 2676 LF 02 / LF 05, 07/2006 sonrası",
+      "MAN TGA 50.480 — D 2676 LF 01 / LF 05 / LF 12, 03/2006–09/2008"
+    ],
+    "visible": true
   }
 ]
