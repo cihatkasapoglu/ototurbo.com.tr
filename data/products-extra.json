@@ -6270,5 +6270,228 @@
       "MAN HOCL 14.290 — D 0836 LFL 61, 05/2007 ve sonrası"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-16359880035-vw-skoda-bitdi",
+    "title": "Volkswagen Skoda Bi-TDI BorgWarner 16359880035 turboşarj",
+    "vehicleBrand": "Volkswagen / Skoda",
+    "vehicleModel": "Tiguan, Passat, Arteon, Kodiaq",
+    "engine": "2.0 Bi-TDI CUAA — 176 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "16359880035",
+    "shortDescription": "BorgWarner 16359880035 yüksek basınç turboşarjı. VW ve Skoda 2.0 Bi-TDI uygulamaları için.",
+    "description": "BorgWarner 16359880035 yüksek basınç kademesi turboşarjı. Üretici uygulama listesinde Volkswagen/Skoda Tiguan, Passat, Arteon ve Kodiaq 2.0 Bi-TDI CUAA motorları, 2014–2020 ve 176 kW için listelenir. OE referansları 03N 145 401 D/F/G/J; turbo modeli B01V e-actuator. Sipariş öncesinde yüksek basınç kademesi ve mevcut parça numarası teyit edilmelidir.",
+    "keywords": [
+      "16359880035",
+      "BorgWarner",
+      "VW Bi-TDI turbo",
+      "Skoda Bi-TDI turbo",
+      "CUAA",
+      "03N145401"
+    ],
+    "compatibility": [
+      "VW Tiguan 2.0 Bi-TDI CUAA — 2014–2020",
+      "VW Passat 2.0 Bi-TDI CUAA — 2014–2020",
+      "VW Arteon 2.0 Bi-TDI CUAA — 2014–2020",
+      "Skoda Kodiaq 2.0 Bi-TDI CUAA — 2014–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-18539980065-vw-skoda-bitdi",
+    "title": "Volkswagen Skoda Bi-TDI BorgWarner 18539980065 turboşarj",
+    "vehicleBrand": "Volkswagen / Skoda",
+    "vehicleModel": "Tiguan, Passat, Arteon, Kodiaq",
+    "engine": "2.0 Bi-TDI CUAA — 176 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "18539980065",
+    "shortDescription": "BorgWarner 18539980065 düşük basınç turboşarjı. VW ve Skoda 2.0 Bi-TDI uygulamaları için.",
+    "description": "BorgWarner 18539980065 düşük basınç kademesi turboşarjı. Üretici uygulama listesinde Volkswagen/Skoda Tiguan, Passat, Arteon ve Kodiaq 2.0 Bi-TDI CUAA motorları, 2014–2020 ve 176 kW için listelenir. OE referansları 03N 253 020B/C/E/F/G/H; turbo modeli B03G. Üretici notunda egzoz manifoldu dahil olduğu belirtilir. Sipariş öncesinde düşük basınç kademesi ve mevcut parça numarası teyit edilmelidir.",
+    "keywords": [
+      "18539980065",
+      "BorgWarner",
+      "VW Bi-TDI turbo",
+      "Skoda Bi-TDI turbo",
+      "CUAA",
+      "03N253020"
+    ],
+    "compatibility": [
+      "VW Tiguan 2.0 Bi-TDI CUAA — 2014–2020",
+      "VW Passat 2.0 Bi-TDI CUAA — 2014–2020",
+      "VW Arteon 2.0 Bi-TDI CUAA — 2014–2020",
+      "Skoda Kodiaq 2.0 Bi-TDI CUAA — 2014–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-18559880018-volvo-t6-t8",
+    "title": "Volvo S60 V60 XC60 S90 V90 XC90 BorgWarner 18559880018 turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "S60, V60, XC60, S90, V90, XC90",
+    "engine": "2.0 T6 / T8 — B4204T9, T27, T29, T34, T35",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "18559880018",
+    "shortDescription": "BorgWarner 18559880018 turboşarj. Volvo 2.0 T6/T8 uygulamaları için.",
+    "description": "BorgWarner 18559880018 turboşarj. Üretici uygulama listesinde Volvo S60, V60, XC60, S90, V90 ve XC90 T6/T8 2.0L motorları; B4204T9/T27/T29/T34/T35 kodları ve 2014 sonrası uygulamalar için listelenir. OE referansları arasında 31411484, 31411706, 31459815, 36011360, 36012432 ve 36012658 bulunur. Sipariş öncesinde motor kodu ve mevcut turbo referansı karşılaştırılmalıdır.",
+    "keywords": [
+      "18559880018",
+      "BorgWarner",
+      "Volvo T6 turbo",
+      "Volvo T8 turbo",
+      "B4204T9",
+      "B4204T27",
+      "31411484"
+    ],
+    "compatibility": [
+      "Volvo S60 / V60 — 2.0 T6/T8, B4204T serisi",
+      "Volvo XC60 — 2.0 T6/T8, B4204T serisi",
+      "Volvo S90 / V90 — 2.0 T6/T8, B4204T serisi",
+      "Volvo XC90 — 2.0 T6/T8, B4204T serisi"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880738-porsche-911-carrera-left",
+    "title": "Porsche 911 Carrera 991 II BorgWarner 53039880738 sol turboşarj",
+    "vehicleBrand": "Porsche",
+    "vehicleModel": "911 (991 II) Carrera",
+    "engine": "3.0L DCKA — 272 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880738",
+    "shortDescription": "BorgWarner 53039880738 sol turboşarj. Porsche 911 Carrera 991 II için.",
+    "description": "BorgWarner 53039880738 sol turboşarjı (silindir 1–3). Üretici uygulama listesinde Porsche 911 (991 II) Carrera 3.0L DCKA, 2015–2018 ve 272 kW için listelenir. OE referansları 9A2.123.027.01/.02/.03/.05/.06 olarak verilir. Sipariş öncesinde sol taraf ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "53039880738",
+      "BorgWarner",
+      "Porsche 911 Carrera turbo",
+      "991 II",
+      "DCKA",
+      "9A2.123.027"
+    ],
+    "compatibility": [
+      "Porsche 911 (991 II) Carrera 3.0L DCKA — 2015–2018, sol taraf / silindir 1–3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880739-porsche-911-carrera-right",
+    "title": "Porsche 911 Carrera 991 II BorgWarner 53039880739 sağ turboşarj",
+    "vehicleBrand": "Porsche",
+    "vehicleModel": "911 (991 II) Carrera",
+    "engine": "3.0L DCKA — 272 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880739",
+    "shortDescription": "BorgWarner 53039880739 sağ turboşarj. Porsche 911 Carrera 991 II için.",
+    "description": "BorgWarner 53039880739 sağ turboşarjı (silindir 4–6). Üretici uygulama listesinde Porsche 911 (991 II) Carrera 3.0L DCKA, 2015–2018 ve 272 kW için listelenir. OE referansları 9A2.123.028.01/.02/.03/.05/.06 olarak verilir. Sipariş öncesinde sağ taraf ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "53039880739",
+      "BorgWarner",
+      "Porsche 911 Carrera turbo",
+      "991 II",
+      "DCKA",
+      "9A2.123.028"
+    ],
+    "compatibility": [
+      "Porsche 911 (991 II) Carrera 3.0L DCKA — 2015–2018, sağ taraf / silindir 4–6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880740-porsche-911-carrera-s-left",
+    "title": "Porsche 911 Carrera S 991 II BorgWarner 53039880740 sol turboşarj",
+    "vehicleBrand": "Porsche",
+    "vehicleModel": "911 (991 II) Carrera S",
+    "engine": "3.0L DCHA — 309 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880740",
+    "shortDescription": "BorgWarner 53039880740 sol turboşarj. Porsche 911 Carrera S 991 II için.",
+    "description": "BorgWarner 53039880740 sol turboşarjı (silindir 1–3). Üretici uygulama listesinde Porsche 911 (991 II) Carrera S 3.0L DCHA, 2015–2018 ve 309 kW için listelenir. OE referansları 9A2.123.031.01/.02/.03/.05/.06 olarak verilir. Sipariş öncesinde sol taraf ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "53039880740",
+      "BorgWarner",
+      "Porsche 911 Carrera S turbo",
+      "991 II",
+      "DCHA",
+      "9A2.123.031"
+    ],
+    "compatibility": [
+      "Porsche 911 (991 II) Carrera S 3.0L DCHA — 2015–2018, sol taraf / silindir 1–3"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53039880741-porsche-911-carrera-s-right",
+    "title": "Porsche 911 Carrera S 991 II BorgWarner 53039880741 sağ turboşarj",
+    "vehicleBrand": "Porsche",
+    "vehicleModel": "911 (991 II) Carrera S",
+    "engine": "3.0L DCHA — 309 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53039880741",
+    "shortDescription": "BorgWarner 53039880741 sağ turboşarj. Porsche 911 Carrera S 991 II için.",
+    "description": "BorgWarner 53039880741 sağ turboşarjı (silindir 4–6). Üretici uygulama listesinde Porsche 911 (991 II) Carrera S 3.0L DCHA, 2015–2018 ve 309 kW için listelenir. OE referansları 9A2.123.032.01/.02/.03/.05/.06 olarak verilir. Sipariş öncesinde sağ taraf ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "53039880741",
+      "BorgWarner",
+      "Porsche 911 Carrera S turbo",
+      "991 II",
+      "DCHA",
+      "9A2.123.032"
+    ],
+    "compatibility": [
+      "Porsche 911 (991 II) Carrera S 3.0L DCHA — 2015–2018, sağ taraf / silindir 4–6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-53169980075-volvo-s60-v60-polestar",
+    "title": "Volvo S60 V60 T6 Polestar BorgWarner 53169980075 turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "S60, V60 T6 Polestar",
+    "engine": "3.0L B6304T5 — 258 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "53169980075",
+    "shortDescription": "BorgWarner 53169980075 turboşarj. Volvo S60/V60 T6 Polestar uygulamaları için.",
+    "description": "BorgWarner 53169980075 turboşarj. Üretici uygulama listesinde Volvo S60 ve V60 T6 Polestar 3.0L B6304T5 motorları, 2014–2015 ve 258 kW için listelenir. OE referansları 31331726, 31431006, 36012484 ve 7G9N-6K682-DA olarak verilir. Sipariş öncesinde mevcut turbo numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "53169980075",
+      "BorgWarner",
+      "Volvo Polestar turbo",
+      "S60 T6 turbo",
+      "V60 T6 turbo",
+      "B6304T5"
+    ],
+    "compatibility": [
+      "Volvo S60 T6 Polestar 3.0L B6304T5 — 2014–2015",
+      "Volvo V60 T6 Polestar 3.0L B6304T5 — 2014–2015"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "borgwarner-54409980043-bmw-mini-b47",
+    "title": "BMW Mini B47 2.0d BorgWarner 54409980043 turboşarj",
+    "vehicleBrand": "BMW / Mini",
+    "vehicleModel": "BMW 2 Serisi F45/F46, X1 F48, X2 F39; Mini Clubman, Countryman",
+    "engine": "2.0L B47C20A — 100–110 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "54409980043",
+    "shortDescription": "BorgWarner 54409980043 turboşarj. BMW ve Mini B47 2.0 dizel uygulamaları için.",
+    "description": "BorgWarner 54409980043 turboşarj. Üretici uygulama listesinde BMW 2 Serisi F45/F46, X1 F48, X2 F39 18d modelleri (2014–2020) ve Mini Clubman/Countryman Cooper D (2015–2020) için B47C20A 2.0L motorla listelenir. OE referansları 1165 8513635 ve 1165 8513636'dır. Sipariş öncesinde araç modeli, motor kodu ve mevcut turbo numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "54409980043",
+      "BorgWarner",
+      "BMW B47 turbo",
+      "BMW X1 turbo",
+      "BMW X2 turbo",
+      "Mini Cooper D turbo",
+      "11658513635"
+    ],
+    "compatibility": [
+      "BMW 2 Serisi F45/F46 18d — B47C20A, 2014–2020",
+      "BMW X1 F48 18d — B47C20A, 2014–2020",
+      "BMW X2 F39 18d — B47C20A, 2014–2020",
+      "Mini Clubman Cooper D — B47C20A, 2015–2020",
+      "Mini Countryman Cooper D — B47C20A, 2015–2020"
+    ],
+    "visible": true
   }
 ]
