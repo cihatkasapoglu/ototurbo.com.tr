@@ -9492,5 +9492,49 @@
       "Citroen C3 II (A51) 1.4 HDi Airdream 70 HP"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93327-bmw-x1-e84-xdrive18d",
+    "title": "BMW X1 E84 xDrive18d 2.0 Nissens 93327 sıfır turbo",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "X1 E84 xDrive18d",
+    "engine": "2.0L dizel (N47 varyantı; VIN ile teyit)",
+    "turboBrand": "NISSENS",
+    "turboCode": "93327",
+    "shortDescription": "Nissens 93327 komple fabrika yeni turboşarj; BMW X1 E84 xDrive18d 2.0 uygulaması.",
+    "description": "Nissens News Release #448 Ocak 2026 ürün tablosunda BMW X1 Series E84 (2010) X1 xDrive18d 2.0 uygulaması ve OE referansı 11658506722 ile TURBO kategorisinde listelenmiştir. Ürün kodu ve araç eşleşmesi Nissens duyurusuna dayanmaktadır. Sipariş öncesinde mevcut turbo etiket kodu, motor kodu ve şasi numarasıyla uyumluluk doğrulanmalıdır.",
+    "keywords": [
+      "93327",
+      "11658506722",
+      "BMW X1 E84",
+      "xDrive18d",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "BMW X1 E84 xDrive18d 2.0 (2010 uygulaması)"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93917-iveco-eurocargo-150e25",
+    "title": "Iveco Eurocargo 150E.25 Nissens 93917 sıfır turbo",
+    "vehicleBrand": "Iveco",
+    "vehicleModel": "Eurocargo 150E.25",
+    "engine": "Eurocargo 150E.25 dizel (motor kodu şasiyle teyit)",
+    "turboBrand": "NISSENS",
+    "turboCode": "93917",
+    "shortDescription": "Nissens 93917 komple fabrika yeni turboşarj; Iveco Eurocargo 150E.25 uygulaması.",
+    "description": "Nissens News Release #448 Ocak 2026 ürün tablosunda Iveco Eurocargo (2013) Eurocargo 150E.25 uygulaması ve OE referansı 5801723499 ile TURBO kategorisinde listelenmiştir. Ürün kodu ve araç eşleşmesi Nissens duyurusuna dayanmaktadır. Motor kodu ve model yılı alt varyantları duyuruda ayrıntılandırılmadığından sipariş öncesinde turbo etiket kodu, motor numarası ve şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "93917",
+      "5801723499",
+      "Iveco Eurocargo",
+      "150E.25",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Iveco Eurocargo 150E.25 (2013 uygulaması)"
+    ],
+    "visible": true
   }
 ]
