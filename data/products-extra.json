@@ -9446,5 +9446,51 @@
       "Volkswagen Polo 1.0 TSI"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93132-citroen-c3-14-hdi",
+    "title": "Citroen C3 1.4 HDi Nissens 93132 sıfır turbo",
+    "vehicleBrand": "Citroen",
+    "vehicleModel": "C3 I / C3 II 1.4 HDi",
+    "engine": "1.4 HDi DV4TD 8HZ",
+    "turboBrand": "NISSENS",
+    "turboCode": "93132",
+    "shortDescription": "Nissens 93132 komple fabrika yeni turboşarj; Citroen C3 1.4 HDi DV4TD uygulaması.",
+    "description": "Nissens 93132, Citroen C3 1.4 HDi DV4TD 8HZ motor uygulaması için komple yeni turboşarj olarak listelenmektedir. Ürün teknik kayıtlarında yağ soğutmalı, pnömatik kumandalı turbo ve conta setiyle sunulduğu belirtilir. Araç yılı ve motor varyantları farklılık gösterebildiğinden mevcut turbo referansı, motor kodu ve VIN üzerinden sipariş öncesi teyit edilmelidir.",
+    "keywords": [
+      "93132",
+      "Citroen C3",
+      "1.4 HDi",
+      "DV4TD",
+      "8HZ",
+      "Nissens"
+    ],
+    "compatibility": [
+      "Citroen C3 I 1.4 HDi DV4TD 8HZ",
+      "Citroen C3 II 1.4 HDi DV4TD 8HZ"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93232-citroen-c3-14-hdi-airdream",
+    "title": "Citroen C3 1.4 HDi Airdream Nissens 93232 sıfır turbo",
+    "vehicleBrand": "Citroen",
+    "vehicleModel": "C3 II A51 1.4 HDi Airdream",
+    "engine": "1.4 HDi 8HR / DV4C (uygulama teyidi gerekli)",
+    "turboBrand": "NISSENS",
+    "turboCode": "93232",
+    "shortDescription": "Nissens 93232 komple fabrika yeni turboşarj; Citroen C3 II 1.4 HDi Airdream uygulaması.",
+    "description": "Nissens 93232, Citroen C3 II (A51) 1.4 HDi Airdream 70 HP uygulaması için komple yeni turboşarj olarak katalog satıcılarında listelenmektedir. Ürün açıklamasında yağ soğutmalı, pnömatik kumandalı ve conta setli turbo olarak belirtilir. Motor kodu/araç varyantı eşlemesi sipariş öncesinde mevcut turbo referansı, motor kodu ve VIN ile kesinleştirilmelidir.",
+    "keywords": [
+      "93232",
+      "Citroen C3 II",
+      "A51",
+      "1.4 HDi Airdream",
+      "Nissens"
+    ],
+    "compatibility": [
+      "Citroen C3 II (A51) 1.4 HDi Airdream 70 HP"
+    ],
+    "visible": true
   }
 ]
