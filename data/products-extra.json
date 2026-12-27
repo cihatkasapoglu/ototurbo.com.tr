@@ -7143,5 +7143,28 @@
       "Toyota Land Cruiser 4.5L 1VD-FTV V8 Turbo Diesel 2007–2018"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-819997-5001s-bmw-118i-f20-n13b16",
+    "title": "Garrett MGT1549ZDL 819997-5001S Turbo – BMW 118i F20 1.6",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "118i F20",
+    "engine": "N13B16M0 / N13B16A, 1.6L benzin",
+    "turboBrand": "GARRETT",
+    "turboCode": "819997-5001S",
+    "shortDescription": "Garrett MGT1549ZDL yeni turboşarj.",
+    "description": "Garrett 819997-5001S kodlu MGT1549ZDL turboşarj, BMW 118i F20 1.6L N13 motor uygulaması için listelenmiştir. Garrett uygulama listesi ve turbo uzmanı kataloglarında 2011 sonrası 118i F20, N13B16M0 motor bilgisiyle eşleştirilir. Bazı kataloglarda 820021-5001S güncel/alternatif referans olarak da geçmektedir. Sipariş öncesi araç şasi numarası, motor kodu ve mevcut turbo üzerindeki etiket karşılaştırılmalıdır.",
+    "keywords": [
+      "Garrett",
+      "819997-5001S",
+      "MGT1549ZDL",
+      "BMW 118i turbo",
+      "N13B16M0 turbo",
+      "BMW F20 turbo"
+    ],
+    "compatibility": [
+      "BMW 118i F20 1.6L N13B16M0, 2011 sonrası"
+    ],
+    "visible": true
   }
 ]
