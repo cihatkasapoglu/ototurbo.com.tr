@@ -7754,5 +7754,497 @@
       "320DS 3.3L 82 HP"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-tc0760010-p94-kamyon",
+    "title": "Scania TC0760010 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "P94 kamyon",
+    "engine": "DSC9-11",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760010",
+    "shortDescription": "Scania P94 kamyon, DSC9-11 motor uygulaması için MAHLE Metal Leve turboşarj.",
+    "description": "MAHLE Metal Leve uygulama kataloğunda Scania DSC9-11 P94 için listelenmiştir. Siparişten önce mevcut turbo kodu, motor numarası ve şasi ile eşleştirilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 452286-5001, 452286-5002, 452286-5006. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760010",
+      "452286-5001",
+      "452286-5002",
+      "452286-5006",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "P94 kamyon",
+      "DSC9-11"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760011-p94-kamyon-f220-otob-s",
+    "title": "Scania TC0760011 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "P94 kamyon / F220 otobüs",
+    "engine": "DSC9-12",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760011",
+    "shortDescription": "Scania P94 kamyon ve F220 otobüs, DSC9-12 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DSC9-12 P94 ve F220 için listelenmiştir. Motor ve turbo varyantı sipariş öncesi doğrulanmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 452232-5009, 452232-5014, 452232-5017. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760011",
+      "452232-5009",
+      "452232-5014",
+      "452232-5017",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "P94 kamyon / F220 otobüs",
+      "DSC9-12"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760012-f310-n-motorlu-otob-s",
+    "title": "Scania TC0760012 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "F310 ön motorlu otobüs",
+    "engine": "DSC9-13",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760012",
+    "shortDescription": "Scania F310 ön motorlu otobüs, DSC9-13 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DSC9-13 F310 otobüs uygulamasıyla listelenmiştir. Mevcut turbo referansıyla teyit edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 452309-5002, 452309-5009. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760012",
+      "452309-5002",
+      "452309-5009",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "F310 ön motorlu otobüs",
+      "DSC9-13"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760013-p94-kamyon",
+    "title": "Scania TC0760013 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "P94 kamyon",
+    "engine": "DSC9-11",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760013",
+    "shortDescription": "Scania P94 kamyon, DSC9-11 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda ayrı turbo referansı olarak DSC9-11 P94 için listelenmiştir. TC0760010 ile karıştırılmamalı; araç üzerindeki kod esas alınmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 452232-5007, 452232-5018. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760013",
+      "452232-5007",
+      "452232-5018",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "P94 kamyon",
+      "DSC9-11"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760014-k420-k380-otob-s-124-serisi-kamyon",
+    "title": "Scania TC0760014 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "K420 / K380 otobüs; 124 Serisi kamyon",
+    "engine": "DC12-01 / DC12-16 / DC12-06 Euro III",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760014",
+    "shortDescription": "Scania DC12 Euro III motorlu K420, K380 otobüs ve 124 Serisi kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DC12-01, DC12-16 ve DC12-06 Euro III motor uygulamalarıyla listelenmiştir. Alt model ve turbo numarası teyidi gerekir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 4042595, 4038613, 3591077, 3591078. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760014",
+      "4042595",
+      "4038613",
+      "3591077",
+      "3591078",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "K420 / K380 otobüs; 124 Serisi kamyon",
+      "DC12-01 / DC12-16 / DC12-06 Euro III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760015-case-7700-bi-erd-ver",
+    "title": "Scania / Case TC0760015 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania / Case",
+    "vehicleModel": "Case 7700 biçerdöver",
+    "engine": "DI DC9",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760015",
+    "shortDescription": "Scania DI DC9 motorlu Case 7700 biçerdöver uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE kataloğunda Case 7700 DC9 biçerdöver uygulaması için listelenmiştir. Bu kayıt binek/kamyon değil tarım makinesi uygulamasıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 4042595. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760015",
+      "4042595",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania / Case",
+      "Case 7700 biçerdöver",
+      "DI DC9"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760016-l110-lt111-kamyon",
+    "title": "Scania TC0760016 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "L110 / LT111 kamyon",
+    "engine": "DS11",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760016",
+    "shortDescription": "Scania DS11 motorlu L110 ve LT111 kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DS11 motorlu L110 ve LT111 için listelenmiştir. Eski model uygulaması olduğundan sipariş öncesi kod eşleştirmesi şarttır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 716639-0001, 3525150. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760016",
+      "716639-0001",
+      "3525150",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "L110 / LT111 kamyon",
+      "DS11"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760017-111s-t-r-112-kamyon",
+    "title": "Scania TC0760017 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "111S / T-R-112 kamyon",
+    "engine": "DS11 / DSC11",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760017",
+    "shortDescription": "Scania DS11 ve DSC11 motorlu 111S ve T-R-112 kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 111S ve T-R-112 serisi için listelenmiştir. Kasa, intercooler ve motor varyantı kontrol edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 14009880001, 14009880002. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760017",
+      "14009880001",
+      "14009880002",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "111S / T-R-112 kamyon",
+      "DS11 / DSC11"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760058-lk140-lk141-lk142",
+    "title": "Scania TC0760058 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "LK140 / LK141 / LK142",
+    "engine": "DS14 V8",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760058",
+    "shortDescription": "Scania DS14 V8 motorlu LK140, LK141 ve LK142 kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DS14 V8 uygulamasıyla listelenmiştir. Araç yaşı ve motor varyantı nedeniyle mevcut turbo koduyla teyit edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 197357. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760058",
+      "197357",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "LK140 / LK141 / LK142",
+      "DS14 V8"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760059-t-r-142h-142hs-142hw-t-r-143",
+    "title": "Scania TC0760059 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "T-R-142H / 142HS / 142HW / T-R-143",
+    "engine": "DSC14 V8",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760059",
+    "shortDescription": "Scania DSC14 V8 motorlu 142 ve 143 serisi kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DSC14 V8 388 motor uygulamasıyla listelenmiştir. Endüstriyel/marine varyantlar ayrıca kontrol edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 466120-0004, 197358. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760059",
+      "466120-0004",
+      "197358",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "T-R-142H / 142HS / 142HW / T-R-143",
+      "DSC14 V8"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760148-p93-p93h",
+    "title": "Scania TC0760148 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "P93 / P93H",
+    "engine": "DSC9-07",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760148",
+    "shortDescription": "Scania P93 ve P93H, DSC9-07 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DSC9-07 P93/P93H için listelenmiştir. Sipariş öncesi turbo kodu doğrulanmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 466616-5011. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760148",
+      "466616-5011",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "P93 / P93H",
+      "DSC9-07"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760163-k310-f270-k270-k230",
+    "title": "Scania TC0760163 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "K310 / F270 / K270 / K230",
+    "engine": "DC9.11 / DC9.12 / DC9.13 Euro III",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760163",
+    "shortDescription": "Scania DC9 Euro III motorlu K310, F270, K270 ve K230 otobüsler için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DC9 Euro III motorlu belirtilen K serisi otobüsler için listelenmiştir. Motor gücü ve araç varyantı teyit edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 739542-0002. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760163",
+      "739542-0002",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "K310 / F270 / K270 / K230",
+      "DC9.11 / DC9.12 / DC9.13 Euro III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760164-d95-e-serisi",
+    "title": "Scania TC0760164 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "D95 E serisi",
+    "engine": "D95 E MS 5 silindir",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760164",
+    "shortDescription": "Scania D95 E MS 5 silindir motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda D95 E MS beş silindir motor için listelenmiştir. Uygulama yılı ve mevcut turbo referansı karşılaştırılmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 763262-0001. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760164",
+      "763262-0001",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "D95 E serisi",
+      "D95 E MS 5 silindir"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760165-r310-r270-r230-f94-k94-l94-p94",
+    "title": "Scania TC0760165 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "R310 / R270 / R230; F94 / K94 / L94 / P94",
+    "engine": "DC9.11 / DC9.12 / DC9.13 / DC9.20 / DC9.21 Euro III",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760165",
+    "shortDescription": "Scania DC9 Euro III motorlu R, F, K, L ve P serileri için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda belirtilen DC9 Euro III motor ve araç serileriyle listelenmiştir. Her araçtaki turbo varyantı ayrıca doğrulanmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 739542-0001. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760165",
+      "739542-0001",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "R310 / R270 / R230; F94 / K94 / L94 / P94",
+      "DC9.11 / DC9.12 / DC9.13 / DC9.20 / DC9.21 Euro III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760166-p310-p270-g230-p230",
+    "title": "Scania TC0760166 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "P310 / P270 / G230 / P230",
+    "engine": "DC9.11 / DC9.12 / DC9.13 Euro III",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760166",
+    "shortDescription": "Scania DC9 Euro III motorlu P ve G serileri için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda P310, P270, G230 ve P230 uygulamalarıyla listelenmiştir. Sipariş öncesi turbo kodu ve şasi teyidi gerekir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 739542-0003. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760166",
+      "739542-0003",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "P310 / P270 / G230 / P230",
+      "DC9.11 / DC9.12 / DC9.13 Euro III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760380-113-serisi-kamyon-otob-s",
+    "title": "Scania TC0760380 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "113 Serisi kamyon / otobüs",
+    "engine": "DTC11-01",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760380",
+    "shortDescription": "Scania 113 Serisi 400 HP kamyon ve otobüs, DTC11-01 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 113 serisi 400 HP uygulamasıyla listelenmiştir. Araç ve turbo referansı eşleştirilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 3528525, 3536258, 3536259. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760380",
+      "3528525",
+      "3536258",
+      "3536259",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "113 Serisi kamyon / otobüs",
+      "DTC11-01"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760381-l94-p94",
+    "title": "Scania TC0760381 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "L94 / P94",
+    "engine": "DC9-04 / DSC9-01 / DSC9-03 / DSC9-05 / DSC9-06 Euro III",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760381",
+    "shortDescription": "Scania L94 ve P94, DC9/DSC9 Euro III motor uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda L94/P94 için listelenmiştir. Motor alt kodu ve turbo donanımı sipariş öncesinde kontrol edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 452312-0002, 452312-0004, 452312-0007, 452312-0009. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760381",
+      "452312-0002",
+      "452312-0004",
+      "452312-0007",
+      "452312-0009",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "L94 / P94",
+      "DC9-04 / DSC9-01 / DSC9-03 / DSC9-05 / DSC9-06 Euro III"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760431-g-p-r-serisi-kamyon",
+    "title": "Scania TC0760431 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "G / P / R Serisi kamyon",
+    "engine": "DC13 Euro V 360 / 400 / 440 / 480 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760431",
+    "shortDescription": "Scania DC13 Euro V 360, 400, 440 ve 480 HP G/P/R serisi kamyonlar için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DC13 Euro V G/P/R serisi için listelenmiştir. Güç ve emisyon varyantı kontrol edilmelidir. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 779839-0025. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760431",
+      "779839-0025",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "G / P / R Serisi kamyon",
+      "DC13 Euro V 360 / 400 / 440 / 480 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0760432-k-serisi-otob-s",
+    "title": "Scania TC0760432 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "K Serisi otobüs",
+    "engine": "DC13 Euro V 360 / 400 / 440 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0760432",
+    "shortDescription": "Scania DC13 Euro V 360, 400 ve 440 HP K serisi otobüsler için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda DC13 Euro V K serisi otobüsler için ayrı referans olarak listelenmiştir. Araç üzerindeki turbo kodu esas alınmalıdır. MAHLE Metal Leve uygulama kataloğunda karşılık gelen turbo referansları: 3782629. Bunlar çapraz referans bilgisidir; ürünün OEM kodu olduğu varsayılmamalıdır. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0760432",
+      "3782629",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "Scania turbo",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Scania",
+      "K Serisi otobüs",
+      "DC13 Euro V 360 / 400 / 440 HP"
+    ],
+    "visible": true
   }
 ]
