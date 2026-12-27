@@ -6938,5 +6938,39 @@
       "Volkswagen Passat 1.6 TDI 88 kW — 2014–2020"
     ],
     "visible": true
+  },
+  {
+    "slug": "borgwarner-16359880051-renault-dacia-mercedes-nissan-k9k",
+    "title": "Renault Dacia Mercedes Nissan 1.5 dCi BorgWarner 16359880051 turboşarj",
+    "vehicleBrand": "Renault / Dacia / Mercedes-Benz / Nissan",
+    "vehicleModel": "Captur, Clio, Kangoo; Dokker, Duster, Lodgy, Logan, Sandero; Citan; Micra, Note",
+    "engine": "1.5L dCi K9K / Mercedes 607.951 — 55–70 kW",
+    "turboBrand": "BORGWARNER",
+    "turboCode": "16359880051",
+    "shortDescription": "BorgWarner 16359880051 turboşarj. Renault-Nissan K9K ve ilgili 1.5 dCi uygulamaları için.",
+    "description": "BorgWarner 16359880051 turboşarj, 801374 serisiyle değiştirilebilir olarak üretici tarafından listelenir. BorgWarner uygulama tablosunda Dacia Dokker, Duster, Lodgy, Logan ve Sandero; Mercedes-Benz Citan 108D/109D; Nissan Micra ve Note; Renault Captur, Clio ve Kangoo 1.5 dCi uygulamaları yer alır. K9K motor kodları ve Mercedes 607.951 motoru için listelenen OEM referansları arasında 144116213R, 144119998R, 6070900100, 6070900180, 6070900480, 1441100Q2N ve 1441100Q3J bulunur. Araç üretim yılı, motor kodu ve mevcut turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "16359880051",
+      "BorgWarner",
+      "Renault 1.5 dCi turbo",
+      "Dacia K9K turbo",
+      "Mercedes Citan turbo",
+      "Nissan Micra turbo",
+      "801374"
+    ],
+    "compatibility": [
+      "Dacia Dokker 1.5 dCi — K9K626, 2012 sonrası",
+      "Dacia Duster 1.5 dCi — K9K627, 2010–2018",
+      "Dacia Lodgy 1.5 dCi — K9K628, 2012 sonrası",
+      "Dacia Logan 1.5 dCi — K9K629, 2012 sonrası",
+      "Dacia Sandero 1.5 dCi — K9K630, 2012 sonrası",
+      "Mercedes-Benz Citan 108D/109D — 607.951, 2012 sonrası",
+      "Nissan Micra 1.5 dCi — K9K608/K9K628, 2016 sonrası",
+      "Nissan Note 1.5 dCi — K9K608/K9K629, 2013 sonrası",
+      "Renault Captur 1.5 dCi — K9K608/K9K609/K9K628/K9K629, 2013 sonrası",
+      "Renault Clio 1.5 dCi — K9K608/K9K609/K9K626/K9K628/K9K629, 2012 sonrası",
+      "Renault Kangoo 1.5 dCi — K9K608/K9K628, 2010 sonrası"
+    ],
+    "visible": true
   }
 ]
