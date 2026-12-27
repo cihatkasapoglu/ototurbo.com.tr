@@ -8246,5 +8246,313 @@
       "DC13 Euro V 360 / 400 / 440 HP"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-tc0210472-cummins-i-makinesi-y-kleyici-greyder",
+    "title": "Cummins TC0210472 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Cummins",
+    "vehicleModel": "İş makinesi: yükleyici / greyder",
+    "engine": "6BTA / 6BT",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210472",
+    "shortDescription": "Cummins 6BTA ve 6BT motorlu yükleyici ve greyder uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 6BTA/6BT motorlu yükleyici ve greyder uygulamaları için listelenmiştir. Katalogda TC0210255 yerine geçtiği belirtilir. Sipariş öncesi mevcut turbo kodu ve motor numarası doğrulanmalıdır. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3536319, 3536320, 3536321, 3536322, 3536326, 3536971, 3536972, 3536974, 3536975, 3536976, 3536977, 3536978. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210472",
+      "3536319",
+      "3536320",
+      "3536321",
+      "3536322",
+      "3536326",
+      "3536971",
+      "3536972",
+      "3536974",
+      "3536975",
+      "3536976",
+      "3536977",
+      "3536978",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Cummins",
+      "İş makinesi: yükleyici / greyder",
+      "6BTA / 6BT"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc2030479-dodge-kamyonet-kamyon",
+    "title": "Dodge TC2030479 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Dodge",
+    "vehicleModel": "Kamyonet / kamyon",
+    "engine": "Cummins 6BT",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC2030479",
+    "shortDescription": "Dodge 6BT motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda Dodge 6BT motoru için listelenmiştir; TC2030284 yerine geçtiği belirtilir. Araç ve turbo kodu eşleştirilmelidir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3533318, 3534933. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC2030479",
+      "3533318",
+      "3534933",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Dodge",
+      "Kamyonet / kamyon",
+      "Cummins 6BT"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210500-cummins-a-r-ticari-end-striyel",
+    "title": "Cummins TC0210500 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Cummins",
+    "vehicleModel": "Ağır ticari / endüstriyel",
+    "engine": "NT855 / NTA855 / NTC320 / NTC400 / NTCC400 14L",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210500",
+    "shortDescription": "Cummins 14L NT855, NTA855, NTC320, NTC400 ve NTCC400 motorları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 14L motor ailesi için listelenmiştir. Kompresör rotor ölçüsü katalogda 76,0 x 107,0 mm olarak verilir. Uygulama ve parça kodu teyit edilmelidir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: Katalogda listelenen uygulama. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210500",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Cummins",
+      "Ağır ticari / endüstriyel",
+      "NT855 / NTA855 / NTC320 / NTC400 / NTCC400 14L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210501-cummins-a-r-ticari-end-striyel",
+    "title": "Cummins TC0210501 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Cummins",
+    "vehicleModel": "Ağır ticari / endüstriyel",
+    "engine": "NTA855 / NTC350 / NTCC350 14L",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210501",
+    "shortDescription": "Cummins 14L NTA855, NTC350 ve NTCC350 motorları için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 14L motor ailesi için listelenmiştir. Kompresör rotor ölçüsü katalogda 73,0 x 107,0 mm olarak verilir. Sipariş öncesi mevcut turbo referansıyla karşılaştırılmalıdır. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: Katalogda listelenen uygulama. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210501",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Cummins",
+      "Ağır ticari / endüstriyel",
+      "NTA855 / NTC350 / NTCC350 14L"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210518-cummins-iveco-caterpillar-renault-samsung-i-makinesi-jenerat-r-end-striyel",
+    "title": "Cummins / Iveco / Caterpillar / Renault Samsung TC0210518 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Cummins / Iveco / Caterpillar / Renault Samsung",
+    "vehicleModel": "İş makinesi / jeneratör / endüstriyel",
+    "engine": "NT855-P / NTA855-C / NTA400 / NTC350 / NTC230-444",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210518",
+    "shortDescription": "Cummins NT855 ve NTA/NTC motor varyantları için MAHLE turboşarj; Iveco mixer, Renault Samsung iş makinesi ve Caterpillar jeneratör uygulamaları.",
+    "description": "MAHLE uygulama kataloğunda 230–400 HP aralığındaki belirtilen motorlar ve endüstriyel uygulamalarla listelenmiştir. Araç/makine motoru ve turbo kodu mutlaka doğrulanmalıdır. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 144700-0000. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210518",
+      "144700-0000",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Cummins / Iveco / Caterpillar / Renault Samsung",
+      "İş makinesi / jeneratör / endüstriyel",
+      "NT855-P / NTA855-C / NTA400 / NTC350 / NTC230-444"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210522-volvo-kamyon",
+    "title": "Volvo TC0210522 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volvo",
+    "vehicleModel": "Kamyon",
+    "engine": "Cummins N14 Euro 2 500 / 525 / 530 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210522",
+    "shortDescription": "Volvo kamyonlarda Cummins N14 Euro 2 500, 525 ve 530 HP motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda 1998 sonrası Volvo kamyon N14 Euro 2 uygulaması için listelenmiştir. Katalogda siparişe bağlı ürün olarak işaretlenmiştir; stok ve tedarik teyidi gerekir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3536263, 3536811, 3537074, 3592512, 3592678, 4027396. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210522",
+      "3536263",
+      "3536811",
+      "3537074",
+      "3592512",
+      "3592678",
+      "4027396",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volvo",
+      "Kamyon",
+      "Cummins N14 Euro 2 500 / 525 / 530 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210521-volkswagen-otob-s",
+    "title": "Volkswagen TC0210521 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Otobüs",
+    "engine": "Cummins ISLe 8.9 Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210521",
+    "shortDescription": "Volkswagen 18.330 EOT otobüs, Cummins ISLe 8.9 Euro 5 330 HP motor için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda Ocak 2012 sonrası Volkswagen 18.330 EOT otobüs için wastegate valfli uygulama olarak listelenmiştir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 2834857, 2834858. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210521",
+      "2834857",
+      "2834858",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volkswagen",
+      "Otobüs",
+      "Cummins ISLe 8.9 Euro 5 330 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210528-volkswagen-otob-s",
+    "title": "Volkswagen TC0210528 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Otobüs",
+    "engine": "Cummins ISL 8.9L Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210528",
+    "shortDescription": "Volkswagen 18.330 EOT otobüs, Cummins ISL 8.9 Euro 5 330 HP motor için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda Volkswagen 18.330 EOT için wastegate valfsiz uygulama olarak listelenmiştir. TC0210521 ile versiyon farkı vardır; mevcut turbo kodu karşılaştırılmalıdır. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3799100. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210528",
+      "3799100",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volkswagen",
+      "Otobüs",
+      "Cummins ISL 8.9L Euro 5 330 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210519-ford-cargo-kamyon",
+    "title": "Ford TC0210519 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Cargo kamyon",
+    "engine": "Cummins ISLe 8.9 Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210519",
+    "shortDescription": "Ford Cargo 1933E, 2633E, 2634, 3133E, 4533E ve 4534 modelleri için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda Ocak 2012 sonrası ISLe 8.9 Euro 5 330 HP motorlu Ford Cargo uygulamaları için wastegate valfli olarak listelenmiştir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3791349, 4046431. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210519",
+      "3791349",
+      "4046431",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Ford",
+      "Cargo kamyon",
+      "Cummins ISLe 8.9 Euro 5 330 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210525-ford-cargo-kamyon",
+    "title": "Ford TC0210525 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Ford",
+    "vehicleModel": "Cargo kamyon",
+    "engine": "Cummins ISL 8.9L Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210525",
+    "shortDescription": "Ford Cargo 1933, 2633, 2634, 3133, 4533 ve 4534 modelleri için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda ISL 8.9 Euro 5 330 HP motorlu Ford Cargo uygulamaları için wastegate valfsiz olarak listelenmiştir. Motor/valf varyantı teyit edilmelidir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3791350, 3791351. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210525",
+      "3791350",
+      "3791351",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Ford",
+      "Cargo kamyon",
+      "Cummins ISL 8.9L Euro 5 330 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210520-volkswagen-constellation-kamyon",
+    "title": "Volkswagen TC0210520 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Constellation kamyon",
+    "engine": "Cummins ISLe 8.9 Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210520",
+    "shortDescription": "Volkswagen Constellation 17330, 19330, 24330, 26330 ve 31330 için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda belirtilen Constellation modelleri için wastegate valfli olarak listelenmiştir. Motor ve valf donanımı kontrol edilmelidir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3791349, 4046431. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210520",
+      "3791349",
+      "4046431",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volkswagen",
+      "Constellation kamyon",
+      "Cummins ISLe 8.9 Euro 5 330 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0210526-volkswagen-constellation-kamyon",
+    "title": "Volkswagen TC0210526 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "Constellation kamyon",
+    "engine": "Cummins ISL 8.9L Euro 5 330 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210526",
+    "shortDescription": "Volkswagen Constellation 17330, 19330, 24330, 26330 ve 31330 için MAHLE turboşarj.",
+    "description": "MAHLE uygulama kataloğunda belirtilen Constellation modelleri için wastegate valfsiz olarak listelenmiştir. TC0210520 ile versiyon farkı vardır; turbo koduyla teyit edilmelidir. MAHLE 2017 uygulama kataloğunda belirtilen çapraz referanslar: 3791350, 3791351. Bu numaralar OEM numarası olarak varsayılmamalıdır. Sipariş öncesinde turbo etiketi, motor kodu ve şasi/makine numarasıyla uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "TC0210526",
+      "3791350",
+      "3791351",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Volkswagen",
+      "Constellation kamyon",
+      "Cummins ISL 8.9L Euro 5 330 HP"
+    ],
+    "visible": true
   }
 ]
