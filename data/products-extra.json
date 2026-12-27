@@ -9562,5 +9562,61 @@
       "Citroën C3 Aircross II 1.2 PureTech 130 (HNY / HNS uygulamaları)"
     ],
     "visible": true
+  },
+  {
+    "slug": "nissens-93505-vag-20-tdi",
+    "title": "Audi Volkswagen 2.0 TDI Nissens 93505 sıfır turbo",
+    "vehicleBrand": "Audi / Volkswagen / SEAT / Škoda",
+    "vehicleModel": "A3, Q3, TT, Golf VII, Passat B8, Tiguan, Octavia III, Leon",
+    "engine": "2.0 TDI / GTD, 143–184 HP aralığındaki katalog uygulamaları",
+    "turboBrand": "NISSENS",
+    "turboCode": "93505",
+    "shortDescription": "Nissens 93505 komple fabrika yeni turboşarj; 2.0 TDI uygulamaları.",
+    "description": "Nissens 93505 komple fabrika yeni turboşarj olarak listelenir; conta seti ve egzoz manifoldu ile sunulur. Katalog uygulama listesinde Audi A3, Q3 ve TT; VW Golf VII, Tiguan, Passat B8 ve Sharan; SEAT Leon ve Alhambra; Škoda Octavia III yer alır. OE referansları 04L253010H, 04L253056P, 04L253056PX ve 04L253010HX olarak listelenmiştir. Araç yılı, güç ve motor alt varyantları değişebildiğinden sipariş öncesi turbo etiketi, motor kodu ve şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "93505",
+      "04L253010H",
+      "04L253056P",
+      "04L253056PX",
+      "04L253010HX",
+      "Audi 2.0 TDI",
+      "Volkswagen 2.0 TDI",
+      "Nissens turbo"
+    ],
+    "compatibility": [
+      "Audi A3 / Q3 / TT 2.0 TDI",
+      "Volkswagen Golf VII / Tiguan / Passat B8 / Sharan 2.0 TDI",
+      "SEAT Leon / Alhambra 2.0 TDI",
+      "Škoda Octavia III 2.0 TDI"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "nissens-93316-mini-cooper-s-bmw",
+    "title": "MINI Cooper S 2.0 Turbo Nissens 93316 sıfır turbo",
+    "vehicleBrand": "MINI / BMW",
+    "vehicleModel": "MINI Hatch F55 / F56 Cooper S ve Cooper S JCW",
+    "engine": "2.0 benzin turbo, B46 / B48 ailesi katalog uygulamaları",
+    "turboBrand": "NISSENS",
+    "turboCode": "93316",
+    "shortDescription": "Nissens 93316 komple fabrika yeni turboşarj; MINI Cooper S uygulamaları.",
+    "description": "Nissens 93316 komple turboşarj; ürün teknik kaydında fabrika yeni, elektrik kumandalı, yağ ve su soğutmalı, conta ve egzoz manifoldu ile belirtilmiştir. Uygulama kayıtlarında MINI F55 ve F56 Cooper S ile Cooper S JCW 2.0 benzinli varyantları yer alır. Karşılaştırma OE referansları arasında BMW 11657617527, 11657641800, 11658626636 ve 11658626637 bulunur. Motor kodu ve turbo varyantı üretim yılına göre değişebileceğinden sipariş öncesinde turbo etiketi ve VIN ile teyit edilmelidir.",
+    "keywords": [
+      "93316",
+      "5707286464230",
+      "11657617527",
+      "11657641800",
+      "11658626636",
+      "11658626637",
+      "MINI Cooper S",
+      "B46",
+      "B48"
+    ],
+    "compatibility": [
+      "MINI Hatch F55 Cooper S 2.0 benzin turbo",
+      "MINI Hatch F56 Cooper S 2.0 benzin turbo",
+      "MINI F55 / F56 Cooper S JCW 2.0 benzin turbo"
+    ],
+    "visible": true
   }
 ]
