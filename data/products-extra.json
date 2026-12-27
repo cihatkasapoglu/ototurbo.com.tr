@@ -7520,5 +7520,239 @@
       "TATA LPT"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-tc0210642-00000120-cummins",
+    "title": "Cummins TC0210642-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Cummins",
+    "vehicleModel": "Otobüs / Kamyon",
+    "engine": "ISLe Euro 5",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0210642-00000120",
+    "shortDescription": "Cummins ISLe Euro 5 motorlu otobüs ve kamyon uygulamaları için MAHLE Metal Leve turboşarj.",
+    "description": "Cummins ISLe Euro 5 motoru için listelenen MAHLE turboşarjıdır. Uygulama ve bağlantı farklılıkları nedeniyle sipariş öncesinde mevcut turbo kodu, motor kodu ve şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "TC0210642-00000120",
+      "2835416",
+      "2835420",
+      "4033431",
+      "805528",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Cummins",
+      "Otobüs / Kamyon",
+      "ISLe Euro 5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc1960643-00000120-case",
+    "title": "Case TC1960643-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Case",
+    "vehicleModel": "Axial Flow 8120 / Hasat makinesi",
+    "engine": "Cursor 10",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC1960643-00000120",
+    "shortDescription": "Case Cursor 10 motorlu Axial Flow 8120 biçerdöver ve listelenen endüstriyel uygulamalar için MAHLE turboşarj.",
+    "description": "MAHLE ürün lansman kataloğunda Case Cursor 10 motor uygulamasıyla listelenmiştir. Sipariş öncesinde turbo referansı ve motor/şasi bilgisi karşılaştırılmalıdır.",
+    "keywords": [
+      "TC1960643-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Case",
+      "Axial Flow 8120 / Hasat makinesi",
+      "Cursor 10"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0010636-00000120-case-iveco-new-holland",
+    "title": "Case / Iveco / New Holland TC0010636-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Case / Iveco / New Holland",
+    "vehicleModel": "Traktör",
+    "engine": "SFH C9",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0010636-00000120",
+    "shortDescription": "Case, Iveco ve New Holland traktörlerinde SFH C9 motor uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE Metal Leve ürün kataloğunda SFH C9 motorlu Case, Iveco ve New Holland traktör uygulamalarıyla listelenmiştir. Sipariş öncesi mevcut turbo koduyla teyit edilmelidir.",
+    "keywords": [
+      "TC0010636-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Case / Iveco / New Holland",
+      "Traktör",
+      "SFH C9"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0460592-00000120-man",
+    "title": "MAN TC0460592-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "Otobüs / Kamyon",
+    "engine": "D2876LOH21 510 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0460592-00000120",
+    "shortDescription": "MAN D2876LOH21 510 HP motorlu otobüs ve kamyon uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE ürün kataloğunda MAN D2876LOH21 510 HP motor uygulamasıyla listelenmiştir. Araç ve motor varyantına göre uyumluluk teyidi gerekir.",
+    "keywords": [
+      "TC0460592-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "MAN",
+      "Otobüs / Kamyon",
+      "D2876LOH21 510 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0460595-00000120-man",
+    "title": "MAN TC0460595-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "Mobil vinç",
+    "engine": "D2876LE131 530 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0460595-00000120",
+    "shortDescription": "MAN D2876LE131 530 HP motorlu mobil vinç uygulaması için MAHLE turboşarj.",
+    "description": "MAHLE ürün kataloğunda D2876LE131 530 HP motorlu MAN mobil vinç uygulamasıyla listelenmiştir. Sipariş öncesi parça kodu ve makine bilgisi doğrulanmalıdır.",
+    "keywords": [
+      "TC0460595-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "MAN",
+      "Mobil vinç",
+      "D2876LE131 530 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0460598-00000120-man",
+    "title": "MAN TC0460598-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "MAN",
+    "vehicleModel": "Kamyon / Otobüs",
+    "engine": "D2876LF / D2876LOH21 510–530 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0460598-00000120",
+    "shortDescription": "MAN D2876LF ve D2876LOH21 510–530 HP motorlu kamyon ve otobüs uygulamaları için MAHLE turboşarj.",
+    "description": "MAHLE ürün kataloğunda D2876LF/D2876LOH21 510–530 HP motorlu kamyon ve otobüs uygulamalarıyla listelenmiştir. Motor varyantına göre teyit edilmelidir.",
+    "keywords": [
+      "TC0460598-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "MAN",
+      "Kamyon / Otobüs",
+      "D2876LF / D2876LOH21 510–530 HP"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480599-00000120-mercedes-benz",
+    "title": "Mercedes-Benz TC0480599-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter 315 CDI / 415 CDI / 515 CDI",
+    "engine": "OM 651LA Euro 5",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480599-00000120",
+    "shortDescription": "Mercedes-Benz Sprinter OM 651LA Euro 5 motoru için MAHLE turboşarj parçası (büyük parça).",
+    "description": "MAHLE kataloğunda Sprinter 315 CDI, 415 CDI ve 515 CDI için OM 651LA Euro 5 uygulamasının büyük parçası olarak belirtilmiştir. Turbo komple ile karıştırılmamalı; mevcut parça koduyla teyit edilmelidir.",
+    "keywords": [
+      "TC0480599-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Sprinter 315 CDI / 415 CDI / 515 CDI",
+      "OM 651LA Euro 5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480600-00000120-mercedes-benz",
+    "title": "Mercedes-Benz TC0480600-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter 315 CDI / 415 CDI / 515 CDI",
+    "engine": "OM 651LA Euro 5",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480600-00000120",
+    "shortDescription": "Mercedes-Benz Sprinter OM 651LA Euro 5 motoru için MAHLE turboşarj parçası (küçük parça).",
+    "description": "MAHLE kataloğunda Sprinter 315 CDI, 415 CDI ve 515 CDI için OM 651LA Euro 5 uygulamasının küçük parçası olarak belirtilmiştir. Turbo komple ile karıştırılmamalı; mevcut parça koduyla teyit edilmelidir.",
+    "keywords": [
+      "TC0480600-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Sprinter 315 CDI / 415 CDI / 515 CDI",
+      "OM 651LA Euro 5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0480601-00000120-mercedes-benz",
+    "title": "Mercedes-Benz TC0480601-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Mercedes-Benz",
+    "vehicleModel": "Sprinter 315 CDI / 415 CDI / 515 CDI",
+    "engine": "OM 651LA Euro 5",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0480601-00000120",
+    "shortDescription": "Mercedes-Benz Sprinter OM 651LA Euro 5 motoru için komple MAHLE turboşarj.",
+    "description": "MAHLE kataloğunda Sprinter 315 CDI, 415 CDI ve 515 CDI için OM 651LA Euro 5 turbo komple olarak belirtilmiştir. Sipariş öncesinde turbo referansı ve şasi numarasıyla teyit edilmelidir.",
+    "keywords": [
+      "TC0480601-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Mercedes-Benz",
+      "Sprinter 315 CDI / 415 CDI / 515 CDI",
+      "OM 651LA Euro 5"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-tc0310604-00000120-valtra",
+    "title": "Valtra TC0310604-00000120 MAHLE Metal Leve sıfır turboşarj",
+    "vehicleBrand": "Valtra",
+    "vehicleModel": "700 / BF75 / BL77 / BL88",
+    "engine": "320DS 3.3L 82 HP",
+    "turboBrand": "MAHLE",
+    "turboCode": "TC0310604-00000120",
+    "shortDescription": "Valtra 700, BF75, BL77 ve BL88 modellerinde 320DS 3.3L 82 HP motor için MAHLE turboşarj.",
+    "description": "MAHLE Metal Leve kataloğunda Valtra 320DS 3.3L 82 HP motor uygulamasıyla listelenmiştir. Makine ve motor varyantı teyit edilmelidir.",
+    "keywords": [
+      "TC0310604-00000120",
+      "MAHLE",
+      "MAHLE Metal Leve",
+      "sıfır turbo"
+    ],
+    "compatibility": [
+      "Valtra",
+      "700 / BF75 / BL77 / BL88",
+      "320DS 3.3L 82 HP"
+    ],
+    "visible": true
   }
 ]
