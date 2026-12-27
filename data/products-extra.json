@@ -7097,5 +7097,51 @@
       "Cupra Formentor, Leon, Leon Sportstourer, Ateca 2.0 TSI EA888 EVO4 — 2020/2021 sonrası"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-880862-5001w-ford-ranger-everest-mazda-bt50-32",
+    "title": "Garrett PowerMax 880862-5001W Turbo – Ford Ranger / Everest / Mazda BT-50 3.2",
+    "vehicleBrand": "Ford / Mazda",
+    "vehicleModel": "Ranger PX1 PX2 PX3 / Everest / BT-50",
+    "engine": "3.2L Duratorq / Powerstroke 3.2, 5 silindir dizel",
+    "turboBrand": "GARRETT",
+    "turboCode": "880862-5001W",
+    "shortDescription": "Garrett PowerMax Stage 1 performans yükseltme turbosu.",
+    "description": "Garrett resmi performans kataloğunda belirtilen 880862-5001W PowerMax doğrudan montajlı Stage 1 turbo yükseltmesidir. Ford Ranger PX1/PX2/PX3 ve Everest 3.2L (2011–2021), Mazda BT-50 3.2L (2011–2020) uygulamaları için listelenmiştir. Standart OEM turbo ile aynı performans ürünü değildir; uygun motor kalibrasyonu ve araç konfigürasyonu gerekir. Satın almadan önce mevcut turbo kodu, motor ve bağlantılar doğrulanmalıdır. Performans kitlerinin yol kullanımına uygunluğu ülke mevzuatına göre değişebilir.",
+    "keywords": [
+      "Garrett",
+      "880862-5001W",
+      "Ford Ranger 3.2 turbo",
+      "Everest 3.2 turbo",
+      "Mazda BT-50 3.2 turbo"
+    ],
+    "compatibility": [
+      "Ford Ranger PX1/PX2/PX3 3.2L Duratorq 2011–2021",
+      "Ford Everest 3.2L Duratorq 2011–2021",
+      "Mazda BT-50 3.2L Powerstroke 2011–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-881604-5001s-toyota-land-cruiser-45-1vd-ftv",
+    "title": "Garrett PowerMax 881604-5001S GTA2359V Turbo – Toyota Land Cruiser 4.5 V8",
+    "vehicleBrand": "Toyota",
+    "vehicleModel": "Land Cruiser",
+    "engine": "4.5L 1VD-FTV V8 Turbo Diesel",
+    "turboBrand": "GARRETT",
+    "turboCode": "881604-5001S",
+    "shortDescription": "Garrett PowerMax Stage 1 performans yükseltme turbosu, GTA2359V.",
+    "description": "Garrett resmi kataloğunda 881604-5001S koduyla listelenen GTA2359V PowerMax doğrudan montajlı Stage 1 performans turbo yükseltmesidir. 2007–2018 Toyota Land Cruiser 4.5L 1VD-FTV V8 dizel motor uygulaması için belirtilmiştir. OEM turbo ile birebir standart performans ürünü değildir; uygun motor kalibrasyonu ve araç konfigürasyonu gerekir. Satın almadan önce mevcut turbo kodu, motor ve bağlantılar doğrulanmalıdır. Performans kitlerinin yol kullanımına uygunluğu ülke mevzuatına göre değişebilir.",
+    "keywords": [
+      "Garrett",
+      "881604-5001S",
+      "GTA2359V",
+      "Toyota Land Cruiser 4.5 turbo",
+      "1VD-FTV turbo"
+    ],
+    "compatibility": [
+      "Toyota Land Cruiser 4.5L 1VD-FTV V8 Turbo Diesel 2007–2018"
+    ],
+    "visible": true
   }
 ]
