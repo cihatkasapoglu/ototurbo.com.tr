@@ -7382,5 +7382,49 @@
       "MAN TGA 50.480 — D 2676 LF 01 / LF 05 / LF 12, 03/2006–09/2008"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-061tc13029000-scania-euro6",
+    "title": "MAHLE 061 TC 13029 000 Turboşarj – Scania Euro 6 G / L / P / R / S Serisi",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "Scania G II / L / P II / R II / S serisi Euro 6",
+    "engine": "Scania Euro 6 ağır vasıta dizel motorları; kesin motor kodu şasi ve turbo referansından doğrulanmalı",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 13029 000",
+    "shortDescription": "MAHLE yeni Scania Euro 6 ağır vasıta turboşarjı.",
+    "description": "MAHLE'nin 2025 Scania Euro 6 ürün broşüründe turboşarj referansı olarak listelenmiştir. OE karşılaştırma numarası 2928173'tür. Broşür Scania G II, L, P II, R II ve S serisi Euro 6 araç ailesine yöneliktir; kesin motor ve araç varyantı mevcut turbo kodu/şasi üzerinden doğrulanmalıdır. OE numarası karşılaştırma amaçlıdır. Sipariş öncesi turbo etiketi, motor kodu ve şasi numarasıyla kesin uyumluluk kontrolü yapılmalıdır.",
+    "keywords": [
+      "MAHLE",
+      "061 TC 13029 000",
+      "Scania turbo",
+      "Scania Euro 6",
+      "Scania G II / L / P II / R II / S serisi Euro 6"
+    ],
+    "compatibility": [
+      "Scania G II / L / P II / R II / S serisi Euro 6"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "mahle-061tc13166000-scania-euro6",
+    "title": "MAHLE 061 TC 13166 000 Turboşarj – Scania Euro 6 G / L / P / R / S Serisi",
+    "vehicleBrand": "Scania",
+    "vehicleModel": "Scania G II / L / P II / R II / S serisi Euro 6",
+    "engine": "Scania Euro 6 ağır vasıta dizel motorları; kesin motor kodu şasi ve turbo referansından doğrulanmalı",
+    "turboBrand": "MAHLE",
+    "turboCode": "061 TC 13166 000",
+    "shortDescription": "MAHLE yeni Scania Euro 6 ağır vasıta turboşarjı.",
+    "description": "MAHLE'nin 2025 Scania Euro 6 ürün broşüründe turboşarj referansı olarak listelenmiştir. OE karşılaştırma numarası 2328179'dur. Broşür Scania G II, L, P II, R II ve S serisi Euro 6 araç ailesine yöneliktir; kesin motor ve araç varyantı mevcut turbo kodu/şasi üzerinden doğrulanmalıdır. OE numarası karşılaştırma amaçlıdır. Sipariş öncesi turbo etiketi, motor kodu ve şasi numarasıyla kesin uyumluluk kontrolü yapılmalıdır.",
+    "keywords": [
+      "MAHLE",
+      "061 TC 13166 000",
+      "Scania turbo",
+      "Scania Euro 6",
+      "Scania G II / L / P II / R II / S serisi Euro 6"
+    ],
+    "compatibility": [
+      "Scania G II / L / P II / R II / S serisi Euro 6"
+    ],
+    "visible": true
   }
 ]
