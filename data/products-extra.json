@@ -7166,5 +7166,31 @@
       "BMW 118i F20 1.6L N13B16M0, 2011 sonrası"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-213-tc-15253-000-daf-85cf-95xf",
+    "title": "MAHLE 213 TC 15253 000 Turboşarj – DAF 85 CF / 95 XF",
+    "vehicleBrand": "DAF",
+    "vehicleModel": "85 CF 340 / 380 / 430; 95 XF 380 / 430",
+    "engine": "XF 250 M / XF 280 M / XE 280 C / XF 315 M / XE 315 C",
+    "turboBrand": "MAHLE",
+    "turboCode": "213 TC 15253 000",
+    "shortDescription": "MAHLE yeni turboşarj, DAF ağır vasıta uygulamaları.",
+    "description": "MAHLE 2025 Turbocharger Catalog içinde 213 TC 15253 000 koduyla listelenen yeni turboşarj. Katalogda DAF 85 CF 340 (02/1998–12/2000), 85 CF 380 ve 85 CF 430 uygulamaları ile DAF 95 XF 380/430 (01/1997–09/2002) için ilgili motor varyantlarında gösterilir. Motor ve araç varyantına göre 213 TM numaralı turbo seçenekleri de bulunduğundan, sipariş öncesi mevcut turbo kodu ve motor etiketi mutlaka karşılaştırılmalıdır. Bu kayıt MAHLE turboşarj ürün numarasıdır; montaj seti numarası değildir.",
+    "keywords": [
+      "MAHLE",
+      "213 TC 15253 000",
+      "DAF 85 CF turbo",
+      "DAF 95 XF turbo",
+      "XF 280 M turbo",
+      "XE 315 C turbo"
+    ],
+    "compatibility": [
+      "DAF 85 CF 340 — XF 250 M, 02/1998–12/2000",
+      "DAF 85 CF 380 — XF 280 M / XE 280 C, 02/1998–12/2000",
+      "DAF 85 CF 430 — XF 315 M / XE 315 C, 02/1998–12/2000",
+      "DAF 95 XF 380 / 430 — XF 280 M / XE 280 C / XF 315 M / XE 315 C, 01/1997–09/2002"
+    ],
+    "visible": true
   }
 ]
