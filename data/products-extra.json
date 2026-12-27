@@ -6972,5 +6972,130 @@
       "Renault Kangoo 1.5 dCi — K9K608/K9K628, 2010 sonrası"
     ],
     "visible": true
+  },
+  {
+    "slug": "garrett-778445-5002s-vw-19-tdi-bew",
+    "title": "Volkswagen 1.9 TDI BEW Garrett 778445-5002S performans turboşarj",
+    "vehicleBrand": "Volkswagen",
+    "vehicleModel": "1.9 TDI BEW motorlu uygulamalar",
+    "engine": "1.9L TDI BEW — 175 HP hedefli yükseltme",
+    "turboBrand": "GARRETT",
+    "turboCode": "778445-5002S",
+    "shortDescription": "Garrett GT1749V performans yükseltme/değişim turboşarjı. VW 1.9 TDI BEW motoru için.",
+    "description": "Garrett 778445-5002S GT1749V turboşarj. Garrett 2025 Performance Catalogue, bu ürünü Volkswagen 1.9L TDI BEW motoru için performans yükseltmesi ve turbo değişim ürünü olarak tanımlar; 175 HP seviyesine kadar kapasite belirtilir. Akıllı aktüatör ve konum sensörü içerir. Bu ürün standart fabrika çıkışı turbo ile aynı özellikte OEM eşdeğeri değildir; performans yükseltme ürünüdür. Garrett kataloğunda performans ürünleri için ülke/eyalet bazlı yol kullanımı ve emisyon mevzuatı uyarısı bulunmaktadır. Motor kodu, bağlantılar ve yasal uygunluk sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "778445-5002S",
+      "Garrett GT1749V",
+      "Volkswagen 1.9 TDI",
+      "BEW turbo",
+      "Garrett performans turbo"
+    ],
+    "compatibility": [
+      "Volkswagen 1.9L TDI BEW — performans yükseltme/değişim uygulaması"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-838946-5001s-vw-20-tdi-bkd-bkp-azv",
+    "title": "Volkswagen 2.0 TDI BKD BKP AZV Garrett 838946-5001S turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Škoda / SEAT",
+    "vehicleModel": "2.0 TDI BKD, BKP, AZV motorlu uygulamalar",
+    "engine": "2.0L TDI BKD / BKP / AZV — 190 HP hedefli yükseltme",
+    "turboBrand": "GARRETT",
+    "turboCode": "838946-5001S",
+    "shortDescription": "Garrett GTA1749V performans yükseltme/değişim turboşarjı. 2.0 TDI BKD/BKP/AZV için.",
+    "description": "Garrett 838946-5001S GTA1749V turboşarj. Garrett 2025 Performance Catalogue bu ürünü Volkswagen 2.0L TDI BKD/BKP/AZV motorları için performans yükseltmesi veya turbo değişim ürünü olarak listeler; 190 HP seviyesine kadar kapasite belirtilir. Daha büyük kompresör çarkına sahiptir ve stok egzoz manifoldu flanşına doğrudan bağlantı için tasarlanmıştır. Standart fabrika turbo ile birebir OEM eşdeğeri değildir; performans yükseltme ürünüdür. Garrett kataloğundaki yol kullanımı/emisyon mevzuatı uyarıları dikkate alınmalı; motor kodu ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "838946-5001S",
+      "Garrett GTA1749V",
+      "VW 2.0 TDI turbo",
+      "BKD",
+      "BKP",
+      "AZV"
+    ],
+    "compatibility": [
+      "Volkswagen grubu 2.0L TDI BKD/BKP/AZV motorları — performans yükseltme/değişim uygulaması"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-898199-5001w-vw-audi-20-tsi-stage1",
+    "title": "Volkswagen Audi 2.0 TSI Garrett 898199-5001W Stage 1 turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / SEAT / Škoda / Cupra",
+    "vehicleModel": "Golf GTI/R, Audi A3/S3/TT/TTS, SEAT Leon Cupra, Škoda Octavia RS, Cupra Ateca",
+    "engine": "2.0L TSI EA888 — Stage 1, 485 HP kapasite",
+    "turboBrand": "GARRETT",
+    "turboCode": "898199-5001W",
+    "shortDescription": "Garrett PowerMax GT2260S Stage 1 doğrudan montaj turbo yükseltmesi. VAG 2.0 TSI için.",
+    "description": "Garrett 898199-5001W PowerMax Stage 1 GT2260S turboşarj. Garrett 2025 Performance Catalogue'da Volkswagen/Audi 2.0L TSI 2014–2021 motor platformu için listelenir. 485 HP/362 kW kapasite, elektronik aktüatörlü komple montaj ve OEM montaj ölçülerine uygun doğrudan montaj tasarımı belirtilmiştir. Ürün stok turbo eşdeğeri değil, performans yükseltmesidir. Katalogdaki uygulama tablosu Golf GTI/R, Audi A3/S3/TT/TTS, SEAT Leon Cupra, Škoda Octavia RS/Superb ve Cupra Ateca gibi 2.0 TSI varyantlarını kapsar. Araç yılı, OEM turbo tipi ve yazılım/kalibrasyon gereksinimi kontrol edilmelidir. Garrett performans ürünleri için ülke bazlı yol kullanımı ve emisyon mevzuatı uyarısı geçerlidir.",
+    "keywords": [
+      "898199-5001W",
+      "Garrett PowerMax",
+      "GT2260S",
+      "VW 2.0 TSI turbo",
+      "Audi 2.0 TSI turbo",
+      "Stage 1"
+    ],
+    "compatibility": [
+      "Volkswagen Golf GTI/R 2.0 TSI — 2013–2019, ilgili IS20/IS38 varyantları",
+      "Audi A3/S3/TT/TTS 2.0 TSI — 2013–2018, ilgili IS20/IS38 varyantları",
+      "SEAT Leon Cupra 2.0 TSI — 2014–2020",
+      "Škoda Octavia RS/Superb 2.0 TSI — 2013–2020",
+      "Cupra Ateca 2.0 TSI — 2018–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-898200-5001w-vw-audi-20-tsi-stage2",
+    "title": "Volkswagen Audi 2.0 TSI Garrett 898200-5001W Stage 2 turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / SEAT / Škoda / Cupra",
+    "vehicleModel": "Golf R/GTI, Audi S3/TTS, SEAT Leon Cupra, Škoda Superb, Cupra Ateca",
+    "engine": "2.0L TSI EA888 — Stage 2, 600 HP kapasite",
+    "turboBrand": "GARRETT",
+    "turboCode": "898200-5001W",
+    "shortDescription": "Garrett PowerMax G25-660 Stage 2 doğrudan montaj turbo yükseltmesi. VAG 2.0 TSI için.",
+    "description": "Garrett 898200-5001W PowerMax Stage 2 G25-660 turboşarj. Garrett 2025 Performance Catalogue'da Volkswagen/Audi 2.0L TSI 2014–2021 platformu için listelenir. 600 HP/447 kW kapasite, elektronik aktüatörlü komple montaj ve OEM montaj ölçülerine uygun doğrudan montaj tasarımı belirtilmiştir. Ürün standart stok turbo değil, performans yükseltmesidir. Katalog uygulamaları arasında Golf R/GTI, Audi S3/TTS, SEAT Leon Cupra, Škoda Superb ve Cupra Ateca 2.0 TSI varyantları yer alır. Araç yılı, OEM turbo tipi, motor durumu ve kalibrasyon gereksinimi sipariş öncesinde doğrulanmalıdır. Garrett performans ürünleri için ülke bazlı yol kullanımı ve emisyon mevzuatı uyarısı geçerlidir.",
+    "keywords": [
+      "898200-5001W",
+      "Garrett PowerMax",
+      "G25-660",
+      "VW 2.0 TSI turbo",
+      "Audi 2.0 TSI turbo",
+      "Stage 2"
+    ],
+    "compatibility": [
+      "Volkswagen Golf R/GTI 2.0 TSI — 2013–2019, ilgili IS20/IS38 varyantları",
+      "Audi S3/TTS 2.0 TSI — 2013–2018, ilgili IS38 varyantları",
+      "SEAT Leon Cupra 2.0 TSI — 2014–2020",
+      "Škoda Superb 2.0 TSI — 2015–2019",
+      "Cupra Ateca 2.0 TSI — 2018–2020"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "garrett-921474-5001s-vag-ea888-evo4",
+    "title": "Volkswagen Audi Cupra 2.0 TSI EA888 EVO4 Garrett 921474-5001S turboşarj",
+    "vehicleBrand": "Volkswagen / Audi / Cupra",
+    "vehicleModel": "Golf VIII R/GTI Clubsport, T-Roc R, Tiguan R; Audi S3/SQ2/TTS; Cupra Formentor/Leon/Ateca",
+    "engine": "2.0L TSI EA888 EVO4 — 550 BHP kapasite",
+    "turboBrand": "GARRETT",
+    "turboCode": "921474-5001S",
+    "shortDescription": "Garrett PowerMax GT2563 doğrudan montaj performans turboşarjı. EA888 EVO4 için.",
+    "description": "Garrett 921474-5001S PowerMax GT2563 turboşarj. Garrett 2025 Performance Catalogue'da 2020+ Volkswagen Golf R, Golf VIII GTI Clubsport, T-Roc R, Tiguan R; Audi S3, SQ2, TTS; Cupra Formentor, Leon ve Ateca 2.0 TSI EA888 EVO4 uygulamaları için listelenir. 550 BHP/410 kW kapasite, OEM ayak izinde doğrudan montaj ve OEM turbo referansları 06Q145703C/F/G/H belirtilmiştir. Bu ürün performans yükseltmesidir, standart OEM turbo ile aynı kalibrasyonda stok eşdeğeri değildir. Garrett kataloğunda performans ürünleri için ülke bazlı yol kullanımı ve emisyon mevzuatı uyarısı bulunmaktadır. Motor kodu, araç pazarı ve mevcut turbo referansı sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "921474-5001S",
+      "Garrett PowerMax",
+      "GT2563",
+      "EA888 EVO4 turbo",
+      "Golf 8 R turbo",
+      "Audi S3 turbo",
+      "Cupra Formentor turbo"
+    ],
+    "compatibility": [
+      "Volkswagen Golf VIII GTI Clubsport / Golf VIII R / T-Roc R / Tiguan R 2.0 TSI EA888 EVO4 — 2020 sonrası",
+      "Audi A3/S3 Limousine/Sportback, SQ2, TTS 2.0 TSI EA888 EVO4 — 2020/2021 sonrası",
+      "Cupra Formentor, Leon, Leon Sportstourer, Ateca 2.0 TSI EA888 EVO4 — 2020/2021 sonrası"
+    ],
+    "visible": true
   }
 ]
