@@ -9323,5 +9323,40 @@
       "GMC Sierra HD 6.6L Duramax L5P 2020–2023"
     ],
     "visible": true
+  },
+  {
+    "slug": "mahle-030-tc-15296-000-vw-audi-skoda-25-tdi",
+    "title": "Audi VW Skoda 2.5 TDI MAHLE 030 TC 15296 000 sıfır turbo",
+    "vehicleBrand": "Audi / Volkswagen / Skoda",
+    "vehicleModel": "Audi A4, A6, A8; Skoda Superb; Volkswagen Passat 2.5 TDI",
+    "engine": "2.5L V6 TDI AKE / AYM / BAU / BCZ / BDG / BDH / BFC",
+    "turboBrand": "MAHLE",
+    "turboCode": "030 TC 15296 000",
+    "shortDescription": "MAHLE Original komple turboşarj. Audi, Volkswagen ve Skoda 2.5 TDI motor uygulamaları.",
+    "description": "MAHLE resmi turboşarj veri sayfasında 030 TC 15296 000 ürün numarası komple turboşarj olarak listelenmiştir. Uygulamalar: Audi A4 2.5 TDI, A6 2.5 TDI ve A8 2.5 TDI; Skoda Superb 2.5 TDI; Volkswagen Passat 2.5 TDI. Belirtilen motor kodları AKE, AYM, BAU, BCZ, BDG, BDH ve BFC; model yılları 2000–2008 aralığıdır. Veri sayfasında Garrett referansları 454135-5003S, 454135-5005S, 454135-5010S ve 454135-5012S; VW OE referansları 059145701E, 059145701D, 059145701F, 059145701K ve 059145701S olarak verilmiştir. MAHLE, turbo montaj ek kiti 030 TA 15296 000 kullanılmasını belirtir. Sipariş öncesinde mevcut turbo etiketi, motor kodu ve şasi numarasıyla birebir uyumluluk teyit edilmelidir.",
+    "keywords": [
+      "030 TC 15296 000",
+      "030TC15296000",
+      "454135-5003S",
+      "454135-5005S",
+      "454135-5010S",
+      "454135-5012S",
+      "059145701E",
+      "059145701D",
+      "059145701F",
+      "059145701K",
+      "059145701S",
+      "Audi 2.5 TDI",
+      "VW Passat 2.5 TDI",
+      "Skoda Superb 2.5 TDI"
+    ],
+    "compatibility": [
+      "Audi A4 2.5 TDI 2000–2008",
+      "Audi A6 2.5 TDI 2000–2008",
+      "Audi A8 2.5 TDI 2000–2008",
+      "Skoda Superb 2.5 TDI 2000–2008",
+      "Volkswagen Passat 2.5 TDI 2000–2008"
+    ],
+    "visible": true
   }
 ]
