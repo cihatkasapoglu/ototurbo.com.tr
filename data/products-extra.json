@@ -5675,5 +5675,137 @@
       "Opel Combo D 2.0 CDTI"
     ],
     "visible": true
+  },
+  {
+    "slug": "j-rone-tuc095-subaru-outback",
+    "title": "Subaru Outback JRONE TUC095 sıfır turboşarj",
+    "vehicleBrand": "Subaru",
+    "vehicleModel": "Outback BT",
+    "engine": "2.4L — 2022 ve sonrası",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC095",
+    "shortDescription": "JRONE TUC095 turboşarj. Subaru Outback BT 2.4L uygulaması için.",
+    "description": "JRONE TUC095 komple turboşarj. Ürün uygulama kataloğunda Subaru Outback BT 2.4L, 2022 ve sonrası araçlar için listelenir. Sipariş öncesinde mevcut turbo numarası, motor kodu ve araç şasi numarası karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC095",
+      "JRONE",
+      "Subaru Outback BT",
+      "2.4L"
+    ],
+    "compatibility": [
+      "Subaru Outback BT 2.4L 2022+"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc083-hyundai-i40",
+    "title": "Hyundai i40 JRONE TUC083 sıfır turboşarj",
+    "vehicleBrand": "Hyundai",
+    "vehicleModel": "i40",
+    "engine": "1.7L D4FD dizel — 2011–2019",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC083",
+    "shortDescription": "JRONE TUC083 turboşarj. Hyundai i40 1.7 CRDi D4FD uygulaması için.",
+    "description": "JRONE TUC083 komple turboşarj. Uygulama kataloğunda Hyundai i40 1.7L D4FD dizel motor, 2011–2019 model aralığıyla listelenir. Motor kodu ve mevcut turbo referansı sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "TUC083",
+      "JRONE",
+      "Hyundai i40",
+      "D4FD"
+    ],
+    "compatibility": [
+      "Hyundai i40 1.7L D4FD 2011–2019"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc074-bmw-x5-x3",
+    "title": "BMW X5 X3 JRONE TUC074 sıfır turboşarj",
+    "vehicleBrand": "BMW",
+    "vehicleModel": "X5 E70, X3 F25",
+    "engine": "3.0L dizel — 2010–2017 uygulamaları",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC074",
+    "shortDescription": "JRONE TUC074 turboşarj. BMW X5 E70 ve X3 F25 3.0L dizel uygulamaları için.",
+    "description": "JRONE TUC074 komple turboşarj. Uygulama kataloğunda BMW X5 E70 3.0L (2010–2013) ve BMW X3 F25 3.0L (2011–2017) araçları için listelenir. Araçtaki turbo tarafı, motor kodu ve turbo numarası sipariş öncesinde karşılaştırılmalıdır.",
+    "keywords": [
+      "TUC074",
+      "JRONE",
+      "BMW X5 E70",
+      "BMW X3 F25",
+      "3.0L"
+    ],
+    "compatibility": [
+      "BMW X5 E70 3.0L 2010–2013",
+      "BMW X3 F25 3.0L 2011–2017"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc092-subaru-wrx",
+    "title": "Subaru WRX JRONE TUC092 sıfır turboşarj",
+    "vehicleBrand": "Subaru",
+    "vehicleModel": "WRX V1 / V10",
+    "engine": "2.5L — 2013–2022",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC092",
+    "shortDescription": "JRONE TUC092 turboşarj. Subaru WRX 2.5L uygulaması için.",
+    "description": "JRONE TUC092 komple turboşarj. Uygulama kataloğunda Subaru WRX V1/V10 2.5L, 2013–2022 model aralığıyla listelenir. Sipariş öncesinde motor kodu ve mevcut turbo numarası teyit edilmelidir.",
+    "keywords": [
+      "TUC092",
+      "JRONE",
+      "Subaru WRX",
+      "2.5L"
+    ],
+    "compatibility": [
+      "Subaru WRX V1/V10 2.5L 2013–2022"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc093-hyundai-kia",
+    "title": "Hyundai Tucson Kia Sportage JRONE TUC093 sıfır turboşarj",
+    "vehicleBrand": "Hyundai / Kia",
+    "vehicleModel": "Tucson TLE, Sportage QL",
+    "engine": "2.0L dizel — 2015–2021 / 2016–2021",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC093",
+    "shortDescription": "JRONE TUC093 turboşarj. Hyundai Tucson ve Kia Sportage 2.0L uygulamaları için.",
+    "description": "JRONE TUC093 komple turboşarj. Uygulama kataloğunda Hyundai Tucson TLE 2.0L (2015–2021) ve Kia Sportage QL 2.0L (2016–2021) araçları için listelenir. Motor kodu, turbo referansı ve araç şasi numarası sipariş öncesinde doğrulanmalıdır.",
+    "keywords": [
+      "TUC093",
+      "JRONE",
+      "Hyundai Tucson TLE",
+      "Kia Sportage QL",
+      "2.0L"
+    ],
+    "compatibility": [
+      "Hyundai Tucson TLE 2.0L 2015–2021",
+      "Kia Sportage QL 2.0L 2016–2021"
+    ],
+    "visible": true
+  },
+  {
+    "slug": "j-rone-tuc086-toyota-chr",
+    "title": "Toyota C-HR JRONE TUC086 sıfır turboşarj",
+    "vehicleBrand": "Toyota",
+    "vehicleModel": "C-HR NGX10, C-HR NGX50",
+    "engine": "1.2L turbo benzinli — 2017–2023",
+    "turboBrand": "JRONE",
+    "turboCode": "TUC086",
+    "shortDescription": "JRONE TUC086 turboşarj. Toyota C-HR 1.2 turbo uygulaması için.",
+    "description": "JRONE TUC086 komple turboşarj. Uygulama kataloğunda Toyota C-HR NGX-10 1.2L ve NGX-50 1.2L, 2017–2023 model aralığıyla listelenir. Motor kodu ve mevcut turbo numarası sipariş öncesinde teyit edilmelidir.",
+    "keywords": [
+      "TUC086",
+      "JRONE",
+      "Toyota C-HR NGX-10",
+      "Toyota C-HR NGX-50",
+      "1.2L"
+    ],
+    "compatibility": [
+      "Toyota C-HR NGX-10 1.2L 2017–2023",
+      "Toyota C-HR NGX-50 1.2L 2017–2023"
+    ],
+    "visible": true
   }
 ]
